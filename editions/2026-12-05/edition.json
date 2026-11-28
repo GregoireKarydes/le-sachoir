@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-05",
+  "status": "draft",
+  "formats": [
+    {
+      "id": "quiz",
+      "kind": "plusmoins",
+      "label": "Plus ou moins",
+      "title": "Sept bolides, un seul compteur, zéro radar",
+      "minutes": 1,
+      "theme": "",
+      "questions": [
+        {
+          "type": "chain",
+          "q": "Lequel va le plus vite ?",
+          "crit": "plus rapide",
+          "pick": "max",
+          "hint": "On compare la vitesse de pointe de chacun, en km/h.",
+          "items": [
+            { "name": "Usain Bolt en plein sprint", "value": 44, "label": "44 km/h", "explain": "Mesuré au laser en 2011 : 43,99 km/h en pointe, à 67 m de l’arrivée." },
+            { "name": "Un vélo électrique (moteur)", "value": 25, "label": "25 km/h", "explain": "Au-delà de 25 km/h, le moteur se coupe : la norme l’impose. Bolt le doublerait." },
+            { "name": "Un guépard", "value": 110, "label": "plus de 110 km/h", "explain": "Le plus rapide des animaux terrestres, mais seulement quelques secondes." },
+            { "name": "Un faucon pèlerin en piqué", "value": 389, "label": "389 km/h", "explain": "Record mesuré en piqué. Il vit aussi en France, sur les falaises et les cathédrales." },
+            { "name": "Un TGV en service", "value": 320, "label": "320 km/h", "explain": "Sa vitesse maximale sur ligne à grande vitesse. Le faucon le double sans billet." },
+            { "name": "Un Rafale", "value": 2000, "label": "Mach 1,8, environ 2 000 km/h", "explain": "Près de deux fois la vitesse du son, en altitude." },
+            { "name": "La Station spatiale internationale", "value": 28800, "label": "28 800 km/h", "explain": "Un tour de la Terre en 92 minutes, à 400 km d’altitude." }
+          ],
+          "explain": "Pièges : le faucon pèlerin en piqué dépasse le TGV, et Usain Bolt court plus vite que le moteur d’un vélo électrique. Le TGV a déjà roulé à 574,8 km/h, mais en essai, en 2007.",
+          "source": { "title": "Futura — Quels sont les animaux les plus rapides du monde ?", "url": "https://www.futura-sciences.com/planete/questions-reponses/zoologie-sont-animaux-plus-rapides-monde-6000/" }
+        }
+      ],
+      "sources": [
+        { "title": "Futura — Quels sont les animaux les plus rapides du monde ?", "url": "https://www.futura-sciences.com/planete/questions-reponses/zoologie-sont-animaux-plus-rapides-monde-6000/" },
+        { "title": "Britannica — How fast is the world’s fastest human?", "url": "https://www.britannica.com/story/how-fast-is-the-worlds-fastest-human" },
+        { "title": "Cleanrider — Pourquoi les vélos électriques sont bridés à 25 km/h ?", "url": "https://www.cleanrider.com/actus/pourquoi-les-velos-electriques-sont-brides-a-25-km-h/" },
+        { "title": "SNCF Connect — Les trains les plus rapides", "url": "https://www.sncf-connect.com/article/trains-les-plus-rapides" },
+        { "title": "Techno-Science — Dassault Rafale", "url": "https://www.techno-science.net/fr/definitions/dassault-rafale" },
+        { "title": "ESA — Where is the International Space Station?", "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station" }
+      ]
+    }
+  ]
+}
