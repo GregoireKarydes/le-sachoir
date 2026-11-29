@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "kind": "film",
+  "style": "comic-history",
+  "slot": "origine",
+  "time": "07:45",
+  "story": {"edition": "2026-11-24", "format": "origine"},
+  "question": "Pourquoi on dit « boycotter » ?",
+  "answer": "On dit « boycotter » à cause de Charles Boycott, un régisseur anglais en Irlande : en 1880, il menace d'expulser onze familles de fermiers, alors toute la région refuse de le servir, sans violence, et la presse fait de son nom le verbe du refus collectif.",
+  "chain": [
+    "en 1880, en Irlande, le régisseur anglais Charles Boycott menace d'expulser onze familles de fermiers après une mauvaise récolte",
+    "pour le punir sans le frapper, toute la région décide de l'ignorer : ouvriers, forgeron, commerçants et facteur refusent de le servir",
+    "le refus est si total qu'il faut environ mille soldats et policiers pour protéger la récolte de son domaine",
+    "fin 1880, les journaux font de son nom un verbe : boycotter, c'est refuser en bloc d'avoir affaire à quelqu'un"
+  ],
+  "hooks": [
+    {"formula": 107, "text": "Si tu boycottes, remercie un Anglais.", "plan1": "Son nom est devenu un verbe. Pourquoi ?", "plan2": "Tu sauras enfin qui tu cites."},
+    {"formula": 104, "text": "On ne parle pas assez du fait que « boycott » est un nom de famille.", "plan1": "Et ce monsieur n'a pas aimé la suite.", "plan2": "Au prochain boycott, tu sauras qui tu cites."},
+    {"formula": 102, "text": "Mille soldats pour une récolte, mais zéro ouvrier.", "plan1": "Et tu dis son nom chaque fois que tu râles.", "plan2": "Retiens-le : c'est le roi des quiz."}
+  ],
+  "hook_formula": 107,
+  "band": "POURQUOI ON DIT\n« BOYCOTTER » ?",
+  "film": {
+    "end": {"url": "lesachoir.fr"},
+    "cast": [
+      {"name": "IRLANDE", "color": "#4F8A57"},
+      {"name": "ANGLETERRE", "color": "#B5473C"}
+    ],
+    "scene": "scene.js",
+    "direction": {
+      "idee": "Une grande feuille posée sur une table : la caméra part de la machine à café d'aujourd'hui, passe par une carte de visite, une pancarte, puis plonge sur une carte gravée de l'Irlande où un cercle de villageois de papier entoure le domaine de Boycott, avant de revenir à la machine à café.",
+      "signature": "Vue du dessus qui tourne et recule : les douze villageois de papier du cercle se retournent un à un, face cachée, et le cercle s'élargit autour du domaine resté seul. Un boycott se voit : tout le monde tourne le dos.",
+      "plans": [
+        {"plan": 0, "cadrage": "gros plan", "angle": "légèrement penché", "mouvement": "travelling latéral de droite à gauche", "transition": "ouverture directe sur la case de la machine à café", "texte": "slam", "pourquoi": "l'image 1 montre le mot dans la vie de tous les jours : Sandrine boycotte la machine à café"},
+        {"plan": 1, "cadrage": "gros plan puis plan moyen", "angle": "face", "mouvement": "panoramique vertical de la carte de visite vers le mot « boycotter » et un « ? » rouge", "transition": "coupe franche avec éclair", "texte": "type", "pourquoi": "la curiosité : un nom propre au-dessus d'un verbe, et on ne sait pas pourquoi"},
+        {"plan": 2, "cadrage": "insert", "angle": "penché qui se redresse", "mouvement": "poussée qui tourne", "transition": "volet couleur papier", "texte": "pop", "pourquoi": "le verrou : la pancarte « BOYCOTT ! » d'aujourd'hui, là où on cite le nom"},
+        {"plan": 3, "cadrage": "plan d'ensemble puis plan moyen", "angle": "vue du dessus", "mouvement": "zoom brutal avec rebond", "transition": "coupe franche avec éclair", "texte": "highlight", "pourquoi": "la réponse : la carte de l'Irlande, le domaine, et la case de Boycott plaquée sur la carte"},
+        {"plan": 4, "cadrage": "plan moyen", "angle": "de face", "mouvement": "suivi latéral le long des fermes", "transition": "coupe franche", "texte": "count", "pourquoi": "onze fermes reçoivent chacune un avis d'expulsion rouge, le compteur monte à 11"},
+        {"plan": 5, "cadrage": "gros plan puis plan large", "angle": "vue du dessus tournée qui se redresse", "mouvement": "rotation et recul lent", "transition": "iris qui se ferme puis s'ouvre", "texte": "rise", "pourquoi": "le plan signature : les villageois se retournent un à un, le cercle s'ouvre, le domaine reste seul"},
+        {"plan": 6, "cadrage": "plan moyen", "angle": "légèrement penché", "mouvement": "caméra à l'épaule et poussée qui accélère", "transition": "coupe franche", "texte": "count", "pourquoi": "le plus fou : les soldats et policiers de papier encerclent la récolte, le compteur monte à 1 000"},
+        {"plan": 7, "cadrage": "plan moyen", "angle": "face", "mouvement": "plan fixe qui casse le rythme", "transition": "bandes cinéma", "texte": "pop puis tampon", "pourquoi": "le journal de fin 1880 : le titre se tape, le tampon « BOYCOTTER » claque"},
+        {"plan": 8, "cadrage": "plan d'ensemble puis gros plan", "angle": "face", "mouvement": "long trajet au-dessus de la feuille jusqu'à la machine à café, puis dérive lente", "transition": "mouvement continu", "texte": "focus", "pourquoi": "la boucle : même cadre que le plan 0, Sandrine et son café"}
+      ]
+    },
+    "beats": [
+      {"who": "narr", "text": "Si tu boycottes, remercie un Anglais.", "set": "europe", "big": "« Je boycotte ! »", "cold": true, "speaker": 1, "emo": "fier", "tag": "Expressions", "image": {"bd": 1}},
+      {"who": "narr", "text": "Son nom est devenu un verbe. Pourquoi ?", "set": "europe", "big": "Un nom devenu verbe", "speaker": 1, "emo": "surpris"},
+      {"who": "narr", "text": "Tu sauras enfin qui tu cites.", "set": "traite", "big": "Qui tu cites vraiment", "speaker": 0, "emo": "content"},
+      {"who": "narr", "text": "On dit « boycotter » à cause de Charles Boycott, qu'un village a ignoré.", "set": "europe", "big": "Charles Boycott", "pause": 0.2, "speaker": 1, "emo": "fier", "image": {"bd": 2}},
+      {"who": "narr", "text": "En 1880, en Irlande, Boycott menace d'expulser onze familles.", "say": "En mille huit cent quatre-vingts, en Irlande, Boycott menace d'expulser onze familles.", "set": "europe", "big": "11 familles menacées", "tag": "Irlande, 1880", "speaker": 1, "emo": "fier"},
+      {"who": "narr", "text": "Alors plus personne ne le sert : ni forgeron, ni facteur.", "set": "sombre", "big": "Plus personne ne le sert", "speaker": 0, "emo": "fier", "image": {"bd": 4}},
+      {"who": "narr", "text": "Le plus fou ? Mille soldats et policiers gardent sa récolte.", "set": "europe", "big": "1 000 soldats et policiers", "speaker": 1, "emo": "surpris", "image": {"bd": 6}},
+      {"who": "narr", "text": "Fin 1880, les journaux font de son nom un verbe.", "say": "Fin mille huit cent quatre-vingts, les journaux font de son nom un verbe.", "set": "traite", "big": "Fin 1880 : un verbe", "speaker": 1, "emo": "vexe"},
+      {"who": "narr", "text": "Voilà pourquoi on dit « boycotter » : cet Anglais fut le premier boycotté.", "set": "europe", "big": "Le premier boycotté", "speaker": 1, "emo": "vexe", "image": {"bd": 8}}
+    ]
+  },
+  "caption": "Si tu boycottes, remercie un Anglais.\n\nEn 1880, en Irlande, le régisseur Charles Boycott menace d'expulser onze familles de fermiers. Toute la région décide alors de l'ignorer, sans violence : plus d'ouvriers, plus de forgeron, plus de courrier. Il faut environ mille soldats et policiers pour protéger sa récolte, et dès la fin de 1880 les journaux font de son nom un verbe.\n\nEt ça, maintenant, tu le sais. Quelle expression on décortique demain ? Écris-la en commentaire.",
+  "first_comment": "Bonus : cette récolte sous escorte a coûté environ 10 000 livres, pour des cultures qui en valaient quelques centaines. Et toi, ton dernier boycott a tenu combien de temps ?",
+  "hashtags": ["lesachoir", "culturegenerale", "expressionsfrancaises", "etymologie", "irlande"],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Boycott",
+    "https://en.wikipedia.org/wiki/Boycott",
+    "https://www.wordorigins.org/big-list-entries/boycott",
+    "https://historyireland.com/?p=6391"
+  ]
+}
