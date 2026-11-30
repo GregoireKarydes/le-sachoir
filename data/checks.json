@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T16:00+01:00",
+ "updated_at": "2026-11-30T23:07+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
   {
@@ -58,19 +58,6 @@
     "cultureg : case 5 : récitatif de 25 mots (max 20)",
     "cultureg : case 7 : récitatif de 27 mots (max 20)",
     "cultureg : case 8 : récitatif de 22 mots (max 20)"
-   ]
-  },
-  {
-   "path": "stock/dossier/20261127-1453-ia-comment-ca-pense",
-   "titles": {
-    "dossier": "Comment pense une IA ? (Pas comme vous, et votre dissertation en souffre)"
-   },
-   "errors": [],
-   "warnings": [
-    "dossier : fiche rosen : pas de silhouette marquée (grand, petit, rond, maigre, vieux…) dans « look »",
-    "dossier : case 8 : récitatif de 21 mots (max 20)",
-    "dossier : case 10 : récitatif de 21 mots (max 20)",
-    "dossier : case 20 : récitatif de 21 mots (max 20)"
    ]
   },
   {
@@ -202,12 +189,18 @@
   {
    "path": "editions/2026-11-30",
    "titles": {
+    "dossier": "Comment pense une IA ? (Pas comme vous, et votre dissertation en souffre)",
     "cultureg": "Les soldes, le seul moment où perdre de l’argent est autorisé par décret",
+    "insolite": "Les fusées européennes décollent de la jungle (parce que la Terre y court plus vite)",
     "notice": "Le savon ne lave rien : il escorte la graisse jusqu’à la sortie",
     "quiz": "Quatre phrases cultes, un seul faussaire"
    },
    "errors": [],
    "warnings": [
+    "dossier : fiche rosen : pas de silhouette marquée (grand, petit, rond, maigre, vieux…) dans « look »",
+    "dossier : case 8 : récitatif de 21 mots (max 20)",
+    "dossier : case 10 : récitatif de 21 mots (max 20)",
+    "dossier : case 20 : récitatif de 21 mots (max 20)",
     "cultureg : case 5 : récitatif de 22 mots (max 20)"
    ]
   }

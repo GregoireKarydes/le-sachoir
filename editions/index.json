@@ -1,10 +1,22 @@
 {
- "updated_at": "2026-11-30T16:00:31.958805+01:00",
+ "updated_at": "2026-11-30T23:07:43.390966+01:00",
  "editions": [
   {
    "date": "2026-11-30",
    "demo": false,
    "formats": [
+    {
+     "id": "dossier",
+     "label": "Le Grand Dossier",
+     "title": "Comment pense une IA ? (Pas comme vous, et votre dissertation en souffre)",
+     "kind": "",
+     "url": "histoires/2026-11-30-comment-pense-une-ia-pas-comme-vous-et-votre-dissertation-en-souffre/",
+     "theme": "Informatique et numérique",
+     "minutes": 5,
+     "tagline": "Un test de 1950, une machine de 5 tonnes, un Français qui lisait les chèques et une IA qui invente des livres : l’intelligence artificielle expliquée mot à mot",
+     "cases": 24,
+     "cover": "images/dossier-cover.webp"
+    },
     {
      "id": "cultureg",
      "label": "La Pilule de Culture G",
@@ -16,6 +28,18 @@
      "tagline": "Une montagne d’anoraks, un inspecteur à calendrier et deux mercredis par an",
      "cases": 8,
      "cover": "images/cultureg-cover.webp"
+    },
+    {
+     "id": "insolite",
+     "label": "L’Insolite historique",
+     "title": "Les fusées européennes décollent de la jungle (parce que la Terre y court plus vite)",
+     "kind": "",
+     "url": "histoires/2026-11-30-les-fusees-europeennes-decollent-de-la-jungle-parce-que-la-terre-y/",
+     "theme": "L’univers",
+     "minutes": 2,
+     "tagline": "Un Brestois en pull de laine, un manège géant et 460 mètres par seconde offerts",
+     "cases": 8,
+     "cover": "images/insolite-cover.webp"
     },
     {
      "id": "notice",
