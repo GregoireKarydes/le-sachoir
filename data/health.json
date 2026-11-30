@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-30T14:26:58.628003+01:00",
+ "updated_at": "2026-11-30T16:00:31.958805+01:00",
  "today": "2026-11-30",
  "problems": [
   "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)",
-  "collecte des flux d'actualité vieille de 108 h : l'Actu choisit ses sujets sans elle"
+  "collecte des flux d'actualité vieille de 110 h : l'Actu choisit ses sujets sans elle"
  ],
  "days": [
   {
@@ -134,7 +134,7 @@
  },
  "rss": {
   "collected_at": "2026-11-26T01:59:47.763604+01:00",
-  "age_hours": 108.5,
+  "age_hours": 110.0,
   "feeds": {
    "Google Actualités": 33,
    "franceinfo": 29,
