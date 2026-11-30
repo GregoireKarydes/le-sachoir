@@ -1,7 +1,485 @@
 {
   "date": "2026-11-30",
-  "status": "draft",
+  "status": "published",
   "formats": [
+    {
+      "id": "cultureg",
+      "label": "La Pilule de Culture G",
+      "title": "Les soldes, le seul moment où perdre de l’argent est autorisé par décret",
+      "tagline": "Une montagne d’anoraks, un inspecteur à calendrier et deux mercredis par an",
+      "teaser": "Sylvie veut tout brader en novembre. Un inspecteur en costume moutarde a un calendrier, un classeur et de mauvaises nouvelles.",
+      "minutes": 2,
+      "theme": "Droit",
+      "epoque": "present",
+      "art": {
+        "subject": "why sales periods in France have dates fixed by the State: selling below purchase price is forbidden all year, except during two official four-week sales periods",
+        "setting": "a small ski-gear shop in Grenoble today, crammed with racks of puffy anoraks, a wooden counter with a cash register, a glass shop door onto a snowy street",
+        "era": "present-day France, mid-November",
+        "props": {
+          "anoraks": "a huge pile of puffy anoraks in many bright colours",
+          "sign": "a large blank red cardboard sign with nothing written on it",
+          "calendar": "a giant blank paper wall calendar clipped to a thick grey binder",
+          "pricegun": "a chunky orange pricing gun"
+        }
+      },
+      "cast": [
+        {
+          "id": "sylvie",
+          "name": "Sylvie",
+          "look": "Sylvie, a short and wiry shop owner in her fifties, a tall grey-blond beehive bun pierced with two pencils, light olive skin, a bright turquoise ski fleece as main colour, black leggings, chunky orange après-ski boots, always holding the pricegun",
+          "file": "cast/cultureg-sylvie.png",
+          "status": "done",
+          "role": "the impatient, cunning owner of the ski shop who wants to slash prices now; always hunting for a loophole, jabbing the pricegun like a weapon"
+        },
+        {
+          "id": "karim",
+          "name": "Karim",
+          "look": "Karim, a very tall, stiff and lanky inspector in his forties, completely bald shiny head, thin black pencil moustache, warm brown skin, a mustard-yellow three-piece suit as main colour, navy tie, round tortoiseshell glasses, the calendar binder always under his arm",
+          "file": "cast/cultureg-karim.png",
+          "status": "done",
+          "role": "a zealous fraud-control inspector who loves rules a little too much; stands straight as a pole, recites articles of law with quiet delight, never smiles"
+        }
+      ],
+      "cover": {
+        "prompt": "inside the crammed ski shop: Sylvie (short, wiry, grey-blond beehive bun, bright turquoise fleece) on the left, half buried in the anoraks pile, aiming the pricegun at a coat with a wild grin; on the right Karim (very tall, bald, mustard-yellow suit) leans over her, calmly holding up the calendar binder like a stop sign. medium wide shot",
+        "cast": [
+          "sylvie",
+          "karim"
+        ],
+        "file": "images/cultureg-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "qa": "ok",
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Grenoble, mi-novembre",
+          "caption": "Pourquoi les soldes ont-elles des dates fixées par l’État ? Sylvie, vendeuse de ski, croule sous les anoraks invendus.",
+          "bubbles": [
+            {
+              "who": "sylvie",
+              "text": "Demain, je solde tout à moins cinquante pour cent !",
+              "side": "l"
+            },
+            {
+              "who": "karim",
+              "text": "En novembre ? Alors je reviens demain. Avec mon classeur.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "the crammed ski shop seen from the street door. Sylvie (short, wiry, grey-blond beehive bun, bright turquoise fleece) on the left stands on top of the anoraks pile, firing the pricegun at coats with frantic energy; in the open glass door on the right, Karim (very tall, bald, thin moustache, mustard-yellow suit) has just stepped in, the calendar binder under his arm, one eyebrow raised. wide shot",
+            "cast": [
+              "sylvie",
+              "karim"
+            ],
+            "file": "images/cultureg-01.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok",
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "La règle",
+          "caption": "En France, le mot « soldes » n’a droit qu’à deux périodes de quatre semaines par an : l’hiver et l’été.",
+          "bubbles": [
+            {
+              "who": "karim",
+              "text": "Hors période, écrire « soldes », c’est jusqu’à 15 000 euros d’amende.",
+              "side": "r"
+            },
+            {
+              "who": "sylvie",
+              "text": "Alors j’écris « pas-soldes ». Avec un tiret.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "next day in the ski shop: Sylvie (short, wiry, grey-blond beehive bun, bright turquoise fleece) high up on a wobbly stepladder on the left, hanging the sign in the shop window with a sly smile; below her on the right, Karim (very tall, bald, mustard-yellow suit) taps a finger on the open calendar binder, unimpressed. low angle",
+            "cast": [
+              "sylvie",
+              "karim"
+            ],
+            "file": "images/cultureg-02.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok"
+          }
+        },
+        {
+          "n": 3,
+          "kind": "",
+          "tag": "Le vrai interdit",
+          "caption": "Pourquoi tant de règles ? Vendre moins cher qu’on a acheté, la « revente à perte », est interdit toute l’année.",
+          "bubbles": [
+            {
+              "who": "karim",
+              "text": "Une promo, oui. Sous le prix d’achat, non : 75 000 euros d’amende.",
+              "side": "r"
+            },
+            {
+              "who": "sylvie",
+              "text": "Soit 375 anoraks à 200 euros. Je m’assois.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "by the wooden counter of the ski shop: Sylvie (short, wiry, grey-blond beehive bun, bright turquoise fleece) on the left slowly melts backwards into the anoraks pile, arms limp, pricegun dangling, a light-blue sweat drop on her forehead; Karim (very tall, bald, thin moustache, mustard-yellow suit) on the right stands perfectly straight, reading from his binder with quiet delight. medium wide shot",
+            "cast": [
+              "sylvie",
+              "karim"
+            ],
+            "file": "images/cultureg-03.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok"
+          }
+        },
+        {
+          "n": 4,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Promo ou soldes : la différence",
+          "steps": [
+            "Promo : permise toute l’année, mais jamais sous le prix d’achat",
+            "Soldes : deux fois par an, quatre semaines, et là, vendre à perte est permis",
+            "Condition : des articles en vente et payés depuis au moins un mois",
+            "Impossible, donc, d’acheter du stock exprès pour le solder"
+          ],
+          "joke": "Le seul moment de l’année où perdre de l’argent est encadré par le Code de commerce."
+        },
+        {
+          "n": 5,
+          "kind": "",
+          "tag": "Le calendrier",
+          "caption": "Les soldes d’hiver commencent le 2e mercredi de janvier à 8 h, ou le 1er si le 2e tombe après le 12.",
+          "bubbles": [
+            {
+              "who": "sylvie",
+              "text": "Et en janvier 2027 ? J’ai des anoraks jusqu’au plafond.",
+              "side": "l"
+            },
+            {
+              "who": "karim",
+              "text": "Mercredi 6 janvier, 8 h pile. Pas 7 h 59.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "seen from above, the wooden counter of the ski shop with the giant calendar unfolded across it: Karim (very tall, bald, mustard-yellow suit) on the right bends stiffly over it, pointing at one square with a pen; Sylvie (short, wiry, grey-blond beehive bun, bright turquoise fleece) on the left, standing on tiptoe, circles the same square again and again with a thick marker. high angle",
+            "cast": [
+              "sylvie",
+              "karim"
+            ],
+            "file": "images/cultureg-05.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Un catalogue d’hiver des Magasins Réunis, 1908",
+          "text": "Couverture d’un catalogue de vente des Magasins Réunis de Nancy pour l’hiver 1908-1909 : un manteau « Napolitain » en imitation fourrure, à 39 francs. Vendre la saison d’hiver, c’est une vieille affaire.",
+          "photo": {
+            "commons": "File:Maison des Magasins Réunis, Nancy, Hiver 1908-1909.jpg",
+            "credit": "AnonymousUnknown author",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Maison_des_Magasins_R%C3%A9unis,_Nancy,_Hiver_1908-1909.jpg",
+            "file": "images/photo-6-maison-des-magasins-r-unis-nancy-hi.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 7,
+          "kind": "",
+          "tag": "Les exceptions",
+          "caption": "Vendre à perte reste permis si le magasin ferme, en fin de saison ou pour des produits qui s’abîment vite.",
+          "bubbles": [],
+          "image": {
+            "prompt": "Sylvie alone (short, wiry, grey-blond beehive bun pierced with pencils, bright turquoise fleece) in the ski shop, holding a puffy anorak up to her nose and sniffing it very seriously, eyes narrowed, as if checking whether it has gone off like old cheese, the anoraks pile behind her. medium close-up",
+            "cast": [
+              "sylvie"
+            ],
+            "file": "images/cultureg-07.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok"
+          }
+        },
+        {
+          "n": 8,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "Vendre à perte est interdit, sauf pendant les soldes : l’État fixe donc leurs dates, deux fois par an.",
+          "bubbles": [
+            {
+              "who": "sylvie",
+              "text": "En attendant janvier, j’en porte trois. Ça, c’est autorisé ?",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Sylvie alone (short, wiry, grey-blond beehive bun pierced with pencils) bundled in three thick puffy anoraks worn one over the other, a red one over a yellow one over a purple one, three collars visible stacked up to her chin, her body a huge round ball, arms sticking out stiffly sideways, looking straight at the reader with a defiant little smile, the pricegun in one hand; plain empty wall behind her, no signs. medium close-up",
+            "cast": [
+              "sylvie"
+            ],
+            "file": "images/cultureg-08.webp",
+            "status": "done",
+            "attempts": 1,
+            "redo": true
+          }
+        }
+      ],
+      "final": {
+        "text": "En janvier 2027, les soldes d’hiver commenceront le 6 : le 2e mercredi tombe le 13, après le 12, donc la règle avance d’une semaine.",
+        "source": "CCI Paris Île-de-France — Les soldes"
+      },
+      "story": "En France, les soldes ne sont pas une simple promotion : c’est une période fixée par la loi. Il y en a deux par an, l’hiver et l’été, de quatre semaines chacune depuis le 1er janvier 2020. Les soldes d’hiver commencent le deuxième mercredi de janvier à 8 heures, ou le premier si le deuxième tombe après le 12 janvier ; ceux d’été, le dernier mercredi de juin, ou l’avant-dernier s’il tombe après le 28 juin. Quelques départements ont des dates propres, et la vente en ligne suit les mêmes dates.\nPourquoi tant de règles ? Parce que la revente à perte, c’est-à-dire revendre un produit en l’état moins cher que son prix d’achat effectif, est interdite par l’article L. 442-5 du Code de commerce : jusqu’à 75 000 euros d’amende pour une personne, 375 000 euros pour une société. Les soldes sont l’exception principale : pendant ces semaines-là, vendre à perte devient permis.\nPour éviter les abus, les articles soldés doivent avoir été proposés à la vente et payés depuis au moins un mois avant le début des soldes : on ne peut pas acheter du stock exprès pour le solder. Utiliser le mot « soldes » hors période coûte jusqu’à 15 000 euros d’amende à un commerçant individuel et 75 000 euros à une société. D’autres exceptions existent : fermeture du magasin, fin de saison, produits démodés ou périssables. Une promotion, elle, reste possible toute l’année, mais jamais sous le prix d’achat.",
+      "sources": [
+        {
+          "title": "CCI Paris Île-de-France — Les soldes",
+          "url": "https://entreprises.cci-paris-idf.fr/fiches-pratiques/les-soldes"
+        },
+        {
+          "title": "Justice.fr — Soldes : règles à respecter",
+          "url": "https://www.justice.fr/fiche/soldes-regles-respecter"
+        },
+        {
+          "title": "Deloitte Société d’Avocats — Revente à perte : rappel de la législation applicable",
+          "url": "https://blog.avocats.deloitte.fr/revente-a-perte-rappel-de-la-legislation-applicable/"
+        },
+        {
+          "title": "Wikimedia Commons — Maison des Magasins Réunis, Nancy, Hiver 1908-1909",
+          "url": "https://download.osmand.net/wiki/File:Maison_des_Magasins_R%C3%A9unis,_Nancy,_Hiver_1908-1909.jpg"
+        }
+      ],
+      "from_stock": "20261121-2044-soldes-dates-etat"
+    },
+    {
+      "id": "notice",
+      "label": "La Notice",
+      "title": "Le savon ne lave rien : il escorte la graisse jusqu’à la sortie",
+      "tagline": "Des molécules à deux bouts, des petites billes de gras, et une belle-mère qui attend sur le trottoir",
+      "teaser": "Rémi rince ses mains noires depuis dix minutes. Sa future belle-mère arrive dans cinq. L’eau, elle, s’en fiche complètement.",
+      "minutes": 2,
+      "theme": "Médecine et santé",
+      "art": {
+        "subject": "how soap molecules, with one end that likes water and one that likes grease, wrap grease into tiny balls that water rinses away",
+        "setting": "a small car garage in Marseille, France: a metal sink with a tap, an old car with its bonnet open, a workbench, sunlight from the street through the open door",
+        "era": "today",
+        "props": {
+          "soap": "a big olive-green cube of traditional Marseille soap, with plain smooth faces",
+          "sink": "a dented grey metal workshop sink with a single tap",
+          "foam": "thick white-and-grey soap foam"
+        }
+      },
+      "cast": [
+        {
+          "id": "remi",
+          "name": "Rémi",
+          "look": "Rémi, a big burly car mechanic in his thirties, broad shoulders, light tan skin, a tall sandy-blond quiff shiny with hair gel, burgundy work shirt with rolled-up sleeves as main colour, dark grey trousers, both hands and forearms black with engine grease",
+          "file": "cast/notice-remi.png",
+          "status": "done",
+          "role": "the vain, impatient mechanic who wants everything done in three seconds; checks his quiff in every reflection, taps his foot, sighs loudly"
+        },
+        {
+          "id": "mireille",
+          "name": "Mireille",
+          "look": "Mireille, a tiny very old soap maker in her eighties, slightly hunched, pale wrinkled skin, snow-white hair in a tight round bun, cat-eye glasses on a little chain, lavender-purple apron over a white blouse as main colour, the soap always in her hands",
+          "file": "cast/notice-mireille.png",
+          "status": "done",
+          "role": "the soap maker from the shop next door, sharp-tongued and unhurried; peers over her glasses, takes her time on purpose to annoy Rémi"
+        }
+      ],
+      "cover": {
+        "prompt": "a small car garage in Marseille. Rémi (big, burly, sandy-blond gelled quiff, burgundy work shirt, black greasy hands) at the sink, holding up his black hands in despair under the running tap; tiny Mireille (very old, white bun, cat-eye glasses, lavender apron) at the open door, holding out the soap like a precious jewel, unimpressed. medium wide shot",
+        "cast": [
+          "remi",
+          "mireille"
+        ],
+        "file": "images/notice-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "qa": "ok",
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Mains noires",
+          "caption": "Rémi, garagiste marseillais, va serrer la main de sa future belle-mère. L’eau glisse sur son cambouis, la graisse des moteurs.",
+          "bubbles": [
+            {
+              "who": "remi",
+              "text": "Dix minutes que je rince. Pourquoi elles restent noires ?",
+              "side": "l"
+            },
+            {
+              "who": "mireille",
+              "text": "L’eau et le gras, c’est comme vous et la patience.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "a small car garage in Marseille, an old car with its bonnet open in the background. Rémi (big, burly, sandy-blond gelled quiff, burgundy work shirt) on the left bent over the sink, scrubbing his black greasy hands under the running tap, water beading and sliding off without effect; tiny Mireille (very old, white bun, cat-eye glasses, lavender apron) on the right leaning in the open doorway, holding the soap. wide shot",
+            "cast": [
+              "remi",
+              "mireille"
+            ],
+            "file": "images/notice-01.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok",
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "fact",
+          "tag": "Le principe",
+          "caption": "Une molécule de savon a deux bouts : une tête qui aime l’eau, une queue qui aime le gras.",
+          "bubbles": [
+            {
+              "who": "mireille",
+              "text": "Les queues plongent dans votre graisse. Les têtes restent côté eau.",
+              "side": "r"
+            },
+            {
+              "who": "remi",
+              "text": "Un pied dans chaque camp. Comme mon beau-frère.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "at the sink in the garage. Tiny Mireille (very old, white bun, cat-eye glasses, lavender apron) standing on an upturned crate on the right to reach, firmly rubbing the soap into Rémi's black hands, grey foam bubbling up; Rémi (big, burly, sandy-blond gelled quiff, burgundy work shirt) on the left, looking down at her, skeptical, one eyebrow up. medium close-up",
+            "cast": [
+              "mireille",
+              "remi"
+            ],
+            "file": "images/notice-02.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok"
+          }
+        },
+        {
+          "n": 3,
+          "kind": "explain",
+          "tag": "Le mécanisme",
+          "title": "Comment le savon emporte la graisse",
+          "steps": [
+            "En frottant, les queues du savon s’accrochent à la graisse collée à la peau",
+            "Des milliers de molécules entourent chaque goutte de gras : une micelle, une minuscule bille",
+            "Têtes tournées vers l’extérieur, la bille est maintenant attirée par l’eau",
+            "Au rinçage, l’eau emporte les billes, et la graisse avec"
+          ],
+          "joke": "La graisse ne part pas d’elle-même : elle se fait escorter dehors."
+        },
+        {
+          "n": 4,
+          "kind": "",
+          "tag": "Et les microbes ?",
+          "caption": "Certains virus, comme celui du Covid, ont une enveloppe de gras. Le savon la désorganise : ils n’infectent plus.",
+          "bubbles": [
+            {
+              "who": "mireille",
+              "text": "D’où les trente secondes de frottage. Pas trois.",
+              "side": "r"
+            },
+            {
+              "who": "remi",
+              "text": "Vingt-huit… vingt-neuf…",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "at the sink in the garage. Rémi (big, burly, sandy-blond gelled quiff, burgundy work shirt) in the foreground scrubbing furiously, foam piled up to his elbows and splashing everywhere, eyes squeezed shut, counting through clenched teeth, a light-blue sweat drop; tiny Mireille (very old, white bun, cat-eye glasses, lavender apron) in the background calmly checking her wristwatch. low angle",
+            "cast": [
+              "remi",
+              "mireille"
+            ],
+            "file": "images/notice-04.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok"
+          }
+        },
+        {
+          "n": 5,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Un vrai savon de Marseille",
+          "text": "En 1688, un édit de Louis XIV réserve le savon de Marseille aux huiles d’olive pures. Il interdit aussi d’en fabriquer l’été : la chaleur gâtait le savon.",
+          "photo": {
+            "commons": "File:Savon de Marseille.jpg",
+            "credit": "No machine-readable author provided. Dodo assumed (based on copyright claims).",
+            "license": "CC BY-SA 3.0",
+            "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Savon_de_Marseille.jpg",
+            "file": "images/photo-5-savon-de-marseille-jpg.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "Le savon tient la graisse par un bout et l’eau par l’autre : au rinçage, tout part ensemble.",
+          "bubbles": [
+            {
+              "who": "remi",
+              "text": "Trente secondes, madame. Record personnel.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "on the sunny street in front of the garage. Rémi (big, burly, sandy-blond gelled quiff perfect again, burgundy work shirt) bowing slightly and holding out one spotless gleaming clean hand, a proud grin, yellow sparkles around the hand; in the foreground a woman with a huge flowery hat seen from behind, no face visible. over-the-shoulder",
+            "cast": [
+              "remi"
+            ],
+            "file": "images/notice-06.webp",
+            "status": "done",
+            "attempts": 1,
+            "qa": "ok"
+          }
+        }
+      ],
+      "final": {
+        "text": "En 1688, un édit royal interdisait de fabriquer du savon de Marseille l’été : la chaleur abîmait le savon.",
+        "source": "Techno-Science — Savon de Marseille"
+      },
+      "story": "L’eau seule ne suffit pas à enlever la graisse : les deux ne se mélangent pas, l’eau glisse dessus. Le savon fait l’intermédiaire. Chacune de ses molécules est allongée et a deux bouts : une « tête » attirée par l’eau et repoussée par les corps gras, et une « queue » qui fait l’inverse, attirée par les graisses et repoussée par l’eau.\nQuand on se savonne, les queues plongent dans la graisse collée à la peau, tandis que les têtes restent tournées vers l’eau. Des milliers de molécules finissent par entourer chaque gouttelette de gras et l’enferment dans une minuscule bille, appelée micelle. Vue de l’extérieur, cette bille ne montre plus que des têtes qui aiment l’eau : au rinçage, l’eau l’emporte, avec la graisse prisonnière à l’intérieur.\nLe même mécanisme agit sur certains microbes. Des virus comme celui du Covid sont entourés d’une enveloppe faite de graisses : les queues du savon s’y fixent et la désorganisent, et le virus n’est plus infectieux. D’où la consigne de l’OMS : se frotter les mains au moins trente secondes, paumes, dos, entre les doigts et sous les ongles.\nÀ Marseille, le savon est une affaire d’État depuis longtemps : un édit de Louis XIV, en 1688, impose aux savonniers les seules huiles d’olive pures, et leur interdit de travailler l’été, parce que la chaleur gâtait le savon.",
+      "sources": [
+        {
+          "title": "Futura — Comment le savon lave-t-il ?",
+          "url": "https://www.futura-sciences.com/sciences/questions-reponses/chimie-savon-lave-t-il-6335/"
+        },
+        {
+          "title": "Futura — Pourquoi le savon est-il efficace contre le coronavirus ?",
+          "url": "https://www.futura-sciences.com/sante/questions-reponses/coronavirus-savon-il-efficace-coronavirus-13402/"
+        },
+        {
+          "title": "Techno-Science — Savon de Marseille",
+          "url": "https://www.techno-science.net/fr/definitions/savon-de-marseille"
+        },
+        {
+          "title": "Wikimedia Commons — Savon de Marseille (CC BY-SA 3.0)",
+          "url": "https://xn--h1ajim.xn--p1ai/%D0%A4%D0%B0%D0%B9%D0%BB:Savon_de_Marseille.jpg"
+        }
+      ],
+      "from_stock": "20261117-0153-savon-escorte-la-graisse"
+    },
     {
       "id": "quiz",
       "kind": "citation",
@@ -99,5 +577,6 @@
         }
       ]
     }
-  ]
+  ],
+  "published_at": "2026-11-30T14:21:44.495587+01:00"
 }

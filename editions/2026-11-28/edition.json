@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "status": "draft",
+  "status": "published",
   "newsletter": {
     "subject": "Samedi : 27 pays, zéro accord et un bébé Univers 🔭",
     "intro": "Samedi 28 novembre. Pendant que l’Europe recompte ses milliards, un télescope compte en milliards d’années. Chacun ses additions.",
@@ -54,7 +54,9 @@
       ],
       "cover": {
         "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid, no inset pictures. A vast summit meeting room with the table in the middle, small empty chairs all around. merz (very tall and lean, mostly bald with grey sides, rimless glasses, charcoal-blue suit) leans over the table with the plane in both hands, shaving a long curl of pale blue wood off its edge with great determination, wood shavings piling on the floor. Wide shot.",
-        "cast": ["merz"],
+        "cast": [
+          "merz"
+        ],
         "file": "images/actu-cover.webp",
         "status": "pending",
         "attempts": 0
@@ -68,15 +70,25 @@
           "major": true,
           "gag": "escalade",
           "people": [
-            { "name": "Friedrich Merz", "party": "étranger", "role": "chancelier allemand" }
+            {
+              "name": "Friedrich Merz",
+              "party": "étranger",
+              "role": "chancelier allemand"
+            }
           ],
           "caption": "Jeudi 26 novembre à Bruxelles, les 27 dirigeants européens n’ont pas trouvé d’accord sur le budget 2028-2034. Pour le chancelier allemand, Friedrich Merz, 200 milliards d’économies restent un minimum.",
           "bubbles": [
-            { "who": "merz", "text": "Moins 200 milliards, c’est un début. Maintenant, je rabote la table.", "side": "r" }
+            {
+              "who": "merz",
+              "text": "Moins 200 milliards, c’est un début. Maintenant, je rabote la table.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid of small pictures. The summit meeting room: the table already shaved into a much smaller, lopsided shape, piles of pale blue wood curls on the floor. merz (very tall and lean, mostly bald with grey sides, rimless glasses, charcoal-blue suit, sleeves rolled up) stands on the right, pushing the plane along the table edge with a satisfied, thrifty smile. Medium wide shot.",
-            "cast": ["merz"],
+            "cast": [
+              "merz"
+            ],
             "file": "images/actu-01.webp",
             "status": "pending",
             "attempts": 0
@@ -88,7 +100,9 @@
           "tag": "En vrai",
           "title": "Le bâtiment Europa, siège du Conseil européen à Bruxelles",
           "text": "C’est dans ce bâtiment, avec sa grande « lanterne » de verre, que se réunissent les dirigeants des 27 pays de l’Union.",
-          "photo": { "commons": "File:Europa building European Union Brussels 01.jpg" }
+          "photo": {
+            "commons": "File:Europa building European Union Brussels 01.jpg"
+          }
         },
         {
           "n": 3,
@@ -98,8 +112,14 @@
           "text": "Quoi : le compromis d’António Costa, président du Conseil européen, ramenait le budget à 1 780 milliards d’euros sur sept ans. Trop pour Berlin, pas assez pour Rome.\nPourquoi ça compte : il finance les aides aux agriculteurs et aux régions pauvres de 2028 à 2034.\nRepère : la Commission demandait près de 2 000 milliards ; Costa en retirait 204.\nEt maintenant : nouveau sommet les 17 et 18 décembre.",
           "due": "2026-12-18",
           "sources": [
-            { "title": "Toute l’Europe", "url": "https://www.touteleurope.eu/economie-et-social/budget-2028-2034-de-l-ue-a-des-annees-lumiere-d-un-accord-apres-un-sommet-extraordinaire-les-etats-membres-toujours-divises/" },
-            { "title": "L’Économiste Maghrébin", "url": "https://www.leconomistemaghrebin.com/2026/11/27/ue-echec-des-negociations-sur-le-budget-2028-2034/" }
+            {
+              "title": "Toute l’Europe",
+              "url": "https://www.touteleurope.eu/economie-et-social/budget-2028-2034-de-l-ue-a-des-annees-lumiere-d-un-accord-apres-un-sommet-extraordinaire-les-etats-membres-toujours-divises/"
+            },
+            {
+              "title": "L’Économiste Maghrébin",
+              "url": "https://www.leconomistemaghrebin.com/2026/11/27/ue-echec-des-negociations-sur-le-budget-2028-2034/"
+            }
           ]
         },
         {
@@ -116,8 +136,14 @@
           ],
           "text": "Ce qu’on ne sait pas encore : si un accord viendra avant le 31 décembre, comme le souhaite Emmanuel Macron.",
           "sources": [
-            { "title": "Toute l’Europe", "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/budget-europeen-ukraine-bce-les-grands-dossiers-du-sommet-europeen-des-26-et-27-novembre/" },
-            { "title": "L’Économiste Maghrébin", "url": "https://www.leconomistemaghrebin.com/2026/11/27/ue-echec-des-negociations-sur-le-budget-2028-2034/" }
+            {
+              "title": "Toute l’Europe",
+              "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/budget-europeen-ukraine-bce-les-grands-dossiers-du-sommet-europeen-des-26-et-27-novembre/"
+            },
+            {
+              "title": "L’Économiste Maghrébin",
+              "url": "https://www.leconomistemaghrebin.com/2026/11/27/ue-echec-des-negociations-sur-le-budget-2028-2034/"
+            }
           ]
         },
         {
@@ -128,11 +154,17 @@
           "gag": "bureau",
           "caption": "Jeudi 26 novembre, pendant leur pause, des policiers se sont rassemblés devant leurs commissariats : ils veulent une prime de risque à 35 % du salaire de base, contre 28,5 %.",
           "bubbles": [
-            { "who": "policier", "text": "Point revendications de 12 h à 12 h 45. Ensuite, retour en patrouille.", "side": "l" }
+            {
+              "who": "policier",
+              "text": "Point revendications de 12 h à 12 h 45. Ensuite, retour en patrouille.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid of small pictures. The pavement in front of a small police station with a blue door. policier (stocky, shaved head, thick black beard, navy-blue jacket) holds a blank white protest placard high in one hand and his half-eaten baguette sandwich in the other, glancing very seriously at the wristwatch on the arm holding the placard. Close-up.",
-            "cast": ["policier"],
+            "cast": [
+              "policier"
+            ],
             "file": "images/actu-05.webp",
             "status": "pending",
             "attempts": 0
@@ -145,8 +177,14 @@
           "title": "Les policiers veulent leur prime tout de suite",
           "text": "Quoi : le ministère de l’Intérieur propose 33,5 % en 2029, avec une première hausse en avril 2027 ; les syndicats refusent.\nPourquoi ça compte : policiers et gendarmes n’ont pas le droit de grève.\nEt maintenant : le ministère dit que les discussions continuent ; les syndicats promettent d’autres actions.",
           "sources": [
-            { "title": "Euronews", "url": "https://www.euronews.com/2026/11/27/frances-government-faces-mounting-pressure-from-both-sides-of-the-barricades" },
-            { "title": "Actu17", "url": "https://actu17.fr/societe/policiers-blesses-prime-de-risque-la-colere-des-syndicats-apres-l-audience-avec-laurent-nunez.html" }
+            {
+              "title": "Euronews",
+              "url": "https://www.euronews.com/2026/11/27/frances-government-faces-mounting-pressure-from-both-sides-of-the-barricades"
+            },
+            {
+              "title": "Actu17",
+              "url": "https://actu17.fr/societe/policiers-blesses-prime-de-risque-la-colere-des-syndicats-apres-l-audience-avec-laurent-nunez.html"
+            }
           ]
         },
         {
@@ -156,11 +194,17 @@
           "gag": "comparaison",
           "caption": "Mardi 24 novembre, l’Agence spatiale européenne a annoncé que son télescope Euclid a repéré le quasar le plus lointain connu, vu 630 millions d’années après le Big Bang.",
           "bubbles": [
-            { "who": "astronome", "text": "En gros, on vient de retrouver la photo de maternelle de l’Univers.", "side": "r" }
+            {
+              "who": "astronome",
+              "text": "En gros, on vient de retrouver la photo de maternelle de l’Univers.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid of small pictures. A dark astronomy control room seen from above: the big screen shows the quasar. astronome (small and round, curly white hair in a big bun, mustard-yellow cardigan, big red glasses) sits in front of it, holding an old silver baby-photo frame up next to the screen and wiping a happy tear, with light-blue tears. High angle.",
-            "cast": ["astronome"],
+            "cast": [
+              "astronome"
+            ],
             "file": "images/actu-07.webp",
             "status": "pending",
             "attempts": 0
@@ -172,7 +216,9 @@
           "tag": "En vrai",
           "title": "Le télescope spatial européen Euclid",
           "text": "Euclid a repéré ce quasar parmi des millions d’objets de son grand relevé du ciel.",
-          "photo": { "commons": "File:Euclid spacecraft ESA24912474.jpg" }
+          "photo": {
+            "commons": "File:Euclid spacecraft ESA24912474.jpg"
+          }
         },
         {
           "n": 9,
@@ -181,8 +227,14 @@
           "title": "Euclid bat son propre record de distance",
           "text": "Quoi : un quasar est un cœur de galaxie très brillant, nourri par un trou noir géant ; celui-ci bat un record d’Euclid.\nPourquoi ça compte : son trou noir de 360 millions de Soleils a grossi trop vite pour les modèles.\nEt maintenant : le relevé d’Euclid pourrait en livrer quelques dizaines à cette distance.",
           "sources": [
-            { "title": "ESA", "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years" },
-            { "title": "Futura", "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-telescopes-spatiaux-euclid-james-webb-decouvrent-monstre-cosmique-bouscule-theories-trous-noirs-139633/" }
+            {
+              "title": "ESA",
+              "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years"
+            },
+            {
+              "title": "Futura",
+              "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-telescopes-spatiaux-euclid-james-webb-decouvrent-monstre-cosmique-bouscule-theories-trous-noirs-139633/"
+            }
           ]
         },
         {
@@ -194,7 +246,10 @@
           "text": "Annoncé : un sommet des 27 jeudi et vendredi, à Bruxelles, sur le budget 2028-2034.\nRésultat : pas d’accord jeudi 26 novembre ; les dirigeants ne se sont pas retrouvés vendredi.",
           "of": "2026-11-22#10",
           "sources": [
-            { "title": "Toute l’Europe", "url": "https://www.touteleurope.eu/economie-et-social/budget-2028-2034-de-l-ue-a-des-annees-lumiere-d-un-accord-apres-un-sommet-extraordinaire-les-etats-membres-toujours-divises/" }
+            {
+              "title": "Toute l’Europe",
+              "url": "https://www.touteleurope.eu/economie-et-social/budget-2028-2034-de-l-ue-a-des-annees-lumiere-d-un-accord-apres-un-sommet-extraordinaire-les-etats-membres-toujours-divises/"
+            }
           ]
         }
       ],
@@ -203,14 +258,38 @@
         "source": "ESA"
       },
       "sources": [
-        { "title": "Toute l’Europe — Budget 2028-2034 de l’UE : « à des années-lumière d’un accord » après un sommet extraordinaire", "url": "https://www.touteleurope.eu/economie-et-social/budget-2028-2034-de-l-ue-a-des-annees-lumiere-d-un-accord-apres-un-sommet-extraordinaire-les-etats-membres-toujours-divises/" },
-        { "title": "Toute l’Europe — Budget européen, Ukraine, BCE : les grands dossiers du sommet des 26 et 27 novembre", "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/budget-europeen-ukraine-bce-les-grands-dossiers-du-sommet-europeen-des-26-et-27-novembre/" },
-        { "title": "L’Économiste Maghrébin — UE : échec des négociations sur le budget 2028-2034", "url": "https://www.leconomistemaghrebin.com/2026/11/27/ue-echec-des-negociations-sur-le-budget-2028-2034/" },
-        { "title": "Euronews — France’s government faces mounting pressure from both sides of the barricades", "url": "https://www.euronews.com/2026/11/27/frances-government-faces-mounting-pressure-from-both-sides-of-the-barricades" },
-        { "title": "Actu17 — Policiers blessés, prime de risque : la colère des syndicats après l’audience avec Laurent Nuñez", "url": "https://actu17.fr/societe/policiers-blesses-prime-de-risque-la-colere-des-syndicats-apres-l-audience-avec-laurent-nunez.html" },
-        { "title": "Ouest-France — Paris, Rennes, Hendaye… Les policiers manifestent devant leurs commissariats", "url": "https://ouest-france.fr/societe/police/paris-rennes-hendaye-les-policiers-manifestent-devant-leurs-commissariats-pour-demander-une-hausse-de-leur-prime-de-risque-c426356e-e985-11f1-9b33-2f81462d3339" },
-        { "title": "ESA — Euclid breaks own quasar record by 40 million years", "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years" },
-        { "title": "Futura — Euclid et James-Webb découvrent un monstre cosmique", "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-telescopes-spatiaux-euclid-james-webb-decouvrent-monstre-cosmique-bouscule-theories-trous-noirs-139633/" }
+        {
+          "title": "Toute l’Europe — Budget 2028-2034 de l’UE : « à des années-lumière d’un accord » après un sommet extraordinaire",
+          "url": "https://www.touteleurope.eu/economie-et-social/budget-2028-2034-de-l-ue-a-des-annees-lumiere-d-un-accord-apres-un-sommet-extraordinaire-les-etats-membres-toujours-divises/"
+        },
+        {
+          "title": "Toute l’Europe — Budget européen, Ukraine, BCE : les grands dossiers du sommet des 26 et 27 novembre",
+          "url": "https://www.touteleurope.eu/fonctionnement-de-l-ue/budget-europeen-ukraine-bce-les-grands-dossiers-du-sommet-europeen-des-26-et-27-novembre/"
+        },
+        {
+          "title": "L’Économiste Maghrébin — UE : échec des négociations sur le budget 2028-2034",
+          "url": "https://www.leconomistemaghrebin.com/2026/11/27/ue-echec-des-negociations-sur-le-budget-2028-2034/"
+        },
+        {
+          "title": "Euronews — France’s government faces mounting pressure from both sides of the barricades",
+          "url": "https://www.euronews.com/2026/11/27/frances-government-faces-mounting-pressure-from-both-sides-of-the-barricades"
+        },
+        {
+          "title": "Actu17 — Policiers blessés, prime de risque : la colère des syndicats après l’audience avec Laurent Nuñez",
+          "url": "https://actu17.fr/societe/policiers-blesses-prime-de-risque-la-colere-des-syndicats-apres-l-audience-avec-laurent-nunez.html"
+        },
+        {
+          "title": "Ouest-France — Paris, Rennes, Hendaye… Les policiers manifestent devant leurs commissariats",
+          "url": "https://ouest-france.fr/societe/police/paris-rennes-hendaye-les-policiers-manifestent-devant-leurs-commissariats-pour-demander-une-hausse-de-leur-prime-de-risque-c426356e-e985-11f1-9b33-2f81462d3339"
+        },
+        {
+          "title": "ESA — Euclid breaks own quasar record by 40 million years",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years"
+        },
+        {
+          "title": "Futura — Euclid et James-Webb découvrent un monstre cosmique",
+          "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-telescopes-spatiaux-euclid-james-webb-decouvrent-monstre-cosmique-bouscule-theories-trous-noirs-139633/"
+        }
       ]
     },
     {
@@ -275,15 +354,40 @@
         }
       ],
       "sources": [
-        { "title": "Time Out — Avec 102 millions de visiteurs en 2025, la France reste le pays le plus visité au monde", "url": "https://www.timeout.fr/paris/actualites/avec-102-millions-de-visiteurs-en-2025-la-france-reste-le-pays-le-plus-visite-au-monde-022426" },
-        { "title": "Techno-Science — L’autruche se cache la tête dans le sable lorsqu’elle a peur ? Faux", "url": "https://www.techno-science.net/fr/actualites/l-autruche-se-cache-la-tete-dans-le-sable-lorsqu-elle-a-peur-faux-21198" },
-        { "title": "CIO — Élection des Alpes françaises comme hôte des Jeux d’hiver de 2030", "url": "https://olympics.com/cio/news/election-par-le-cio-des-alpes-francaises-comme-hote-des-jeux-olympiques-et-paralympiques-d-hiver-de-2030" },
-        { "title": "Futura Sciences — Le Soleil est-il jaune ?", "url": "https://www.futura-sciences.com/sciences/questions-reponses/astronomie-soleil-jaune-vrai-faux-17826/" },
-        { "title": "Smithsonian Magazine — Why honey never spoils", "url": "https://www.smithsonianmag.com/smart-news/why-honey-never-spoils-1218690/" },
-        { "title": "Réussir — Cheptel bovin : la France a perdu plus d’un million de vaches en huit ans", "url": "https://www.reussir.fr/lait/cheptel-bovin-la-france-perdu-plus-dun-million-de-vaches-en-huit-ans" },
-        { "title": "Futura Sciences — Quel est le point le plus éloigné du centre de la Terre ?", "url": "https://www.futura-sciences.com/planete/questions-reponses/geologie-point-plus-eloigne-centre-terre-5734/" },
-        { "title": "Ministère de la Transition écologique — Le Grand Paris Express", "url": "https://www.ecologie.gouv.fr/politiques-publiques/transports-ile-france-grand-paris-express" }
+        {
+          "title": "Time Out — Avec 102 millions de visiteurs en 2025, la France reste le pays le plus visité au monde",
+          "url": "https://www.timeout.fr/paris/actualites/avec-102-millions-de-visiteurs-en-2025-la-france-reste-le-pays-le-plus-visite-au-monde-022426"
+        },
+        {
+          "title": "Techno-Science — L’autruche se cache la tête dans le sable lorsqu’elle a peur ? Faux",
+          "url": "https://www.techno-science.net/fr/actualites/l-autruche-se-cache-la-tete-dans-le-sable-lorsqu-elle-a-peur-faux-21198"
+        },
+        {
+          "title": "CIO — Élection des Alpes françaises comme hôte des Jeux d’hiver de 2030",
+          "url": "https://olympics.com/cio/news/election-par-le-cio-des-alpes-francaises-comme-hote-des-jeux-olympiques-et-paralympiques-d-hiver-de-2030"
+        },
+        {
+          "title": "Futura Sciences — Le Soleil est-il jaune ?",
+          "url": "https://www.futura-sciences.com/sciences/questions-reponses/astronomie-soleil-jaune-vrai-faux-17826/"
+        },
+        {
+          "title": "Smithsonian Magazine — Why honey never spoils",
+          "url": "https://www.smithsonianmag.com/smart-news/why-honey-never-spoils-1218690/"
+        },
+        {
+          "title": "Réussir — Cheptel bovin : la France a perdu plus d’un million de vaches en huit ans",
+          "url": "https://www.reussir.fr/lait/cheptel-bovin-la-france-perdu-plus-dun-million-de-vaches-en-huit-ans"
+        },
+        {
+          "title": "Futura Sciences — Quel est le point le plus éloigné du centre de la Terre ?",
+          "url": "https://www.futura-sciences.com/planete/questions-reponses/geologie-point-plus-eloigne-centre-terre-5734/"
+        },
+        {
+          "title": "Ministère de la Transition écologique — Le Grand Paris Express",
+          "url": "https://www.ecologie.gouv.fr/politiques-publiques/transports-ile-france-grand-paris-express"
+        }
       ]
     }
-  ]
+  ],
+  "published_at": "2026-11-30T14:21:44.495587+01:00"
 }

@@ -1,17 +1,7 @@
 {
- "updated_at": "2026-11-26T14:39+01:00",
+ "updated_at": "2026-11-30T14:21+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
-  {
-   "path": "stock/cultureg/20261121-2044-soldes-dates-etat",
-   "titles": {
-    "cultureg": "Les soldes, le seul moment où perdre de l’argent est autorisé par décret"
-   },
-   "errors": [],
-   "warnings": [
-    "cultureg : case 5 : récitatif de 22 mots (max 20)"
-   ]
-  },
   {
    "path": "stock/cultureg/20261122-2042-telephone-fixe-raccroche-2030",
    "titles": {
@@ -20,6 +10,105 @@
    "errors": [],
    "warnings": [
     "cultureg : case 9 : récitatif de 21 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/cultureg/20261127-1450-plus-de-cercueils-que-de-berceaux",
+   "titles": {
+    "cultureg": "Plus de cercueils que de berceaux, et pourtant la France grandit"
+   },
+   "errors": [],
+   "warnings": [
+    "cultureg : case 3 : récitatif de 21 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/cultureg/20261127-1454-joconde-chambre-a-elle",
+   "titles": {
+    "cultureg": "La Joconde va enfin avoir sa chambre à elle (vers 2031, si tout va bien)"
+   },
+   "errors": [],
+   "warnings": [
+    "cultureg : case 2 : récitatif de 22 mots (max 20)",
+    "cultureg : case 5 : bulle de 16 mots (max 15)",
+    "cultureg : case 8 : récitatif de 23 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/cultureg/20261127-1504-moustique-tigre-ne-chez-vous",
+   "titles": {
+    "cultureg": "Le moustique tigre ne vient pas chez vous : il y est né"
+   },
+   "errors": [],
+   "warnings": [
+    "cultureg : carte « Pour briller » : redite du titre ; donner plutôt le fait le plus surprenant, celui qu'on ressort au dîner",
+    "cultureg : case 2 : récitatif de 23 mots (max 20)",
+    "cultureg : case 7 : récitatif de 22 mots (max 20)",
+    "cultureg : case 8 : récitatif de 21 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/cultureg/20261127-1506-parlement-europeen-demenage-strasbourg",
+   "titles": {
+    "cultureg": "Le Parlement européen fait ses valises tous les mois (et c’est écrit dans les traités)"
+   },
+   "errors": [],
+   "warnings": [
+    "cultureg : case 4 : récitatif de 21 mots (max 20)",
+    "cultureg : case 5 : récitatif de 25 mots (max 20)",
+    "cultureg : case 7 : récitatif de 27 mots (max 20)",
+    "cultureg : case 8 : récitatif de 22 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/dossier/20261127-1453-ia-comment-ca-pense",
+   "titles": {
+    "dossier": "Comment pense une IA ? (Pas comme vous, et votre dissertation en souffre)"
+   },
+   "errors": [],
+   "warnings": [
+    "dossier : fiche rosen : pas de silhouette marquée (grand, petit, rond, maigre, vieux…) dans « look »",
+    "dossier : case 8 : récitatif de 21 mots (max 20)",
+    "dossier : case 10 : récitatif de 21 mots (max 20)",
+    "dossier : case 20 : récitatif de 21 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/dossier/20261127-1456-europe-ennemis-colocataires",
+   "titles": {
+    "dossier": "L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres)"
+   },
+   "errors": [],
+   "warnings": [
+    "dossier : case 6 : récitatif de 21 mots (max 20)",
+    "dossier : case 11 : récitatif de 27 mots (max 20)",
+    "dossier : case 16 : récitatif de 21 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/dossier/20261127-1508-retour-sur-la-lune",
+   "titles": {
+    "dossier": "Retour sur la Lune : 56 ans pour retrouver les clés (et une place au pôle Sud)"
+   },
+   "errors": [],
+   "warnings": [
+    "dossier : case 2 : récitatif de 21 mots (max 20)",
+    "dossier : case 4 : récitatif de 22 mots (max 20)",
+    "dossier : case 8 : récitatif de 22 mots (max 20)",
+    "dossier : case 16 : récitatif de 21 mots (max 20)",
+    "dossier : case 18 : récitatif de 21 mots (max 20)",
+    "dossier : case 21 : récitatif de 22 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/dossier/20261127-1512-haute-couture-paris",
+   "titles": {
+    "dossier": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)"
+   },
+   "errors": [],
+   "warnings": [
+    "dossier : case 10 : récitatif de 21 mots (max 20)",
+    "dossier : case 13 : récitatif de 22 mots (max 20)"
    ]
   },
   {
@@ -34,6 +123,42 @@
    ]
   },
   {
+   "path": "stock/insolite/20261127-1453-tour-eiffel-grandit-ete",
+   "titles": {
+    "insolite": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)"
+   },
+   "errors": [],
+   "warnings": [
+    "insolite : case 2 : récitatif de 24 mots (max 20)",
+    "insolite : case 4 : récitatif de 21 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/insolite/20261127-1455-france-championne-ronds-points",
+   "titles": {
+    "insolite": "La France, championne du monde de tourner en rond"
+   },
+   "errors": [],
+   "warnings": [
+    "insolite : fiche sandrine : même tête qu'un personnage récent (black hair, purple main colour : 2026-11-18/actu, 2026-11-19/dossier, 2026-11-27/actu) ; changer coiffure ou couleur dominante",
+    "insolite : case 2 : récitatif de 23 mots (max 20)",
+    "insolite : case 4 : récitatif de 24 mots (max 20)",
+    "insolite : case 6 : récitatif de 22 mots (max 20)",
+    "insolite : case 7 : récitatif de 24 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/insolite/20261127-1505-seine-baignade-102-ans",
+   "titles": {
+    "insolite": "Se baigner dans la Seine : 102 ans d’interdiction, un plongeon"
+   },
+   "errors": [],
+   "warnings": [
+    "insolite : case 6 : récitatif de 23 mots (max 20)",
+    "insolite : case 7 : récitatif de 24 mots (max 20)"
+   ]
+  },
+  {
    "path": "stock/notice/20261117-2046-carte-sans-contact-sans-pile",
    "titles": {
     "notice": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille"
@@ -41,6 +166,27 @@
    "errors": [],
    "warnings": [
     "notice : case 6 : récitatif de 21 mots (max 20)"
+   ]
+  },
+  {
+   "path": "stock/notice/20261127-2040-induction-casserole-mamie",
+   "titles": {
+    "notice": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole"
+   },
+   "errors": [],
+   "warnings": [
+    "notice : fiche bastien : même tête qu'un personnage récent (brown hair, orange main colour : 2026-11-16/cultureg) ; changer coiffure ou couleur dominante",
+    "notice : case 2 : bulle de 16 mots (max 15)"
+   ]
+  },
+  {
+   "path": "stock/notice/20261127-2043-eolienne-vole-sur-place",
+   "titles": {
+    "notice": "L’éolienne ne se fait pas pousser par le vent : elle vole sur place, en rond"
+   },
+   "errors": [],
+   "warnings": [
+    "notice : fiche sanaa : même tête qu'un personnage récent (black hair, red main colour : 2026-11-16/dossier, 2026-11-16/insolite, 2026-11-17/actu) ; changer coiffure ou couleur dominante"
    ]
   },
   {
@@ -54,18 +200,15 @@
    ]
   },
   {
-   "path": "editions/2026-11-26",
+   "path": "editions/2026-11-30",
    "titles": {
-    "dossier": "Versailles : la cage dorée où Louis XIV a enfermé la noblesse (vue sur jardin incluse)",
-    "cultureg": "La forêt des Landes a été plantée sur ordre (les moutons n’ont pas eu leur mot à dire)",
-    "insolite": "Les Français ont fait moins de bébés avant tout le monde (la faute au partage des champs)",
-    "origine": "« Mettre les points sur les i » : la faute aux moines qui écrivaient en palissade",
-    "quiz": "Quatre mots savants, douze baratins"
+    "cultureg": "Les soldes, le seul moment où perdre de l’argent est autorisé par décret",
+    "notice": "Le savon ne lave rien : il escorte la graisse jusqu’à la sortie",
+    "quiz": "Quatre phrases cultes, un seul faussaire"
    },
    "errors": [],
    "warnings": [
-    "dossier : case 7 (Pour mieux comprendre) : 72 mots (max 70)",
-    "insolite : case 1 : bulle de 16 mots (max 15)"
+    "cultureg : case 5 : récitatif de 22 mots (max 20)"
    ]
   }
  ]

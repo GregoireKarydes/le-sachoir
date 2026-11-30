@@ -1,51 +1,60 @@
 {
- "updated_at": "2026-11-26T14:39:25.299684+01:00",
- "today": "2026-11-26",
+ "updated_at": "2026-11-30T14:21:44.495587+01:00",
+ "today": "2026-11-30",
  "problems": [
-  "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
+  "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)",
+  "collecte des flux d'actualité vieille de 108 h : l'Actu choisit ses sujets sans elle"
  ],
  "days": [
   {
-   "date": "2026-11-26",
-   "status": "published",
-   "formats": {
-    "dossier": "prêt",
-    "cultureg": "prêt",
-    "insolite": "prêt",
-    "origine": "prêt",
-    "quiz": "prêt"
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "status": "draft",
-   "formats": {
-    "quiz": "prêt"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "status": "draft",
-   "formats": {
-    "quiz": "prêt"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "status": "draft",
-   "formats": {
-    "quiz": "prêt"
-   }
-  },
-  {
    "date": "2026-11-30",
+   "status": "draft",
+   "formats": {
+    "cultureg": "prêt",
+    "notice": "prêt",
+    "quiz": "prêt"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "status": "draft",
+   "formats": {
+    "quiz": "prêt"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "status": "draft",
+   "formats": {
+    "quiz": "prêt"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "status": "draft",
+   "formats": {
+    "quiz": "prêt"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "status": "draft",
+   "formats": {
+    "quiz": "prêt"
+   }
+  },
+  {
+   "date": "2026-12-05",
    "status": "draft",
    "formats": {
     "quiz": "prêt"
    }
   }
  ],
- "stock_moves": [],
+ "stock_moves": [
+  "2026-11-30/cultureg : « Les soldes, le seul moment où perdre de l’argent est autorisé par décret » prise dans la file (20261121-2044-soldes-dates-etat)",
+  "2026-11-30/notice : « Le savon ne lave rien : il escorte la graisse jusqu’à la sortie » prise dans la file (20261117-0153-savon-escorte-la-graisse)"
+ ],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -54,38 +63,36 @@
  ],
  "today_published": true,
  "today_stories": [
-  "dossier",
   "cultureg",
-  "insolite",
-  "origine"
+  "notice"
  ],
- "last_published": "2026-11-26",
+ "last_published": "2026-11-30",
  "stock": {
   "cultureg": {
-   "ready": 1,
-   "waiting": 1,
+   "ready": 0,
+   "waiting": 5,
    "blocked": 0,
-   "images_left": 3,
+   "images_left": 31,
    "focus": "20261122-2042-telephone-fixe-raccroche-2030 (3 image(s) à faire)",
-   "next": "20261121-2044-soldes-dates-etat",
+   "next": null,
    "next_redo": 0
   },
   "insolite": {
    "ready": 0,
-   "waiting": 2,
+   "waiting": 6,
    "blocked": 0,
-   "images_left": 8,
+   "images_left": 32,
    "focus": "20261121-2044-fusees-jungle-kourou (1 image(s) à faire)",
    "next": null,
    "next_redo": 0
   },
   "notice": {
-   "ready": 2,
-   "waiting": 2,
+   "ready": 1,
+   "waiting": 4,
    "blocked": 0,
-   "images_left": 12,
+   "images_left": 24,
    "focus": "20261120-2043-arc-en-ciel-accroche-a-votre-tete (6 image(s) à faire)",
-   "next": "20261117-0153-savon-escorte-la-graisse",
+   "next": "20261117-2046-carte-sans-contact-sans-pile",
    "next_redo": 0
   },
   "origine": {
@@ -95,21 +102,21 @@
    "images_left": 0,
    "focus": null,
    "next": "20261122-2046-avoir-le-cafard-baudelaire",
-   "next_redo": 0
+   "next_redo": 1
   },
   "dossier": {
    "ready": 0,
-   "waiting": 0,
+   "waiting": 4,
    "blocked": 0,
-   "images_left": 0,
-   "focus": null,
+   "images_left": 78,
+   "focus": "20261127-1453-ia-comment-ca-pense (20 image(s) à faire)",
    "next": null,
    "next_redo": 0
   }
  },
  "days_ahead_drawn": 0,
- "days_ahead_written": 0,
- "quiz_days_ahead": 4,
+ "days_ahead_written": 4,
+ "quiz_days_ahead": 5,
  "quota": {
   "day": "2026-11-26",
   "count": 38,
@@ -125,12 +132,12 @@
   "month": "2026-11",
   "spent_usd": 4.1233,
   "images": 301,
-  "today_usd": 0.18,
+  "today_usd": 0,
   "blocked": null
  },
  "rss": {
   "collected_at": "2026-11-26T01:59:47.763604+01:00",
-  "age_hours": 12.7,
+  "age_hours": 108.4,
   "feeds": {
    "Google Actualités": 33,
    "franceinfo": 29,
@@ -163,10 +170,22 @@
   "editions": 10,
   "people": [
    {
+    "name": "Donald Trump",
+    "party": "étranger",
+    "n": 2,
+    "last": "2026-11-27"
+   },
+   {
     "name": "Emmanuel Macron",
     "party": "Renaissance",
     "n": 2,
     "last": "2026-11-23"
+   },
+   {
+    "name": "Friedrich Merz",
+    "party": "étranger",
+    "n": 2,
+    "last": "2026-11-28"
    },
    {
     "name": "Aleksandar Vučić",
@@ -181,26 +200,20 @@
     "last": "2026-11-22"
    },
    {
+    "name": "David Lisnard",
+    "party": "Nouvelle Énergie",
+    "n": 1,
+    "last": "2026-11-27"
+   },
+   {
     "name": "Dominique de Villepin",
     "party": "La France humaniste",
     "n": 1,
     "last": "2026-11-21"
    },
    {
-    "name": "Donald Trump",
-    "party": "étranger",
-    "n": 1,
-    "last": "2026-11-19"
-   },
-   {
     "name": "François Ruffin",
     "party": "Debout !",
-    "n": 1,
-    "last": "2026-11-22"
-   },
-   {
-    "name": "Friedrich Merz",
-    "party": "étranger",
     "n": 1,
     "last": "2026-11-22"
    },
@@ -221,6 +234,12 @@
     "party": "étranger",
     "n": 1,
     "last": "2026-11-23"
+   },
+   {
+    "name": "Roland Lescure",
+    "party": "Renaissance",
+    "n": 1,
+    "last": "2026-11-29"
    },
    {
     "name": "Vladimir Poutine",
@@ -244,11 +263,11 @@
   "parties": [
    {
     "party": "étranger",
-    "n": 4
+    "n": 6
    },
    {
     "party": "Renaissance",
-    "n": 2
+    "n": 3
    },
    {
     "party": "Debout !",
@@ -264,6 +283,10 @@
    },
    {
     "party": "Les Écologistes",
+    "n": 1
+   },
+   {
+    "party": "Nouvelle Énergie",
     "n": 1
    }
   ]

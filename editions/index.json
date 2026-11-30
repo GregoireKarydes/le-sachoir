@@ -1,6 +1,102 @@
 {
- "updated_at": "2026-11-26T14:39:25.299684+01:00",
+ "updated_at": "2026-11-30T14:21:44.495587+01:00",
  "editions": [
+  {
+   "date": "2026-11-30",
+   "demo": false,
+   "formats": [
+    {
+     "id": "cultureg",
+     "label": "La Pilule de Culture G",
+     "title": "Les soldes, le seul moment où perdre de l’argent est autorisé par décret",
+     "kind": "",
+     "url": "histoires/2026-11-30-les-soldes-le-seul-moment-ou-perdre-de-l-argent-est-autorise/",
+     "theme": "Droit",
+     "minutes": 2,
+     "tagline": "Une montagne d’anoraks, un inspecteur à calendrier et deux mercredis par an",
+     "cases": 8,
+     "cover": "images/cultureg-cover.webp"
+    },
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "title": "Le savon ne lave rien : il escorte la graisse jusqu’à la sortie",
+     "kind": "",
+     "url": "histoires/2026-11-30-le-savon-ne-lave-rien-il-escorte-la-graisse-jusqu-a-la-sortie/",
+     "theme": "Médecine et santé",
+     "minutes": 2,
+     "tagline": "Des molécules à deux bouts, des petites billes de gras, et une belle-mère qui attend sur le trottoir",
+     "cases": 6,
+     "cover": "images/notice-cover.webp"
+    },
+    {
+     "id": "quiz",
+     "label": "Qui a dit ça ?",
+     "title": "Quatre phrases cultes, un seul faussaire",
+     "kind": "citation",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "demo": false,
+   "formats": [
+    {
+     "id": "quiz",
+     "label": "Le Chiffre",
+     "title": "Trois curseurs, aucun mètre ruban",
+     "kind": "chiffre",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "demo": false,
+   "formats": [
+    {
+     "id": "quiz",
+     "label": "Le Swipe",
+     "title": "Vrai, faux, ou politique de l’autruche ?",
+     "kind": "swipe",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "demo": false,
+   "formats": [
+    {
+     "id": "quiz",
+     "label": "Plus ou moins",
+     "title": "Huit villes, un seul recensement, aucune pitié",
+     "kind": "plusmoins",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
   {
    "date": "2026-11-26",
    "demo": false,

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "status": "draft",
+  "status": "published",
   "newsletter": {
     "subject": "Dimanche : la France recule, un astronaute monte 🚀",
     "intro": "Dimanche 29 novembre. L’économie fait deux pas en arrière, un astronaute pakistanais fait un grand pas en orbite. Chacun avance à sa façon.",
@@ -53,7 +53,9 @@
       ],
       "cover": {
         "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid, no inset pictures. A minister's press room: the chart stands on its easel in the middle. lescure (slim, salt-and-pepper hair, navy suit, bright orange tie) lifts the whole chart off the easel and turns it upside down with both hands, so the red line now seems to climb, beaming a huge salesman smile at the viewer. Wide shot.",
-        "cast": ["lescure"],
+        "cast": [
+          "lescure"
+        ],
         "file": "images/actu-cover.webp",
         "status": "pending",
         "attempts": 0
@@ -67,15 +69,25 @@
           "major": true,
           "gag": "mauvaise-foi",
           "people": [
-            { "name": "Roland Lescure", "party": "Renaissance", "role": "ministre de l’Économie et des Finances" }
+            {
+              "name": "Roland Lescure",
+              "party": "Renaissance",
+              "role": "ministre de l’Économie et des Finances"
+            }
           ],
           "caption": "Vendredi 27 novembre, l’Insee a annoncé que le PIB, la richesse produite, a reculé deux trimestres de suite : la France est en récession technique. Ministre de l’Économie : Roland Lescure.",
           "bubbles": [
-            { "who": "lescure", "text": "Retournez le graphique. Voilà : vu d’ici, c’est une reprise.", "side": "r" }
+            {
+              "who": "lescure",
+              "text": "Retournez le graphique. Voilà : vu d’ici, c’est une reprise.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid of small pictures. lescure (slim, salt-and-pepper hair, navy suit, bright orange tie) stands on the right holding the chart upside down against his chest, the red line now climbing, and taps it proudly with one finger, grinning with total confidence, one eyebrow raised. Medium close-up.",
-            "cast": ["lescure"],
+            "cast": [
+              "lescure"
+            ],
             "file": "images/actu-01.webp",
             "status": "pending",
             "attempts": 0
@@ -87,7 +99,9 @@
           "tag": "En vrai",
           "title": "Le ministère de l’Économie, à Bercy",
           "text": "Le ministère de l’Économie et des Finances avance au-dessus de la Seine, à Paris : c’est là que se prépare le budget de l’État.",
-          "photo": { "commons": "File:Paris 75012 Pont de Bercy Ministère des Finances 20100801.jpg" }
+          "photo": {
+            "commons": "File:Paris 75012 Pont de Bercy Ministère des Finances 20100801.jpg"
+          }
         },
         {
           "n": 3,
@@ -96,8 +110,14 @@
           "title": "La France officiellement en récession technique",
           "text": "Quoi : la croissance de l’été est révisée à −0,2 %, après un printemps sans croissance. Le soir, l’agence S&P a assorti la note de la France d’une perspective « négative ».\nPourquoi ça compte : moins d’activité, c’est moins d’impôts rentrés, donc un déficit plus dur à réduire.\nRepère : la première estimation, fin octobre, donnait −0,1 %.\nEt maintenant : le budget 2027, encore discuté au Parlement, devra tenir avec moins de croissance.",
           "sources": [
-            { "title": "Reuters (Boursorama)", "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-le-pib-se-contracte-de-0-2-au-t3-le-pays-en-recession-technique-109832772b3834324e520dd8927acb80" },
-            { "title": "Revolution Magazine", "url": "https://www.revolutionmagazine.com/france-recession-technique-pib-inflation-novembre-2026.html" }
+            {
+              "title": "Reuters (Boursorama)",
+              "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-le-pib-se-contracte-de-0-2-au-t3-le-pays-en-recession-technique-109832772b3834324e520dd8927acb80"
+            },
+            {
+              "title": "Revolution Magazine",
+              "url": "https://www.revolutionmagazine.com/france-recession-technique-pib-inflation-novembre-2026.html"
+            }
           ]
         },
         {
@@ -114,8 +134,14 @@
           ],
           "text": "Ce qu’on ne sait pas encore : si l’économie rebondira d’ici la fin de l’année.",
           "sources": [
-            { "title": "Reuters (Boursorama)", "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88" },
-            { "title": "France 24", "url": "https://www.france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine" }
+            {
+              "title": "Reuters (Boursorama)",
+              "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88"
+            },
+            {
+              "title": "France 24",
+              "url": "https://www.france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine"
+            }
           ]
         },
         {
@@ -125,11 +151,17 @@
           "gag": "comparaison",
           "caption": "Samedi 28 novembre, le Sénat a voté une « contribution aux frais d’incarcération » de 5 euros par jour pour les détenus condamnés qui en ont les moyens.",
           "bubbles": [
-            { "who": "detenu", "text": "À ce prix-là, j’ai droit au petit-déjeuner en cellule ?", "side": "l" }
+            {
+              "who": "detenu",
+              "text": "À ce prix-là, j’ai droit au petit-déjeuner en cellule ?",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid of small pictures. A small plain prison cell with a bunk bed and a sink, seen from above. detenu (short and round, bald, thick white walrus moustache, mustard-yellow sweatshirt) sits on the edge of the bed like a hotel guest, pressing an imaginary reception bell on the small table with one finger, chin up, waiting to be served. High angle.",
-            "cast": ["detenu"],
+            "cast": [
+              "detenu"
+            ],
             "file": "images/actu-05.webp",
             "status": "pending",
             "attempts": 0
@@ -141,7 +173,9 @@
           "tag": "En vrai",
           "title": "Le palais du Luxembourg, siège du Sénat",
           "text": "C’est dans ce palais du VIe arrondissement de Paris que les sénateurs examinent en ce moment le budget de l’État pour 2027.",
-          "photo": { "commons": "File:Palais du Luxembourg, South View 140116 1.jpg" }
+          "photo": {
+            "commons": "File:Palais du Luxembourg, South View 140116 1.jpg"
+          }
         },
         {
           "n": 7,
@@ -150,8 +184,14 @@
           "title": "Les détenus pourraient payer une part de leur prison",
           "text": "Quoi : la mesure viserait les condamnés qui travaillent en prison ou ont assez de ressources ; le gouvernement ne s’y est pas opposé.\nPourquoi ça compte : une journée de détention coûte 129 euros à l’État (chiffre 2024).\nEt maintenant : elle doit encore figurer dans la version finale du budget 2027, ce qui reste incertain.",
           "sources": [
-            { "title": "MoneyVox", "url": "https://www.moneyvox.fr/votre-argent/actualites/111475/budget-2027-le-senat-vote-un-amendement-pour-taxer-les-detenus-a-hauteur-de-cinq-euros-par-jour" },
-            { "title": "Le JDD", "url": "https://www.lejdd.fr/Societe/prison-le-senat-veut-faire-payer-5-euros-par-jour-aux-detenus-qui-en-ont-les-moyens-189867" }
+            {
+              "title": "MoneyVox",
+              "url": "https://www.moneyvox.fr/votre-argent/actualites/111475/budget-2027-le-senat-vote-un-amendement-pour-taxer-les-detenus-a-hauteur-de-cinq-euros-par-jour"
+            },
+            {
+              "title": "Le JDD",
+              "url": "https://www.lejdd.fr/Societe/prison-le-senat-veut-faire-payer-5-euros-par-jour-aux-detenus-qui-en-ont-les-moyens-189867"
+            }
           ]
         },
         {
@@ -161,11 +201,17 @@
           "gag": "escalade",
           "caption": "Mercredi 25 novembre, le Pakistanais Muhammad Zeeshan Ali est devenu le premier étranger à bord de la station chinoise. Plus de 100 plats halal sont prévus pour sa semaine.",
           "bubbles": [
-            { "who": "ali", "text": "Cent plats pour une semaine ? Il va falloir que je reste jusqu’en 2028.", "side": "r" }
+            {
+              "who": "ali",
+              "text": "Cent plats pour une semaine ? Il va falloir que je reste jusqu’en 2028.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "ONE single scene, one single picture, not a comic page: no panels, no grid of small pictures. Inside a space station module with white walls and handrails, a huge cloud of mealpacks floats everywhere. ali (lean, medium-brown skin, short black hair, neat black moustache, white flight overall with light-blue panels) floats in the middle, arms full of food pouches, more pouches drifting towards his face, eyes wide with polite panic, a light-blue sweat drop. Wide shot.",
-            "cast": ["ali"],
+            "cast": [
+              "ali"
+            ],
             "file": "images/actu-08.webp",
             "status": "pending",
             "attempts": 0
@@ -178,8 +224,14 @@
           "title": "Un premier invité étranger dans la station chinoise",
           "text": "Quoi : parti de Jiuquan, dans le nord-ouest de la Chine, avec deux Chinois, il a rejoint la station 3 h 38 après le décollage.\nPourquoi ça compte : c’est le premier Pakistanais en orbite, et la Chine ouvre pour la première fois sa station à un autre pays.\nEt maintenant : retour sur Terre après environ une semaine.",
           "sources": [
-            { "title": "Dawn", "url": "https://www.dawn.com/news/2046753/chinas-shenzhou-24-docks-with-space-station-carrying-pakistans-first-astronaut-in-orbit" },
-            { "title": "FlightGlobal", "url": "https://www.flightglobal.com/space/2026/11/chinas-shenzhou-24-docks-with-tiangong-after-launching-with-first-international-crew/" }
+            {
+              "title": "Dawn",
+              "url": "https://www.dawn.com/news/2046753/chinas-shenzhou-24-docks-with-space-station-carrying-pakistans-first-astronaut-in-orbit"
+            },
+            {
+              "title": "FlightGlobal",
+              "url": "https://www.flightglobal.com/space/2026/11/chinas-shenzhou-24-docks-with-tiangong-after-launching-with-first-international-crew/"
+            }
           ]
         }
       ],
@@ -188,14 +240,38 @@
         "source": "MoneyVox, Le JDD"
       },
       "sources": [
-        { "title": "Reuters (Boursorama) — France : le PIB se contracte de 0,2 % au T3, le pays en récession technique", "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-le-pib-se-contracte-de-0-2-au-t3-le-pays-en-recession-technique-109832772b3834324e520dd8927acb80" },
-        { "title": "Revolution Magazine — France en récession : l’Insee confirme le recul de l’économie", "url": "https://www.revolutionmagazine.com/france-recession-technique-pib-inflation-novembre-2026.html" },
-        { "title": "Reuters (Boursorama) — S&P assortit la note souveraine de la France d’une perspective négative", "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88" },
-        { "title": "France 24 — Après l’entrée de la France en récession, l’agence S&P menace de dégrader sa note souveraine", "url": "https://www.france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine" },
-        { "title": "MoneyVox — Budget 2027 : le Sénat vote un amendement pour taxer les détenus à hauteur de cinq euros par jour", "url": "https://www.moneyvox.fr/votre-argent/actualites/111475/budget-2027-le-senat-vote-un-amendement-pour-taxer-les-detenus-a-hauteur-de-cinq-euros-par-jour" },
-        { "title": "Le JDD — Prison : le Sénat veut faire payer 5 euros par jour aux détenus qui en ont les moyens", "url": "https://www.lejdd.fr/Societe/prison-le-senat-veut-faire-payer-5-euros-par-jour-aux-detenus-qui-en-ont-les-moyens-189867" },
-        { "title": "Dawn — China’s Shenzhou-24 docks with space station, carrying Pakistan’s first astronaut in orbit", "url": "https://www.dawn.com/news/2046753/chinas-shenzhou-24-docks-with-space-station-carrying-pakistans-first-astronaut-in-orbit" },
-        { "title": "FlightGlobal — China’s Shenzhou-24 docks with Tiangong after launching with first international crew", "url": "https://www.flightglobal.com/space/2026/11/chinas-shenzhou-24-docks-with-tiangong-after-launching-with-first-international-crew/" }
+        {
+          "title": "Reuters (Boursorama) — France : le PIB se contracte de 0,2 % au T3, le pays en récession technique",
+          "url": "https://www.boursorama.com/actualite-economique/actualites-amp/france-le-pib-se-contracte-de-0-2-au-t3-le-pays-en-recession-technique-109832772b3834324e520dd8927acb80"
+        },
+        {
+          "title": "Revolution Magazine — France en récession : l’Insee confirme le recul de l’économie",
+          "url": "https://www.revolutionmagazine.com/france-recession-technique-pib-inflation-novembre-2026.html"
+        },
+        {
+          "title": "Reuters (Boursorama) — S&P assortit la note souveraine de la France d’une perspective négative",
+          "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88"
+        },
+        {
+          "title": "France 24 — Après l’entrée de la France en récession, l’agence S&P menace de dégrader sa note souveraine",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine"
+        },
+        {
+          "title": "MoneyVox — Budget 2027 : le Sénat vote un amendement pour taxer les détenus à hauteur de cinq euros par jour",
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111475/budget-2027-le-senat-vote-un-amendement-pour-taxer-les-detenus-a-hauteur-de-cinq-euros-par-jour"
+        },
+        {
+          "title": "Le JDD — Prison : le Sénat veut faire payer 5 euros par jour aux détenus qui en ont les moyens",
+          "url": "https://www.lejdd.fr/Societe/prison-le-senat-veut-faire-payer-5-euros-par-jour-aux-detenus-qui-en-ont-les-moyens-189867"
+        },
+        {
+          "title": "Dawn — China’s Shenzhou-24 docks with space station, carrying Pakistan’s first astronaut in orbit",
+          "url": "https://www.dawn.com/news/2046753/chinas-shenzhou-24-docks-with-space-station-carrying-pakistans-first-astronaut-in-orbit"
+        },
+        {
+          "title": "FlightGlobal — China’s Shenzhou-24 docks with Tiangong after launching with first international crew",
+          "url": "https://www.flightglobal.com/space/2026/11/chinas-shenzhou-24-docks-with-tiangong-after-launching-with-first-international-crew/"
+        }
       ]
     },
     {
@@ -271,5 +347,6 @@
         }
       ]
     }
-  ]
+  ],
+  "published_at": "2026-11-30T14:21:44.495587+01:00"
 }
