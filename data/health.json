@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:21:44.495587+01:00",
+ "updated_at": "2026-11-30T14:26:58.628003+01:00",
  "today": "2026-11-30",
  "problems": [
   "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)",
@@ -8,7 +8,7 @@
  "days": [
   {
    "date": "2026-11-30",
-   "status": "draft",
+   "status": "published",
    "formats": {
     "cultureg": "prêt",
     "notice": "prêt",
@@ -51,10 +51,7 @@
    }
   }
  ],
- "stock_moves": [
-  "2026-11-30/cultureg : « Les soldes, le seul moment où perdre de l’argent est autorisé par décret » prise dans la file (20261121-2044-soldes-dates-etat)",
-  "2026-11-30/notice : « Le savon ne lave rien : il escorte la graisse jusqu’à la sortie » prise dans la file (20261117-0153-savon-escorte-la-graisse)"
- ],
+ "stock_moves": [],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -137,7 +134,7 @@
  },
  "rss": {
   "collected_at": "2026-11-26T01:59:47.763604+01:00",
-  "age_hours": 108.4,
+  "age_hours": 108.5,
   "feeds": {
    "Google Actualités": 33,
    "franceinfo": 29,
