@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-26T02:57:35+00:00",
+ "updated_at": "2026-11-30T13:22:14+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -54,17 +54,17 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 13,
+    "views": 15,
     "shares": 0,
     "saves": 0,
     "follows": 0,
-    "reach": 4
+    "reach": 5
    },
    "interactions": null,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0,
    "follows_per_reach": 0.0,
-   "outlier": 0.07
+   "outlier": 0.08
   },
   {
    "post": "2026-11-18",
@@ -89,13 +89,13 @@
     "views": 383,
     "shares": 0,
     "reach": 367,
-    "totalTimeWatched": 124.88,
-    "averageTimeWatched": 17.88
+    "totalTimeWatched": 114.58,
+    "averageTimeWatched": 16.37
    },
    "interactions": 6,
    "shares_per_reach": 0.0,
    "engagement_rate": 0.0163,
-   "outlier": 1.63
+   "outlier": 1.62
   },
   {
    "post": "2026-11-18-actu",
@@ -152,8 +152,8 @@
     "views": 233,
     "shares": 0,
     "reach": 210,
-    "totalTimeWatched": 25.43,
-    "averageTimeWatched": 5.96
+    "totalTimeWatched": 23,
+    "averageTimeWatched": 5.39
    },
    "interactions": 6,
    "shares_per_reach": 0.0,
@@ -211,17 +211,17 @@
    "metrics": {
     "reactions": 6,
     "comments": 0,
-    "engagementRate": 2.53,
-    "views": 237,
+    "engagementRate": 2.5,
+    "views": 240,
     "shares": 0,
     "reach": 230,
-    "totalTimeWatched": 47.5,
-    "averageTimeWatched": 10.76
+    "totalTimeWatched": 42.63,
+    "averageTimeWatched": 9.62
    },
    "interactions": 6,
    "shares_per_reach": 0.0,
    "engagement_rate": 0.0261,
-   "outlier": 1.01
+   "outlier": 1.02
   },
   {
    "post": "2026-11-19-sitcom-cultureg",
@@ -279,8 +279,8 @@
     "views": 224,
     "shares": 0,
     "reach": 224,
-    "totalTimeWatched": 48.27,
-    "averageTimeWatched": 11.63
+    "totalTimeWatched": 43.83,
+    "averageTimeWatched": 10.56
    },
    "interactions": 7,
    "shares_per_reach": 0.0,
@@ -343,8 +343,8 @@
     "views": 228,
     "shares": 0,
     "reach": 228,
-    "totalTimeWatched": 27.62,
-    "averageTimeWatched": 6.74
+    "totalTimeWatched": 25.58,
+    "averageTimeWatched": 6.24
    },
    "interactions": 4,
    "shares_per_reach": 0.0,
@@ -407,8 +407,8 @@
     "views": 259,
     "shares": 0,
     "reach": 255,
-    "totalTimeWatched": 58.93,
-    "averageTimeWatched": 12.19
+    "totalTimeWatched": 52.68,
+    "averageTimeWatched": 10.9
    },
    "interactions": 15,
    "shares_per_reach": 0.0,
@@ -467,16 +467,16 @@
    "metrics": {
     "reactions": 20,
     "comments": 0,
-    "engagementRate": 7.33,
-    "views": 273,
+    "engagementRate": 7.3,
+    "views": 274,
     "shares": 0,
-    "reach": 268,
-    "totalTimeWatched": 62.18,
-    "averageTimeWatched": 12.28
+    "reach": 269,
+    "totalTimeWatched": 55.67,
+    "averageTimeWatched": 10.99
    },
    "interactions": 20,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0746,
+   "engagement_rate": 0.0743,
    "outlier": 1.16
   },
   {
@@ -531,16 +531,16 @@
    "metrics": {
     "reactions": 11,
     "comments": 0,
-    "engagementRate": 4.62,
-    "views": 238,
+    "engagementRate": 4.6,
+    "views": 239,
     "shares": 0,
-    "reach": 238,
-    "totalTimeWatched": 40.38,
-    "averageTimeWatched": 9.39
+    "reach": 239,
+    "totalTimeWatched": 37.1,
+    "averageTimeWatched": 8.59
    },
    "interactions": 11,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0462,
+   "engagement_rate": 0.046,
    "outlier": 1.01
   },
   {
@@ -599,8 +599,8 @@
     "views": 202,
     "shares": 0,
     "reach": 199,
-    "totalTimeWatched": 48.22,
-    "averageTimeWatched": 13.27
+    "totalTimeWatched": 44.75,
+    "averageTimeWatched": 12.37
    },
    "interactions": 4,
    "shares_per_reach": 0.0,
@@ -659,16 +659,16 @@
    "metrics": {
     "reactions": 27,
     "comments": 0,
-    "engagementRate": 6.5,
-    "views": 431,
+    "engagementRate": 6.48,
+    "views": 432,
     "shares": 1,
-    "reach": 431,
-    "totalTimeWatched": 95.67,
-    "averageTimeWatched": 11.88
+    "reach": 432,
+    "totalTimeWatched": 95.68,
+    "averageTimeWatched": 11.86
    },
    "interactions": 28,
    "shares_per_reach": 0.0023,
-   "engagement_rate": 0.065,
+   "engagement_rate": 0.0648,
    "outlier": 1.83
   },
   {
@@ -723,17 +723,17 @@
    "metrics": {
     "reactions": 30,
     "comments": 0,
-    "engagementRate": 10.1,
-    "views": 297,
+    "engagementRate": 9.65,
+    "views": 311,
     "shares": 0,
-    "reach": 265,
-    "totalTimeWatched": 62.32,
-    "averageTimeWatched": 11.83
+    "reach": 293,
+    "totalTimeWatched": 63.58,
+    "averageTimeWatched": 11.7
    },
    "interactions": 30,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.1132,
-   "outlier": 1.26
+   "engagement_rate": 0.1024,
+   "outlier": 1.32
   },
   {
    "post": "2026-11-21-sitcom-origine",
@@ -824,7 +824,7 @@
     "saves": 0,
     "totalTimeWatched": 174.43,
     "averageTimeWatched": 11.41,
-    "reach": 914
+    "reach": 915
    },
    "interactions": 13,
    "shares_per_reach": 0.0,
@@ -851,17 +851,17 @@
    "metrics": {
     "reactions": 7,
     "comments": 0,
-    "engagementRate": 3.06,
-    "views": 229,
+    "engagementRate": 3.03,
+    "views": 231,
     "shares": 0,
-    "reach": 215,
-    "totalTimeWatched": 32.25,
-    "averageTimeWatched": 8.13
+    "reach": 216,
+    "totalTimeWatched": 32.3,
+    "averageTimeWatched": 8.08
    },
    "interactions": 7,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0326,
-   "outlier": 0.97
+   "engagement_rate": 0.0324,
+   "outlier": 0.98
   },
   {
    "post": "2026-11-22-sitcom-insolite",
@@ -883,18 +883,18 @@
     "reactions": 10,
     "comments": 0,
     "engagementRate": 0.86,
-    "views": 1432,
+    "views": 1434,
     "shares": 0,
     "saves": 1,
-    "totalTimeWatched": 266.02,
-    "averageTimeWatched": 12.17,
-    "reach": 1280
+    "totalTimeWatched": 266.14,
+    "averageTimeWatched": 12.15,
+    "reach": 1282
    },
    "interactions": 11,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0008,
    "engagement_rate": 0.0086,
-   "outlier": 7.78
+   "outlier": 7.79
   },
   {
    "post": "2026-11-22-sitcom-insolite",
@@ -915,16 +915,16 @@
    "metrics": {
     "reactions": 13,
     "comments": 0,
-    "engagementRate": 5.88,
-    "views": 221,
+    "engagementRate": 5.86,
+    "views": 222,
     "shares": 0,
-    "reach": 219,
-    "totalTimeWatched": 38.52,
-    "averageTimeWatched": 9.88
+    "reach": 220,
+    "totalTimeWatched": 38.55,
+    "averageTimeWatched": 9.84
    },
    "interactions": 13,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0594,
+   "engagement_rate": 0.0591,
    "outlier": 0.94
   },
   {
@@ -979,17 +979,17 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 8.12,
-    "views": 271,
+    "engagementRate": 7.94,
+    "views": 277,
     "shares": 1,
-    "reach": 249,
-    "totalTimeWatched": 59.17,
-    "averageTimeWatched": 12.2
+    "reach": 258,
+    "totalTimeWatched": 62.98,
+    "averageTimeWatched": 12.6
    },
    "interactions": 22,
-   "shares_per_reach": 0.004,
-   "engagement_rate": 0.0884,
-   "outlier": 1.15
+   "shares_per_reach": 0.0039,
+   "engagement_rate": 0.0853,
+   "outlier": 1.17
   },
   {
    "post": "2026-11-23-sitcom-cultureg",
@@ -1010,19 +1010,19 @@
    "metrics": {
     "reactions": 7,
     "comments": 0,
-    "engagementRate": 2.54,
-    "views": 633,
+    "engagementRate": 2.53,
+    "views": 634,
     "shares": 1,
     "saves": 6,
-    "totalTimeWatched": 111.39,
-    "averageTimeWatched": 12.29,
-    "reach": 552
+    "totalTimeWatched": 111.49,
+    "averageTimeWatched": 12.27,
+    "reach": 553
    },
    "interactions": 14,
    "shares_per_reach": 0.0018,
-   "saves_per_reach": 0.0109,
-   "engagement_rate": 0.0254,
-   "outlier": 3.44
+   "saves_per_reach": 0.0108,
+   "engagement_rate": 0.0253,
+   "outlier": 3.45
   },
   {
    "post": "2026-11-23-sitcom-cultureg",
@@ -1043,16 +1043,16 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 9.17,
-    "views": 229,
+    "engagementRate": 9.13,
+    "views": 230,
     "shares": 0,
-    "reach": 219,
-    "totalTimeWatched": 51.55,
-    "averageTimeWatched": 12.63
+    "reach": 221,
+    "totalTimeWatched": 51.67,
+    "averageTimeWatched": 12.61
    },
    "interactions": 21,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0959,
+   "engagement_rate": 0.095,
    "outlier": 0.97
   },
   {
@@ -1075,17 +1075,17 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 115,
+    "views": 116,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 14.61,
-    "averageTimeWatched": 8.43,
-    "reach": 104
+    "totalTimeWatched": 14.62,
+    "averageTimeWatched": 8.35,
+    "reach": 105
    },
    "interactions": null,
    "shares_per_reach": 0.0,
    "saves_per_reach": 0.0,
-   "outlier": 0.62
+   "outlier": 0.63
   },
   {
    "post": "2026-11-23-sitcom-insolite",
@@ -1106,16 +1106,16 @@
    "metrics": {
     "reactions": 9,
     "comments": 0,
-    "engagementRate": 4.72,
-    "views": 212,
+    "engagementRate": 4.69,
+    "views": 213,
     "shares": 1,
-    "reach": 199,
-    "totalTimeWatched": 36.4,
-    "averageTimeWatched": 9.54
+    "reach": 203,
+    "totalTimeWatched": 36.42,
+    "averageTimeWatched": 9.5
    },
    "interactions": 10,
-   "shares_per_reach": 0.005,
-   "engagement_rate": 0.0503,
+   "shares_per_reach": 0.0049,
+   "engagement_rate": 0.0493,
    "outlier": 0.9
   },
   {
@@ -1137,19 +1137,19 @@
    "metrics": {
     "reactions": 7,
     "comments": 0,
-    "engagementRate": 1.65,
-    "views": 541,
+    "engagementRate": 1.64,
+    "views": 542,
     "shares": 0,
     "saves": 1,
-    "totalTimeWatched": 75.25,
+    "totalTimeWatched": 75.37,
     "averageTimeWatched": 9.12,
-    "reach": 486
+    "reach": 488
    },
    "interactions": 8,
    "shares_per_reach": 0.0,
-   "saves_per_reach": 0.0021,
-   "engagement_rate": 0.0165,
-   "outlier": 2.94
+   "saves_per_reach": 0.002,
+   "engagement_rate": 0.0164,
+   "outlier": 2.95
   },
   {
    "post": "2026-11-23-sitcom-origine",
@@ -1173,13 +1173,13 @@
     "engagementRate": 8.96,
     "views": 212,
     "shares": 0,
-    "reach": 208,
+    "reach": 209,
     "totalTimeWatched": 48.48,
     "averageTimeWatched": 12.65
    },
    "interactions": 19,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0913,
+   "engagement_rate": 0.0909,
    "outlier": 0.9
   }
  ]
