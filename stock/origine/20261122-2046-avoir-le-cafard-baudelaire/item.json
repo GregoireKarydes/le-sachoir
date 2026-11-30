@@ -48,7 +48,9 @@
         "status": "done",
         "attempts": 1,
         "redo": true,
-        "via": "premium"
+        "via": "premium",
+        "redo_attempts": 1,
+        "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
       },
       "cases": [
         {

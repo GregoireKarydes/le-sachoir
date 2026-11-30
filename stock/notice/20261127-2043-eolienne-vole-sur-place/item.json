@@ -153,7 +153,13 @@
           "title": "Le premier parc éolien en mer de France",
           "text": "Au large de Saint-Nazaire, 80 éoliennes tournent depuis 2022 : c’est le premier parc éolien en mer de France. En mer, le vent est plus fort et plus régulier qu’à terre.",
           "photo": {
-            "commons": "File:SaintNazaireWindFarm.jpg"
+            "commons": "File:SaintNazaireWindFarm.jpg",
+            "credit": "European Union, Copernicus Sentinel-2 imagery",
+            "license": "Attribution",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:SaintNazaireWindFarm.jpg",
+            "file": "images/photo-5-saintnazairewindfarm-jpg.webp",
+            "status": "done"
           }
         },
         {

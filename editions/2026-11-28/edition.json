@@ -33,7 +33,7 @@
           "look": "a cartoon caricature of a very tall, lean older man, light skin, mostly bald head with short grey hair on the sides, thin rimless glasses, a dark charcoal-blue suit as main colour, white shirt, a pale sky-blue tie",
           "role": "the German chancellor who finds every budget too fat; tight-fisted and stubborn, stands very straight, already rolling up his sleeves to cut more",
           "file": "cast/actu-merz.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "policier",
@@ -58,8 +58,9 @@
           "merz"
         ],
         "file": "images/actu-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -91,7 +92,8 @@
             ],
             "file": "images/actu-01.webp",
             "status": "pending",
-            "attempts": 0
+            "attempts": 1,
+            "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
           }
         },
         {
@@ -101,7 +103,13 @@
           "title": "Le bâtiment Europa, siège du Conseil européen à Bruxelles",
           "text": "C’est dans ce bâtiment, avec sa grande « lanterne » de verre, que se réunissent les dirigeants des 27 pays de l’Union.",
           "photo": {
-            "commons": "File:Europa building European Union Brussels 01.jpg"
+            "commons": "File:Europa building European Union Brussels 01.jpg",
+            "credit": "FrDr",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Europa_building_European_Union_Brussels_01.jpg",
+            "file": "images/photo-2-europa-building-european-union-brus.webp",
+            "status": "done"
           }
         },
         {
@@ -166,8 +174,8 @@
               "policier"
             ],
             "file": "images/actu-05.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -206,8 +214,8 @@
               "astronome"
             ],
             "file": "images/actu-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -217,7 +225,13 @@
           "title": "Le télescope spatial européen Euclid",
           "text": "Euclid a repéré ce quasar parmi des millions d’objets de son grand relevé du ciel.",
           "photo": {
-            "commons": "File:Euclid spacecraft ESA24912474.jpg"
+            "commons": "File:Euclid spacecraft ESA24912474.jpg",
+            "credit": "European Space Agency",
+            "license": "CC BY-SA 3.0 igo",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Euclid_spacecraft_ESA24912474.jpg",
+            "file": "images/photo-8-euclid-spacecraft-esa24912474-jpg.webp",
+            "status": "done"
           }
         },
         {

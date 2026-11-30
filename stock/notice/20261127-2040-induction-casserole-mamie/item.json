@@ -154,7 +154,13 @@
           "title": "Léon Foucault, le Français des courants",
           "text": "Le physicien Léon Foucault (1819-1868), célèbre pour son pendule, a montré en 1855 qu’un disque de cuivre tournant près d’un aimant s’échauffe. Ces courants portent son nom : les courants de Foucault.",
           "photo": {
-            "commons": "File:Foucault portre crop.jpg"
+            "commons": "File:Foucault portre crop.jpg",
+            "credit": "Bertall & Cie. Fizped",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Foucault_portre_crop.jpg",
+            "file": "images/photo-5-foucault-portre-crop-jpg.webp",
+            "status": "done"
           }
         },
         {

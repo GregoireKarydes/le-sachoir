@@ -32,7 +32,7 @@
           "look": "a cartoon caricature of a slim French government minister in his late fifties, light skin, short salt-and-pepper hair neatly combed, a long narrow face with a confident grin, a navy-blue suit, a bright orange tie as main colour, white shirt",
           "role": "the economy minister who refuses to admit bad news; never loses his salesman smile, always finds the good side of a disaster",
           "file": "cast/actu-lescure.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "detenu",
@@ -58,7 +58,8 @@
         ],
         "file": "images/actu-cover.webp",
         "status": "pending",
-        "attempts": 0
+        "attempts": 1,
+        "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
       },
       "cases": [
         {
@@ -89,8 +90,9 @@
               "lescure"
             ],
             "file": "images/actu-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -100,7 +102,13 @@
           "title": "Le ministère de l’Économie, à Bercy",
           "text": "Le ministère de l’Économie et des Finances avance au-dessus de la Seine, à Paris : c’est là que se prépare le budget de l’État.",
           "photo": {
-            "commons": "File:Paris 75012 Pont de Bercy Ministère des Finances 20100801.jpg"
+            "commons": "File:Paris 75012 Pont de Bercy Ministère des Finances 20100801.jpg",
+            "credit": "besopha",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Paris_75012_Pont_de_Bercy_Minist%C3%A8re_des_Finances_20100801.jpg",
+            "file": "images/photo-2-paris-75012-pont-de-bercy-minist-re.webp",
+            "status": "done"
           }
         },
         {
@@ -164,7 +172,8 @@
             ],
             "file": "images/actu-05.webp",
             "status": "pending",
-            "attempts": 0
+            "attempts": 1,
+            "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
           }
         },
         {
@@ -174,7 +183,13 @@
           "title": "Le palais du Luxembourg, siège du Sénat",
           "text": "C’est dans ce palais du VIe arrondissement de Paris que les sénateurs examinent en ce moment le budget de l’État pour 2027.",
           "photo": {
-            "commons": "File:Palais du Luxembourg, South View 140116 1.jpg"
+            "commons": "File:Palais du Luxembourg, South View 140116 1.jpg",
+            "credit": "DXR",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Palais_du_Luxembourg,_South_View_140116_1.jpg",
+            "file": "images/photo-6-palais-du-luxembourg-south-view-140.webp",
+            "status": "done"
           }
         },
         {
@@ -213,8 +228,8 @@
               "ali"
             ],
             "file": "images/actu-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {

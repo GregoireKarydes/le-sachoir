@@ -109,7 +109,13 @@
           "title": "Le Winder Building, siège du négociateur commercial américain",
           "text": "Ce bâtiment de Washington abrite l’USTR, le service qui a mené les enquêtes et proposé les nouvelles taxes.",
           "photo": {
-            "commons": "File:Winder Building.jpg"
+            "commons": "File:Winder Building.jpg",
+            "credit": "APK",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Winder_Building.jpg",
+            "file": "images/photo-2-winder-building-jpg.webp",
+            "status": "done"
           }
         },
         {
@@ -271,7 +277,13 @@
           "title": "Dimorphos vu par DART, juste avant l’impact",
           "text": "L’une des dernières images prises par la sonde DART, le 26 septembre 2022, avant de percuter l’astéroïde.",
           "photo": {
-            "commons": "File:Last image showing all of Dimorphos by DART.png"
+            "commons": "File:Last image showing all of Dimorphos by DART.png",
+            "credit": "NASA/Johns Hopkins APL",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png",
+            "file": "images/photo-10-last-image-showing-all-of-dimorphos.webp",
+            "status": "done"
           }
         },
         {

@@ -58,7 +58,10 @@
       ],
       "cover": {
         "prompt": "an elegant 1858 Paris salon with tall mirrors. Worth (tall with a big belly, heavy moustache, floppy bottle-green velvet beret and fur-trimmed cape, yellow measuring tape) stands on the left with one arm flung out like an orchestra conductor, while Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) spins on a small round platform on the right, her skirt flaring like a bell. visual gag: Worth conducting the spin. wide shot",
-        "cast": ["worth", "marie"],
+        "cast": [
+          "worth",
+          "marie"
+        ],
         "file": "images/dossier-cover.webp",
         "status": "pending",
         "attempts": 0
@@ -70,11 +73,17 @@
           "tag": "Chapitre 1 · Un Anglais à Paris",
           "caption": "Pourquoi le monde entier regarde-t-il Paris pour savoir comment s’habiller ? Tout commence en 1846, avec un Anglais.",
           "bubbles": [
-            { "who": "worth", "text": "Je ne parle pas un mot de français. Mais j’ai du goût.", "side": "l" }
+            {
+              "who": "worth",
+              "text": "Je ne parle pas un mot de français. Mais j’ai du goût.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a busy Paris street in 1846 with tall stone buildings and horse carriages. Worth (tall with a big belly, heavy moustache, floppy bottle-green velvet beret and fur-trimmed cape, yellow measuring tape) stands on the left in the middle of the pavement holding one small battered suitcase, chin raised, gazing at the elegant passers-by as if he already owned the city. wide shot",
-            "cast": ["worth"],
+            "cast": [
+              "worth"
+            ],
             "file": "images/dossier-01.webp",
             "status": "pending",
             "attempts": 0
@@ -86,11 +95,17 @@
           "tag": "1846",
           "caption": "En 1846, Charles Frederick Worth, 20 ans, débarque à Paris sans parler français, avec 5 livres anglaises en poche.",
           "bubbles": [
-            { "who": "worth", "text": "Cinq livres. Largement de quoi conquérir Paris.", "side": "l" }
+            {
+              "who": "worth",
+              "text": "Cinq livres. Largement de quoi conquérir Paris.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "Worth (tall with a big belly, heavy moustache, floppy bottle-green velvet beret and fur-trimmed cape) sits on his suitcase on a Paris bench and proudly counts a few coins in his open palm, which hold almost nothing, while a pigeon at his feet looks at the coins with pity. visual gag: the tiny fortune. low angle",
-            "cast": ["worth"],
+            "cast": [
+              "worth"
+            ],
             "file": "images/dossier-02.webp",
             "status": "pending",
             "attempts": 0
@@ -102,12 +117,22 @@
           "tag": "L’idée",
           "caption": "Son idée : la cliente ne dicte plus sa robe. Le couturier crée, comme un artiste, et la cliente choisit.",
           "bubbles": [
-            { "who": "Une cliente", "text": "Et vous ajouterez trois volants ici.", "side": "r" },
-            { "who": "worth", "text": "Madame, je ne fais pas les volants. Je fais l’art.", "side": "l" }
+            {
+              "who": "Une cliente",
+              "text": "Et vous ajouterez trois volants ici.",
+              "side": "r"
+            },
+            {
+              "who": "worth",
+              "text": "Madame, je ne fais pas les volants. Je fais l’art.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "an elegant salon with mirrors and the roll of silk on a table. On the right a plump lady in a pink bonnet points firmly at a sketch; on the left Worth (tall with a big belly, heavy moustache, bottle-green velvet beret and fur-trimmed cape) turns his back to her with his nose in the air, one hand raised dismissively. medium shot",
-            "cast": ["worth"],
+            "cast": [
+              "worth"
+            ],
             "file": "images/dossier-03.webp",
             "status": "pending",
             "attempts": 0
@@ -119,11 +144,17 @@
           "tag": "1858",
           "caption": "En 1858, il ouvre sa maison au 7, rue de la Paix. Deux inventions vont changer la mode.",
           "bubbles": [
-            { "who": "worth", "text": "Paris ne le sait pas encore. Mais Paris m’attendait.", "side": "l" }
+            {
+              "who": "worth",
+              "text": "Paris ne le sait pas encore. Mais Paris m’attendait.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a shop front on a Paris street in 1858 with large windows and a heavy wooden door. Worth (tall with a big belly, heavy moustache, bottle-green velvet beret and fur-trimmed cape) throws both doors wide open from inside, arms outstretched, chest puffed out, as a stunned crowd of elegant ladies gathers on the pavement. medium wide shot",
-            "cast": ["worth"],
+            "cast": [
+              "worth"
+            ],
             "file": "images/dossier-04.webp",
             "status": "pending",
             "attempts": 0
@@ -135,11 +166,17 @@
           "tag": "Chapitre 2 · Les inventions de Worth",
           "caption": "Première invention : coudre une étiquette à son nom dans chaque robe, comme un peintre signe son tableau.",
           "bubbles": [
-            { "who": "worth", "text": "Une robe sans signature, c’est un tableau anonyme.", "side": "l" }
+            {
+              "who": "worth",
+              "text": "Une robe sans signature, c’est un tableau anonyme.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "Worth (tall with a big belly, heavy moustache, bottle-green velvet beret) bends over a sky-blue gown laid on a table and solemnly sews the label inside its collar with a needle held high like a painter's brush, eyes half closed with pride. medium close-up",
-            "cast": ["worth"],
+            "cast": [
+              "worth"
+            ],
             "file": "images/dossier-05.webp",
             "status": "pending",
             "attempts": 0
@@ -151,12 +188,23 @@
           "tag": "Années 1850",
           "caption": "Deuxième invention : montrer ses robes portées par une femme vivante. Son épouse, Marie Vernet, devient le premier mannequin.",
           "bubbles": [
-            { "who": "marie", "text": "Je tourne encore une fois ?", "side": "r" },
-            { "who": "worth", "text": "Douze. Et souriez.", "side": "l" }
+            {
+              "who": "marie",
+              "text": "Je tourne encore une fois ?",
+              "side": "r"
+            },
+            {
+              "who": "worth",
+              "text": "Douze. Et souriez.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "the salon with mirrors. Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) stands on the small round platform on the right, turning slowly with a polite smile; Worth (tall with a big belly, heavy moustache, bottle-green beret and cape) sits on a gilded chair on the left, twirling one finger in the air to make her turn, while two ladies watch. medium shot",
-            "cast": ["marie", "worth"],
+            "cast": [
+              "marie",
+              "worth"
+            ],
             "file": "images/dossier-06.webp",
             "status": "pending",
             "attempts": 0
@@ -170,7 +218,9 @@
           "bubbles": [],
           "image": {
             "prompt": "seen from above, Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) has just stopped spinning on the round platform: her eyes swirl with dizziness, she leans at a dangerous angle, still holding her polite smile, her skirt still swinging. visual gag: the dizzy model. high angle",
-            "cast": ["marie"],
+            "cast": [
+              "marie"
+            ],
             "file": "images/dossier-07.webp",
             "status": "pending",
             "attempts": 0
@@ -195,11 +245,17 @@
           "tag": "Second Empire",
           "caption": "Sa cliente la plus importante : l’impératrice Eugénie, épouse de Napoléon III. Worth devient son couturier attitré.",
           "bubbles": [
-            { "who": "worth", "text": "Une impératrice pour cliente. Qui dit mieux ?", "side": "l" }
+            {
+              "who": "worth",
+              "text": "Une impératrice pour cliente. Qui dit mieux ?",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a gilded Second Empire palace room. A graceful empress with auburn hair and a tiara stands in the centre in a huge white crinoline; Worth (tall with a big belly, heavy moustache, bottle-green beret and fur-trimmed cape) kneels beside her with the measuring tape, but turns his head to wink at the reader, very pleased with himself. wide shot",
-            "cast": ["worth"],
+            "cast": [
+              "worth"
+            ],
             "file": "images/dossier-09.webp",
             "status": "pending",
             "attempts": 0
@@ -211,11 +267,17 @@
           "tag": "1868",
           "caption": "En 1868, les couturiers parisiens fondent leur chambre syndicale, ancêtre de la Fédération de la haute couture et de la mode.",
           "bubbles": [
-            { "who": "Un couturier", "text": "Un syndicat de grands artistes. Les réunions vont être calmes.", "side": "r" }
+            {
+              "who": "Un couturier",
+              "text": "Un syndicat de grands artistes. Les réunions vont être calmes.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "seen from above, a round meeting table in 1868 where eight dressmakers in frock coats all talk at once, pulling a single roll of silk in every direction like a tug of war, measuring tapes flying; Worth (tall with a big belly, bottle-green beret) at the head of the table pulls the hardest. bird's-eye view",
-            "cast": ["worth"],
+            "cast": [
+              "worth"
+            ],
             "file": "images/dossier-10.webp",
             "status": "pending",
             "attempts": 0
@@ -227,11 +289,17 @@
           "tag": "Chapitre 3 · Chanel coupe court",
           "caption": "Dans les années 1910, Gabrielle Chanel ose le jersey, un tissu souple, et des coupes empruntées aux vêtements d’homme.",
           "bubbles": [
-            { "who": "chanel", "text": "On doit pouvoir s’asseoir dans une robe. Révolutionnaire, je sais.", "side": "r" }
+            {
+              "who": "chanel",
+              "text": "On doit pouvoir s’asseoir dans une robe. Révolutionnaire, je sais.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "a bright 1920s Paris boutique with a staircase of mirrors. Gabrielle Chanel (small and thin, short dark wavy bob with small black bow, cream-white jersey suit, many long pearl strings) sits casually on the stairs with her legs crossed in a supple suit, snipping the air with her scissors, while behind her a stiff old-fashioned corset hangs abandoned on a hook. medium wide shot",
-            "cast": ["chanel"],
+            "cast": [
+              "chanel"
+            ],
             "file": "images/dossier-11.webp",
             "status": "pending",
             "attempts": 0
@@ -243,7 +311,15 @@
           "tag": "Document d’époque",
           "title": "Du Chanel en jersey, en 1917",
           "text": "Illustration parue en mars 1917 dans Les Élégances parisiennes : des tenues de jour signées Chanel, vestes ceinturées et jupes amples en jersey.",
-          "photo": { "commons": "File:Chanel jersey casual wear 1917,.jpg" }
+          "photo": {
+            "commons": "File:Chanel jersey casual wear 1917,.jpg",
+            "credit": "Unknown authorUnknown author",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Chanel_jersey_casual_wear_1917,.jpg",
+            "file": "images/photo-12-chanel-jersey-casual-wear-1917-jpg.webp",
+            "status": "done"
+          }
         },
         {
           "n": 13,
@@ -251,11 +327,17 @@
           "tag": "Octobre 1926",
           "caption": "En octobre 1926, Vogue publie sa petite robe noire et la compare à la Ford T, la voiture de tout le monde.",
           "bubbles": [
-            { "who": "chanel", "text": "Simple, noire, pour toutes. Comme la voiture, sans le klaxon.", "side": "r" }
+            {
+              "who": "chanel",
+              "text": "Simple, noire, pour toutes. Comme la voiture, sans le klaxon.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "in the 1920s boutique, Gabrielle Chanel (small and thin, short dark wavy bob with small black bow, cream-white jersey suit, pearl strings) presents the blackdress on its dress form with one sweeping gesture, while parked absurdly right next to it inside the shop stands a small old black car from the 1920s. visual gag: the car in the boutique. low angle",
-            "cast": ["chanel"],
+            "cast": [
+              "chanel"
+            ],
             "file": "images/dossier-13.webp",
             "status": "pending",
             "attempts": 0
@@ -267,12 +349,22 @@
           "tag": "Le noir",
           "caption": "Le noir était la couleur du deuil et des domestiques. Chanel en fait la couleur de l’élégance.",
           "bubbles": [
-            { "who": "Une cliente", "text": "Du noir ? Mais personne n’est mort !", "side": "l" },
-            { "who": "chanel", "text": "Votre ancienne robe, si.", "side": "r" }
+            {
+              "who": "Une cliente",
+              "text": "Du noir ? Mais personne n’est mort !",
+              "side": "l"
+            },
+            {
+              "who": "chanel",
+              "text": "Votre ancienne robe, si.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "over the shoulder of a shocked lady in an enormous feathered hat and a frilly pink dress, we see Gabrielle Chanel (small and thin, short dark wavy bob, cream-white jersey suit, pearl strings) calmly cutting a large frill off the lady's sleeve with her scissors, one eyebrow raised. over-the-shoulder",
-            "cast": ["chanel"],
+            "cast": [
+              "chanel"
+            ],
             "file": "images/dossier-14.webp",
             "status": "pending",
             "attempts": 0
@@ -284,7 +376,15 @@
           "tag": "En vrai",
           "title": "Gabrielle Chanel dans l’entre-deux-guerres",
           "text": "Gabrielle Chanel pose en marinière dans l’entre-deux-guerres : une tenue simple, bien loin des crinolines du temps de Worth.",
-          "photo": { "commons": "File:Gabrielle Chanel en marinière.jpg" }
+          "photo": {
+            "commons": "File:Gabrielle Chanel en marinière.jpg",
+            "credit": "Unknown authorUnknown author",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Gabrielle_Chanel_en_marini%C3%A8re.jpg",
+            "file": "images/photo-15-gabrielle-chanel-en-marini-re-jpg.webp",
+            "status": "done"
+          }
         },
         {
           "n": 16,
@@ -292,12 +392,22 @@
           "tag": "Chapitre 4 · Le New Look",
           "caption": "Le 12 février 1947, après la guerre et ses privations, Christian Dior présente sa toute première collection à Paris.",
           "bubbles": [
-            { "who": "dior", "text": "J’ai voulu des femmes-fleurs.", "side": "r" },
-            { "who": "Une journaliste", "text": "C’est un look complètement nouveau !", "side": "l" }
+            {
+              "who": "dior",
+              "text": "J’ai voulu des femmes-fleurs.",
+              "side": "r"
+            },
+            {
+              "who": "Une journaliste",
+              "text": "C’est un look complètement nouveau !",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a 1947 salon with rows of gilt chairs full of applauding guests in hats. A model in a tight-waisted jacket and a huge flared skirt walks down the middle; Christian Dior (short and round, soft pink face, thinning light brown hair, dove-grey suit with a white buttonhole flower) peeks out shyly from behind a curtain on the right, blushing. wide shot",
-            "cast": ["dior"],
+            "cast": [
+              "dior"
+            ],
             "file": "images/dossier-16.webp",
             "status": "pending",
             "attempts": 0
@@ -309,11 +419,17 @@
           "tag": "1947",
           "caption": "Taille serrée, jupes longues et très larges, des mètres de tissu : un luxe, alors que la France rationne encore tout.",
           "bubbles": [
-            { "who": "dior", "text": "Un peu plus de tissu ici. Et là. Et partout.", "side": "r" }
+            {
+              "who": "dior",
+              "text": "Un peu plus de tissu ici. Et là. Et partout.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "in a workshop, Christian Dior (short and round, soft pink face, thinning light brown hair, dove-grey suit) stands almost buried in the fabric mountain, only his head and one arm visible, still pulling more ivory cloth from a roll with a dreamy smile. visual gag: drowning in fabric. medium shot",
-            "cast": ["dior"],
+            "cast": [
+              "dior"
+            ],
             "file": "images/dossier-17.webp",
             "status": "pending",
             "attempts": 0
@@ -327,7 +443,9 @@
           "bubbles": [],
           "image": {
             "prompt": "Christian Dior (short and round, soft pink face, thinning light brown hair, dove-grey suit) alone, frozen, mouth slightly open, slowly sinking down into an upholstered armchair whose flowery fabric is exactly the same as the fabric of his dresses, a tiny light-blue sweat drop on his forehead. close-up",
-            "cast": ["dior"],
+            "cast": [
+              "dior"
+            ],
             "file": "images/dossier-18.webp",
             "status": "pending",
             "attempts": 0
@@ -339,7 +457,11 @@
           "tag": "Chapitre 5 · Un mot protégé",
           "caption": "Depuis un décret du 23 janvier 1945, « haute couture » est une appellation protégée par la loi en France.",
           "bubbles": [
-            { "who": "Un marchand", "text": "Bon. Alors j’écris « couture à mi-hauteur ».", "side": "l" }
+            {
+              "who": "Un marchand",
+              "text": "Bon. Alors j’écris « couture à mi-hauteur ».",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a lively Paris street market. A skinny market trader with a flat cap and a striped apron on the left stands behind a stall of cheap dresses, rubbing out a sign with his sleeve, looking guilty, while a stern inspector in a grey raincoat with a notebook watches him from the right. medium wide shot",
@@ -368,7 +490,11 @@
           "tag": "Janvier et juillet",
           "caption": "Deux fois par an, en janvier et en juillet, les maisons présentent leurs collections à Paris.",
           "bubbles": [
-            { "who": "Une première main", "text": "Des semaines de couture pour trente secondes de podium. Ne trébuchez pas.", "side": "l" }
+            {
+              "who": "Une première main",
+              "text": "Des semaines de couture pour trente secondes de podium. Ne trébuchez pas.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "seen from behind, backstage at a modern Paris fashion show: a grey-haired seamstress with a pincushion on her wrist and a black smock kneels to fix the hem of a model's long gown at the very last second, just before the model steps out into the bright light of the runway. from behind",
@@ -391,11 +517,17 @@
           "tag": "Aujourd’hui",
           "caption": "En résumé : Worth invente le couturier-artiste, Chanel libère le corps, Dior le refleurit, et la loi protège le mot.",
           "bubbles": [
-            { "who": "marie", "text": "Je peux m’arrêter de tourner, maintenant ?", "side": "r" }
+            {
+              "who": "marie",
+              "text": "Je peux m’arrêter de tourner, maintenant ?",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "a sleek modern Paris runway with bright lights and a seated audience. In the middle of a line of modern models in minimalist outfits, Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) is still spinning on her little round platform from 1858, looking at the reader with a polite but exhausted face. visual gag: the 1858 model on today's runway. high angle",
-            "cast": ["marie"],
+            "cast": [
+              "marie"
+            ],
             "file": "images/dossier-23.webp",
             "status": "pending",
             "attempts": 0
@@ -408,13 +540,34 @@
       },
       "story": "Pourquoi Paris est-elle la capitale de la mode ? Tout commence avec un Anglais. En 1846, Charles Frederick Worth, 20 ans, arrive à Paris sans parler français, avec 5 livres en poche. En 1858, il ouvre sa maison au 7, rue de la Paix et change les règles : c’est le couturier qui crée, comme un artiste, et la cliente choisit. Il coud une étiquette à son nom dans ses robes et les fait présenter sur une femme vivante, son épouse Marie Vernet, considérée comme le premier mannequin. Sa cliente la plus célèbre, l’impératrice Eugénie, en fait son couturier attitré.\nAu XXe siècle, Gabrielle Chanel libère le corps : jersey souple, coupes empruntées aux hommes. En octobre 1926, Vogue compare sa petite robe noire à la Ford T. Le noir, couleur du deuil et des domestiques, devient chic.\nLe 12 février 1947, Christian Dior présente sa première collection : taille serrée, jupes immenses, des mètres de tissu alors qu’on rationne encore.\nDepuis un décret du 23 janvier 1945, « haute couture » est une appellation protégée : il faut des ateliers d’au moins 20 salariés, des défilés d’au moins 25 passages à Paris chaque saison, et un label renouvelé chaque année. Treize maisons le portent aujourd’hui.",
       "sources": [
-        { "title": "Wikipédia — Charles Frederick Worth", "url": "https://en.wikipedia.org/wiki/Charles_Frederick_Worth" },
-        { "title": "Fondation Napoléon — Le couturier Charles Frédéric Worth", "url": "https://www.napoleon.org/magazine/plaisirs-napoleoniens/le-couturier-charles-frederic-worth" },
-        { "title": "Ministère de la Culture — La haute couture, fiche de l’inventaire du patrimoine culturel immatériel", "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-haute-couture" },
-        { "title": "Fédération de la Haute Couture et de la Mode — Notre histoire", "url": "https://fhcm.paris/en/node/1936" },
-        { "title": "Smithsonian Magazine — Why Coco Chanel created the little black dress", "url": "https://www.smithsonianmag.com/smart-news/why-coco-chanel-created-lbd-180965024/" },
-        { "title": "History.com — Christian Dior launches “New Look” fashion designs", "url": "https://www.history.com/this-day-in-history/christian-dior-launches-new-look-fashion-designs" },
-        { "title": "Dior — The New Look", "url": "https://www.dior.com/en_ch/one/the-new-look" }
+        {
+          "title": "Wikipédia — Charles Frederick Worth",
+          "url": "https://en.wikipedia.org/wiki/Charles_Frederick_Worth"
+        },
+        {
+          "title": "Fondation Napoléon — Le couturier Charles Frédéric Worth",
+          "url": "https://www.napoleon.org/magazine/plaisirs-napoleoniens/le-couturier-charles-frederic-worth"
+        },
+        {
+          "title": "Ministère de la Culture — La haute couture, fiche de l’inventaire du patrimoine culturel immatériel",
+          "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-haute-couture"
+        },
+        {
+          "title": "Fédération de la Haute Couture et de la Mode — Notre histoire",
+          "url": "https://fhcm.paris/en/node/1936"
+        },
+        {
+          "title": "Smithsonian Magazine — Why Coco Chanel created the little black dress",
+          "url": "https://www.smithsonianmag.com/smart-news/why-coco-chanel-created-lbd-180965024/"
+        },
+        {
+          "title": "History.com — Christian Dior launches “New Look” fashion designs",
+          "url": "https://www.history.com/this-day-in-history/christian-dior-launches-new-look-fashion-designs"
+        },
+        {
+          "title": "Dior — The New Look",
+          "url": "https://www.dior.com/en_ch/one/the-new-look"
+        }
       ]
     }
   ]

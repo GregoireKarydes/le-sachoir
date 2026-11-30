@@ -50,7 +50,10 @@
       ],
       "cover": {
         "prompt": "a long wooden table in a bright room. Jean Monnet (short and round, bald with white moustache, chestnut-brown suit) on the left slides the lump of coal and the ingot across the table with a sly smile towards Robert Schuman (very tall and thin, bald long head, big ears, slate-grey-blue suit) who stoops to look at them shyly, blushing. visual gag: the coal treated like a precious gift. wide shot",
-        "cast": ["monnet", "schuman"],
+        "cast": [
+          "monnet",
+          "schuman"
+        ],
         "file": "images/dossier-cover.webp",
         "status": "pending",
         "attempts": 0
@@ -62,11 +65,17 @@
           "tag": "Chapitre 1 · Le même bateau",
           "caption": "Paris, printemps 1950. France et Allemagne se sont fait trois guerres en 70 ans. Comment en faire des partenaires ?",
           "bubbles": [
-            { "who": "monnet", "text": "Il faut les mettre dans le même bateau. Ou dans la même usine.", "side": "l" }
+            {
+              "who": "monnet",
+              "text": "Il faut les mettre dans le même bateau. Ou dans la même usine.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a 1950 Paris office with a big map of Europe pinned on the wall and a desk covered with papers. Jean Monnet (short and round, bald with white moustache, chestnut-brown double-breasted suit) stands on tiptoe on the left, pressing two map pins together over France and Germany with his notebook under his arm, eyes narrowed with a sly idea. wide shot",
-            "cast": ["monnet"],
+            "cast": [
+              "monnet"
+            ],
             "file": "images/dossier-01.webp",
             "status": "pending",
             "attempts": 0
@@ -78,11 +87,17 @@
           "tag": "L’idée",
           "caption": "Charbon et acier font les armes. Jean Monnet, fils d’un négociant en vins de Cognac, propose de les partager.",
           "bubbles": [
-            { "who": "monnet", "text": "Si on partage les usines, on ne peut plus se bombarder.", "side": "r" }
+            {
+              "who": "monnet",
+              "text": "Si on partage les usines, on ne peut plus se bombarder.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "Jean Monnet (short and round, bald with white moustache, chestnut-brown suit) sits at his desk holding the lump of coal in one hand and the ingot in the other, weighing them like a merchant tasting wine, with a satisfied little smile. medium close-up",
-            "cast": ["monnet"],
+            "cast": [
+              "monnet"
+            ],
             "file": "images/dossier-02.webp",
             "status": "pending",
             "attempts": 0
@@ -94,12 +109,23 @@
           "tag": "Mai 1950",
           "caption": "Monnet n’est pas ministre : il lui faut un porte-voix. Ce sera Robert Schuman, ministre des Affaires étrangères.",
           "bubbles": [
-            { "who": "schuman", "text": "Et c’est moi qui dois l’annoncer ? En public ?", "side": "r" },
-            { "who": "monnet", "text": "Vous lirez. Je chuchoterai.", "side": "l" }
+            {
+              "who": "schuman",
+              "text": "Et c’est moi qui dois l’annoncer ? En public ?",
+              "side": "r"
+            },
+            {
+              "who": "monnet",
+              "text": "Vous lirez. Je chuchoterai.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a corridor of the foreign ministry with tall doors. Jean Monnet (short and round, bald with white moustache, chestnut-brown suit) on the left stands on tiptoe to whisper into the ear of Robert Schuman (very tall and thin, stooped, bald long head, big ears, slate-grey-blue suit), who clutches his folder to his chest, looking terrified. low angle",
-            "cast": ["monnet", "schuman"],
+            "cast": [
+              "monnet",
+              "schuman"
+            ],
             "file": "images/dossier-03.webp",
             "status": "pending",
             "attempts": 0
@@ -111,11 +137,17 @@
           "tag": "9 mai 1950",
           "caption": "Le 9 mai 1950, Schuman lit le plan au Quai d’Orsay. Détail : ce ministre français a été allemand jusqu’en 1919.",
           "bubbles": [
-            { "who": "Un journaliste", "text": "Pardon ? Allemand ?", "side": "l" }
+            {
+              "who": "Un journaliste",
+              "text": "Pardon ? Allemand ?",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a gilded salon with a tall ornate clock and rows of journalists. Robert Schuman (very tall and thin, stooped, bald long head, big ears, slate-grey-blue suit) reads from his folder at a lectern, eyes down; in the foreground on the left a journalist in a trench coat freezes mid-note, pencil snapping in his hand, staring at Schuman. medium wide shot",
-            "cast": ["schuman"],
+            "cast": [
+              "schuman"
+            ],
             "file": "images/dossier-04.webp",
             "status": "pending",
             "attempts": 0
@@ -127,7 +159,15 @@
           "tag": "En vrai",
           "title": "Le vrai Robert Schuman, en 1949",
           "text": "Robert Schuman à l’ambassade de France à Washington, le 14 avril 1949, un an avant sa déclaration. Il est alors ministre des Affaires étrangères.",
-          "photo": { "commons": "File:Schuman Washington.jpg" }
+          "photo": {
+            "commons": "File:Schuman Washington.jpg",
+            "credit": "Unknown authorUnknown author",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Schuman_Washington.jpg",
+            "file": "images/photo-5-schuman-washington-jpg.webp",
+            "status": "done"
+          }
         },
         {
           "n": 6,
@@ -135,11 +175,17 @@
           "tag": "1886-1919",
           "caption": "Né au Luxembourg en 1886 d’un père lorrain, il est allemand à cause de l’annexion de la Lorraine. Français en 1919.",
           "bubbles": [
-            { "who": "schuman", "text": "Mon passeport a changé plus souvent que mon chapeau.", "side": "r" }
+            {
+              "who": "schuman",
+              "text": "Mon passeport a changé plus souvent que mon chapeau.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "a quiet Lorraine street with timbered houses. Robert Schuman (very tall and thin, stooped, bald long head, big ears, slate-grey-blue suit) stands perfectly still on his own doorstep holding his folder, while behind him a workman on a ladder swaps one plain flag on the house front for another plain flag of different colours; Schuman shrugs at the reader. from behind",
-            "cast": ["schuman"],
+            "cast": [
+              "schuman"
+            ],
             "file": "images/dossier-06.webp",
             "status": "pending",
             "attempts": 0
@@ -164,11 +210,17 @@
           "tag": "18 avril 1951",
           "caption": "Le 18 avril 1951, à Paris, six pays fondent la CECA, la Communauté européenne du charbon et de l’acier.",
           "bubbles": [
-            { "who": "monnet", "text": "Premier petit pas. J’en ai prévu quelques milliers.", "side": "l" }
+            {
+              "who": "monnet",
+              "text": "Premier petit pas. J’en ai prévu quelques milliers.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a long signing table seen from above with six ministers in dark suits bent over documents, fountain pens in hand. Standing a little behind them, Jean Monnet (short and round, bald with white moustache, chestnut-brown suit) ticks a box in his notebook, which unrolls down to the floor like an endless list. visual gag: the endless to-do list. high angle",
-            "cast": ["monnet"],
+            "cast": [
+              "monnet"
+            ],
             "file": "images/dossier-08.webp",
             "status": "pending",
             "attempts": 0
@@ -182,7 +234,9 @@
           "bubbles": [],
           "image": {
             "prompt": "a modest office in Luxembourg. Jean Monnet (short and round, bald with white moustache, chestnut-brown suit) sits behind a huge desk, lovingly polishing the lump of coal with a white handkerchief as if it were a diamond, the coal displayed on a little velvet cushion. visual gag: coal as a jewel. medium shot",
-            "cast": ["monnet"],
+            "cast": [
+              "monnet"
+            ],
             "file": "images/dossier-09.webp",
             "status": "pending",
             "attempts": 0
@@ -194,12 +248,22 @@
           "tag": "Chapitre 2 · Les coups de frein",
           "caption": "Le 30 août 1954, les députés français enterrent l’armée européenne prévue, la CED, sans même débattre du traité.",
           "bubbles": [
-            { "who": "monnet", "text": "Une armée commune, c’était un trop grand pas.", "side": "r" },
-            { "who": "Un député", "text": "On préfère marcher chacun de son côté.", "side": "l" }
+            {
+              "who": "monnet",
+              "text": "Une armée commune, c’était un trop grand pas.",
+              "side": "r"
+            },
+            {
+              "who": "Un député",
+              "text": "On préfère marcher chacun de son côté.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "the French National Assembly in 1954, a half-circle of red benches full of deputies standing and shouting, papers flying in the air. In the foreground on the right Jean Monnet (short and round, bald with white moustache, chestnut-brown suit) sits alone in the public gallery, head in his hands, his notebook closed. wide shot",
-            "cast": ["monnet"],
+            "cast": [
+              "monnet"
+            ],
             "file": "images/dossier-10.webp",
             "status": "pending",
             "attempts": 0
@@ -211,7 +275,11 @@
           "tag": "25 mars 1957",
           "caption": "Retour aux petits pas : le 25 mars 1957, le traité de Rome crée la CEE, un marché commun qui doit supprimer les droits de douane entre eux.",
           "bubbles": [
-            { "who": "Un douanier", "text": "Plus de taxes à la frontière ? Je tamponne quoi, moi ?", "side": "l" }
+            {
+              "who": "Un douanier",
+              "text": "Plus de taxes à la frontière ? Je tamponne quoi, moi ?",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a small border post in 1957 with a red-and-white barrier and a wooden hut. A thin customs officer with a big black moustache and a navy uniform cap stands by the barrier holding the stamp in both hands, looking desperately for something to stamp, while a lorry full of crates drives past without stopping. medium wide shot",
@@ -227,11 +295,17 @@
           "tag": "14 janvier 1963",
           "caption": "Le 14 janvier 1963, le président de Gaulle ferme la porte au Royaume-Uni, candidat à la CEE. Récidive en 1967.",
           "bubbles": [
-            { "who": "degaulle", "text": "Non. Et dans quatre ans, je redirai non. Pour être sûr.", "side": "r" }
+            {
+              "who": "degaulle",
+              "text": "Non. Et dans quatre ans, je redirai non. Pour être sûr.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "a grand press conference room with chandeliers kept low. Charles de Gaulle (enormously tall and stiff, long nose, khaki uniform and kepi) stands on the right behind a lectern and stretches one white-gloved arm to firmly close a tall door, while on the left a small man in a bowler hat with an umbrella is gently pushed back out of the doorway. low angle",
-            "cast": ["degaulle"],
+            "cast": [
+              "degaulle"
+            ],
             "file": "images/dossier-12.webp",
             "status": "pending",
             "attempts": 0
@@ -269,7 +343,11 @@
           "tag": "Chapitre 3 · Sans frontières",
           "caption": "En juin 1979, les Européens élisent leurs députés pour la première fois. Le 17 juillet, Simone Veil préside leur Parlement.",
           "bubbles": [
-            { "who": "Un député", "text": "Une femme au perchoir dès le premier jour. Les petits pas accélèrent.", "side": "l" }
+            {
+              "who": "Un député",
+              "text": "Une femme au perchoir dès le premier jour. Les petits pas accélèrent.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a large modern hemicycle in Strasbourg in 1979 seen from the back rows, hundreds of tiny deputies standing and applauding; far away at the presidential desk a small woman with a neat dark chignon and a pale suit raises a gavel. In the foreground on the left an old deputy with a white beard and a red tie claps with surprise. wide shot",
@@ -285,7 +363,11 @@
           "tag": "14 juin 1985",
           "caption": "Le 14 juin 1985, cinq pays signent l’accord de Schengen sur un bateau, là où se touchent Luxembourg, France et Allemagne.",
           "bubbles": [
-            { "who": "Un douanier", "text": "Supprimer les contrôles aux frontières ? Et mon tampon ?", "side": "l" }
+            {
+              "who": "Un douanier",
+              "text": "Supprimer les contrôles aux frontières ? Et mon tampon ?",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "the boat moored on a calm river between green vineyard hills. On the riverbank in the foreground on the left a customs officer with a grey moustache and a navy uniform cap hugs the stamp against his chest like a teddy bear, watching sadly as men in suits shake hands on the deck. medium shot",
@@ -301,7 +383,15 @@
           "tag": "Le vrai lieu",
           "title": "La Moselle à Schengen",
           "text": "La Moselle à Schengen, au Luxembourg : la frontière avec la France passe au milieu de la rivière. L’accord a été signé à bord du Princesse Marie-Astrid, amarré ici.",
-          "photo": { "commons": "File:Schengen Moselle 01.jpg" }
+          "photo": {
+            "commons": "File:Schengen Moselle 01.jpg",
+            "credit": "Cayambe",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Schengen_Moselle_01.jpg",
+            "file": "images/photo-17-schengen-moselle-01-jpg.webp",
+            "status": "done"
+          }
         },
         {
           "n": 18,
@@ -309,7 +399,11 @@
           "tag": "1995",
           "caption": "La convention d’application, signée en 1990, entre en vigueur en 1995 : on passe la frontière sans montrer ses papiers.",
           "bubbles": [
-            { "who": "Un douanier", "text": "Bonne route. Enfin, je suppose. Personne ne me dit plus rien.", "side": "l" }
+            {
+              "who": "Un douanier",
+              "text": "Bonne route. Enfin, je suppose. Personne ne me dit plus rien.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "an open road crossing a border with the old barrier raised for good and a hut with closed shutters. A grey-moustached customs officer in a navy uniform cap sits on a folding stool next to the hut, the stamp on his knees, waving weakly at a family car that zooms past. medium close-up",
@@ -325,7 +419,11 @@
           "tag": "Chapitre 4 · Une monnaie et des non",
           "caption": "Le 20 septembre 1992, les Français approuvent le traité de Maastricht, qui prévoit une monnaie commune : 51,04 % de oui.",
           "bubbles": [
-            { "who": "Une électrice", "text": "Un oui à un cheveu. Mais un oui.", "side": "r" }
+            {
+              "who": "Une électrice",
+              "text": "Un oui à un cheveu. Mais un oui.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "a French polling station in a school gym with a transparent ballot box. A tall woman with a grey bob and a big orange scarf on the right holds a single hair up between two fingers next to the ballot box, squinting at it, while a polling clerk with a moustache counts envelopes on the table. over-the-shoulder",
@@ -341,7 +439,11 @@
           "tag": "1er janvier 2002",
           "caption": "Le 1er janvier 2002, les pièces et billets en euros arrivent dans les poches de douze pays, dont la France.",
           "bubbles": [
-            { "who": "Une boulangère", "text": "Je convertis tout en francs. Depuis 2002. Chaque matin.", "side": "l" }
+            {
+              "who": "Une boulangère",
+              "text": "Je convertis tout en francs. Depuis 2002. Chaque matin.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a small French bakery with baguettes in baskets. A plump baker with a white flour-dusted apron and a high grey bun stands behind the counter on the left, frantically tapping on a big pocket calculator, a tiny light-blue sweat drop on her forehead, while a customer waits holding out a single coin. medium shot",
@@ -357,7 +459,11 @@
           "tag": "29 mai 2005",
           "caption": "Le 29 mai 2005, 54,67 % des Français votent non au traité établissant une Constitution pour l’Europe.",
           "bubbles": [
-            { "who": "Un électeur", "text": "Les petits pas, oui. Les grands sauts, non merci.", "side": "r" }
+            {
+              "who": "Un électeur",
+              "text": "Les petits pas, oui. Les grands sauts, non merci.",
+              "side": "r"
+            }
           ],
           "image": {
             "prompt": "outside the school polling station, a lanky young man with a black beanie and a green parka stands at the edge of a wide puddle, refusing to jump, arms crossed, while a neat stepping-stone path goes around it. visual gag: refusing the big jump. low angle",
@@ -373,7 +479,11 @@
           "tag": "31 janvier 2020",
           "caption": "Le 31 janvier 2020, le Royaume-Uni, entré en 1973, quitte l’Union : c’est le premier pays à en sortir.",
           "bubbles": [
-            { "who": "Un Anglais", "text": "Le général avait dit non. On aurait dû l’écouter… ou pas.", "side": "l" }
+            {
+              "who": "Un Anglais",
+              "text": "Le général avait dit non. On aurait dû l’écouter… ou pas.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a small man in a bowler hat with an umbrella, the same as the one pushed out of the door earlier, walks away carrying a heavy suitcase down a long empty corridor, glancing back over his shoulder with mixed feelings; at the far end of the corridor a tall door stands open. from behind",
@@ -396,7 +506,11 @@
           "tag": "Aujourd’hui",
           "caption": "En résumé : après le charbon et l’acier, l’Europe a partagé, pas à pas, son marché, ses frontières et sa monnaie.",
           "bubbles": [
-            { "who": "Un ancien douanier", "text": "Mon tampon est au musée. Moi, presque.", "side": "l" }
+            {
+              "who": "Un ancien douanier",
+              "text": "Mon tampon est au musée. Moi, presque.",
+              "side": "l"
+            }
           ],
           "image": {
             "prompt": "a small history museum in 2026. A very old man with a long white moustache, in a navy cardigan, leans on a cane in front of a glass display case where the stamp rests on a velvet cushion under a spotlight; he looks at it with tender nostalgia, a single light-blue tear on his cheek. close-up",
@@ -413,22 +527,70 @@
       },
       "story": "Comment la France et l’Allemagne, ennemies de trois guerres, ont-elles fini par partager une monnaie ? En 1950, Jean Monnet, fils d’un négociant en vins de Cognac, a une idée : le charbon et l’acier servent à faire les armes, alors mettons-les en commun. Le ministre des Affaires étrangères Robert Schuman, né au Luxembourg en 1886 et allemand jusqu’en 1919 à cause de l’annexion de la Lorraine, lit ce plan le 9 mai 1950 au Quai d’Orsay. Il veut rendre la guerre « matériellement impossible », par des « réalisations concrètes ».\nLe 18 avril 1951, six pays fondent la CECA ; Monnet préside sa Haute Autorité. Le grand pas suivant, une armée européenne, échoue le 30 août 1954 devant les députés français. On revient aux petits pas : le 25 mars 1957, le traité de Rome crée la CEE, un marché commun.\nLe général de Gaulle freine : il refuse l’entrée du Royaume-Uni en 1963, puis en 1967, et pratique en 1965 la « chaise vide », jusqu’au compromis de Luxembourg de janvier 1966. En 1979, les Européens élisent leur Parlement, présidé par Simone Veil. En 1985, l’accord de Schengen, signé sur un bateau, prépare la fin des contrôles aux frontières.\nLes Français approuvent Maastricht à 51,04 % en 1992 ; l’euro arrive dans les poches de douze pays en 2002. Mais ils rejettent la Constitution européenne en 2005, et le Royaume-Uni part en 2020. Aujourd’hui, l’Union compte 27 pays et 450 millions d’habitants.",
       "sources": [
-        { "title": "Union européenne — La déclaration Schuman, mai 1950", "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-1959/schuman-declaration-may-1950_fr" },
-        { "title": "Union européenne — Les pionniers de l’UE : Robert Schuman", "url": "https://european-union.europa.eu/system/files/2021-06/eu-pioneers-robert-schuman_fr.pdf" },
-        { "title": "France Diplomatie — La construction européenne", "url": "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/promouvoir-une-europe-souveraine/la-france-et-l-union-europeenne/la-construction-europeenne" },
-        { "title": "Parlement européen — Jean Monnet, président de la Haute Autorité de la CECA à Luxembourg (1952-1955)", "url": "https://multimedia.europarl.europa.eu/nl/photo/jean-monnet-archive-picture-of-one-of-the-founding-fathers-of-the-european-union-from-1950-the-frenchman-jean-monnet-commissioner-general-of-the-french-national-planning-board-played-an-active-role-in-the-establishment-of-the-european-coal-and-steel-community-ecsc-serving-as-president-of-the-ecsc-high-authority-in-luxembourg-from-1952-to-1955-picture-taken-in-brussels-may-11-1973_00000000_MONNET_138" },
-        { "title": "Hérodote — Jean Monnet (1888-1979), un négociant dévoué à la construction européenne", "url": "https://www.herodote.net/Un_negociant_devoue_a_la_construction_europeenne-synthese-206.php" },
-        { "title": "CVCE — Débats à l’Assemblée nationale du 30 août 1954", "url": "https://www.cvce.eu/obj/debates_in_the_national_assembly_on_30_august_1954-en-b7be6e26-f125-4f20-af78-5699906abc9a.html" },
-        { "title": "Hérodote — 25 mars 1957 : le traité de Rome", "url": "https://www.herodote.net/25_mars_1957-evenement-19570325.php" },
-        { "title": "CVCE — Conférence de presse du général de Gaulle (14 janvier 1963)", "url": "https://www.cvce.eu/obj/press_conference_held_by_general_de_gaulle_14_january_1963-en-5b5d0d35-4266-49bc-b770-b24826858e1f.html" },
-        { "title": "Wikipédia — Luxembourg compromise", "url": "https://en.wikipedia.org/wiki/Luxembourg_compromise" },
-        { "title": "CVCE — Élection de Simone Veil à la présidence du Parlement européen (17 juillet 1979)", "url": "https://www.cvce.eu/obj/election_of_simone_veil_as_president_of_the_european_parliament_17_july_1979-en-6f0908ca-d3d3-43a9-9cce-986108d0936e.html" },
-        { "title": "Luxembourg.public.lu — Schengen : 40 ans d’histoire européenne sur un bateau", "url": "https://luxembourg.public.lu/en/society-and-culture/international-openness/schengen-40-years-european-history-ship.html" },
-        { "title": "Vie publique — Les référendums de la Ve République et leurs résultats", "url": "https://www.vie-publique.fr/fiches/23970-les-referendums-de-la-ve-republique-et-leurs-resultats" },
-        { "title": "BCE — Le passage à l’euro fiduciaire en 2002", "url": "https://ecb.europa.eu/euro/changeover/2002/html/index.fr.html" },
-        { "title": "Vie publique — Brexit : retrait effectif du Royaume-Uni de l’UE le 31 janvier 2020", "url": "https://vie-publique.fr/eclairage/272932-brexit-retrait-effectif-du-royaume-uni-de-lue-le-31-janvier-2020" },
-        { "title": "Eurostat — EU population increases for the 4th consecutive year", "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250711-1" },
-        { "title": "Banque de France — La Bulgarie rejoint la zone euro", "url": "https://www.banque-france.fr/fr/actualites/la-bulgarie-rejoint-la-zone-euro" }
+        {
+          "title": "Union européenne — La déclaration Schuman, mai 1950",
+          "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-1959/schuman-declaration-may-1950_fr"
+        },
+        {
+          "title": "Union européenne — Les pionniers de l’UE : Robert Schuman",
+          "url": "https://european-union.europa.eu/system/files/2021-06/eu-pioneers-robert-schuman_fr.pdf"
+        },
+        {
+          "title": "France Diplomatie — La construction européenne",
+          "url": "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/promouvoir-une-europe-souveraine/la-france-et-l-union-europeenne/la-construction-europeenne"
+        },
+        {
+          "title": "Parlement européen — Jean Monnet, président de la Haute Autorité de la CECA à Luxembourg (1952-1955)",
+          "url": "https://multimedia.europarl.europa.eu/nl/photo/jean-monnet-archive-picture-of-one-of-the-founding-fathers-of-the-european-union-from-1950-the-frenchman-jean-monnet-commissioner-general-of-the-french-national-planning-board-played-an-active-role-in-the-establishment-of-the-european-coal-and-steel-community-ecsc-serving-as-president-of-the-ecsc-high-authority-in-luxembourg-from-1952-to-1955-picture-taken-in-brussels-may-11-1973_00000000_MONNET_138"
+        },
+        {
+          "title": "Hérodote — Jean Monnet (1888-1979), un négociant dévoué à la construction européenne",
+          "url": "https://www.herodote.net/Un_negociant_devoue_a_la_construction_europeenne-synthese-206.php"
+        },
+        {
+          "title": "CVCE — Débats à l’Assemblée nationale du 30 août 1954",
+          "url": "https://www.cvce.eu/obj/debates_in_the_national_assembly_on_30_august_1954-en-b7be6e26-f125-4f20-af78-5699906abc9a.html"
+        },
+        {
+          "title": "Hérodote — 25 mars 1957 : le traité de Rome",
+          "url": "https://www.herodote.net/25_mars_1957-evenement-19570325.php"
+        },
+        {
+          "title": "CVCE — Conférence de presse du général de Gaulle (14 janvier 1963)",
+          "url": "https://www.cvce.eu/obj/press_conference_held_by_general_de_gaulle_14_january_1963-en-5b5d0d35-4266-49bc-b770-b24826858e1f.html"
+        },
+        {
+          "title": "Wikipédia — Luxembourg compromise",
+          "url": "https://en.wikipedia.org/wiki/Luxembourg_compromise"
+        },
+        {
+          "title": "CVCE — Élection de Simone Veil à la présidence du Parlement européen (17 juillet 1979)",
+          "url": "https://www.cvce.eu/obj/election_of_simone_veil_as_president_of_the_european_parliament_17_july_1979-en-6f0908ca-d3d3-43a9-9cce-986108d0936e.html"
+        },
+        {
+          "title": "Luxembourg.public.lu — Schengen : 40 ans d’histoire européenne sur un bateau",
+          "url": "https://luxembourg.public.lu/en/society-and-culture/international-openness/schengen-40-years-european-history-ship.html"
+        },
+        {
+          "title": "Vie publique — Les référendums de la Ve République et leurs résultats",
+          "url": "https://www.vie-publique.fr/fiches/23970-les-referendums-de-la-ve-republique-et-leurs-resultats"
+        },
+        {
+          "title": "BCE — Le passage à l’euro fiduciaire en 2002",
+          "url": "https://ecb.europa.eu/euro/changeover/2002/html/index.fr.html"
+        },
+        {
+          "title": "Vie publique — Brexit : retrait effectif du Royaume-Uni de l’UE le 31 janvier 2020",
+          "url": "https://vie-publique.fr/eclairage/272932-brexit-retrait-effectif-du-royaume-uni-de-lue-le-31-janvier-2020"
+        },
+        {
+          "title": "Eurostat — EU population increases for the 4th consecutive year",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250711-1"
+        },
+        {
+          "title": "Banque de France — La Bulgarie rejoint la zone euro",
+          "url": "https://www.banque-france.fr/fr/actualites/la-bulgarie-rejoint-la-zone-euro"
+        }
       ]
     }
   ]

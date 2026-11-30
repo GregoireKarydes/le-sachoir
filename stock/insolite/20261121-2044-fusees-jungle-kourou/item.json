@@ -204,9 +204,8 @@
               "bastien"
             ],
             "file": "images/insolite-07.webp",
-            "status": "pending",
-            "attempts": 2,
-            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (e85079fa-13c5-4c92-9399-fb0b51041653)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
+            "status": "done",
+            "attempts": 3
           }
         },
         {
