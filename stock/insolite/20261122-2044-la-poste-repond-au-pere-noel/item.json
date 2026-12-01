@@ -26,7 +26,7 @@
           "name": "Lucas",
           "look": "Lucas, a short and stocky young postal worker in his twenties, spiky bleached-blond hair, round face, light tan skin, a bright yellow polo shirt as main colour, navy blue trousers, white sneakers, a pen always tucked behind his ear",
           "file": "cast/insolite-lucas.png",
-          "status": "pending",
+          "status": "done",
           "role": "the overzealous new recruit who applies postal rules to the letter; stiff, holds every envelope at arm's length like evidence"
         },
         {
@@ -34,7 +34,7 @@
           "name": "Colette",
           "look": "Colette, a very tall and bony postal veteran in her sixties, a sleek silver bob, reading glasses on a beaded chain, pale skin, a deep plum-purple long cardigan as main colour, grey skirt, a red wooden letter opener always in hand",
           "file": "cast/insolite-colette.png",
-          "status": "pending",
+          "status": "done",
           "role": "the dry, unflappable head of the Santa letters team who has seen everything; answers with a raised eyebrow and a sigh, never hurries"
         }
       ],
@@ -45,8 +45,9 @@
           "colette"
         ],
         "file": "images/insolite-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -73,8 +74,9 @@
               "colette"
             ],
             "file": "images/insolite-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -89,8 +91,8 @@
               "lucas"
             ],
             "file": "images/insolite-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -117,8 +119,8 @@
               "colette"
             ],
             "file": "images/insolite-03.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -158,8 +160,8 @@
               "colette"
             ],
             "file": "images/insolite-05.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -202,8 +204,8 @@
               "colette"
             ],
             "file": "images/insolite-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -224,8 +226,8 @@
               "lucas"
             ],
             "file": "images/insolite-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

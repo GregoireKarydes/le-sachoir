@@ -57,9 +57,9 @@
           "lescure"
         ],
         "file": "images/actu-cover.webp",
-        "status": "pending",
-        "attempts": 1,
-        "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
+        "status": "done",
+        "attempts": 2,
+        "via": "premium"
       },
       "cases": [
         {
@@ -171,9 +171,8 @@
               "detenu"
             ],
             "file": "images/actu-05.webp",
-            "status": "pending",
-            "attempts": 1,
-            "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
+            "status": "done",
+            "attempts": 2
           }
         },
         {

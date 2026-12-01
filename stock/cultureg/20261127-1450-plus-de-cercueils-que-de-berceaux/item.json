@@ -35,8 +35,7 @@
           "look": "Bastien, a short and plump young statistician, shaved head and a neat black beard, warm brown skin, a navy-blue puffer jacket as main colour, light jeans, a laptop clutched under his arm and a pocket calculator in his hand",
           "role": "a deadpan number-cruncher from the statistics institute who corrects everyone with total calm; never smiles, taps his calculator before every sentence",
           "file": "cast/cultureg-bastien.png",
-          "status": "pending",
-          "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
+          "status": "done"
         }
       ],
       "cover": {
@@ -74,9 +73,9 @@
               "bastien"
             ],
             "file": "images/cultureg-01.webp",
-            "status": "pending",
-            "attempts": 1,
-            "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
+            "status": "done",
+            "attempts": 2,
+            "via": "premium"
           }
         },
         {

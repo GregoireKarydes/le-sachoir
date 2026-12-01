@@ -47,10 +47,7 @@
         "file": "images/origine-cover.webp",
         "status": "done",
         "attempts": 1,
-        "redo": true,
-        "via": "premium",
-        "redo_attempts": 1,
-        "error": "HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=180)"
+        "via": "premium"
       },
       "cases": [
         {
