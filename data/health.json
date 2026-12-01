@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T21:49:07.520402+01:00",
+ "updated_at": "2026-12-01T23:21:59.520158+01:00",
  "today": "2026-12-01",
  "problems": [
   "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
@@ -130,7 +130,7 @@
  },
  "rss": {
   "collected_at": "2026-12-01T08:43:58.183211+01:00",
-  "age_hours": 13.1,
+  "age_hours": 14.6,
   "feeds": {
    "Google Actualités": 34,
    "franceinfo": 29,
