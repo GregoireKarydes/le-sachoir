@@ -1,6 +1,72 @@
 {
- "updated_at": "2026-11-30T23:07:43.390966+01:00",
+ "updated_at": "2026-12-01T11:57:08.733779+01:00",
  "editions": [
+  {
+   "date": "2026-12-01",
+   "demo": false,
+   "formats": [
+    {
+     "id": "dossier",
+     "label": "Le Grand Dossier",
+     "title": "L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres)",
+     "kind": "",
+     "url": "histoires/2026-12-01-l-europe-comment-de-vieux-ennemis-sont-devenus-colocataires-27-noms/",
+     "theme": "Géopolitique",
+     "minutes": 5,
+     "tagline": "Du charbon partagé de 1950 à l’euro dans nos poches : comment la France et l’Allemagne ont transformé trois guerres en marché commun, pas à pas",
+     "cases": 24,
+     "cover": "images/dossier-cover.webp"
+    },
+    {
+     "id": "cultureg",
+     "label": "La Pilule de Culture G",
+     "title": "Le téléphone fixe raccroche pour de bon (rendez-vous en 2030)",
+     "kind": "",
+     "url": "histoires/2026-12-01-le-telephone-fixe-raccroche-pour-de-bon-rendez-vous-en-2030/",
+     "theme": "Informatique et numérique",
+     "minutes": 2,
+     "tagline": "Un fil des années 1970, un grand-père têtu et une technicienne qui a tout son temps",
+     "cases": 9,
+     "cover": "images/cultureg-cover.webp"
+    },
+    {
+     "id": "insolite",
+     "label": "L’Insolite historique",
+     "title": "Le Père Noël a une adresse : La Poste, service des lutins",
+     "kind": "",
+     "url": "histoires/2026-12-01-le-pere-noel-a-une-adresse-la-poste-service-des-lutins/",
+     "theme": "Entreprises et marques",
+     "minutes": 2,
+     "tagline": "Pas de timbre, pas d’adresse, et pourtant une réponse : merci les postières rebelles",
+     "cases": 8,
+     "cover": "images/insolite-cover.webp"
+    },
+    {
+     "id": "origine",
+     "label": "D’où ça vient ?",
+     "title": "Avoir le cafard : un hypocrite, une blatte et un poète qui déprime",
+     "kind": "",
+     "url": "histoires/2026-12-01-avoir-le-cafard-un-hypocrite-une-blatte-et-un-poete-qui-deprime/",
+     "theme": "Expression française",
+     "minutes": 2,
+     "tagline": "Comment un faux dévot du XVIe siècle a fini en bestiole, puis en idées noires",
+     "cases": 6,
+     "cover": "images/origine-cover.webp"
+    },
+    {
+     "id": "quiz",
+     "label": "Le Quiz du jour",
+     "title": "Cinq questions pour faire le tour de la France (avec escale en Californie)",
+     "kind": "culture",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "demo": false,
@@ -71,6 +137,18 @@
    "date": "2026-11-29",
    "demo": false,
    "formats": [
+    {
+     "id": "actu",
+     "label": "L’Actu du jour",
+     "title": "Une récession, un forfait cellule, un invité en orbite",
+     "kind": "",
+     "url": "histoires/2026-11-29-une-recession-un-forfait-cellule-un-invite-en-orbite/",
+     "theme": "",
+     "minutes": 3,
+     "tagline": "La France entre en récession technique, le Sénat veut faire payer 5 euros par jour aux détenus, et la station chinoise accueille son premier étranger.",
+     "cases": 9,
+     "cover": "images/actu-cover.webp"
+    },
     {
      "id": "quiz",
      "label": "Le Chiffre",

@@ -1,26 +1,18 @@
 {
- "updated_at": "2026-11-30T23:07:43.390966+01:00",
- "today": "2026-11-30",
+ "updated_at": "2026-12-01T11:57:08.733779+01:00",
+ "today": "2026-12-01",
  "problems": [
-  "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)",
-  "collecte des flux d'actualité vieille de 117 h : l'Actu choisit ses sujets sans elle"
+  "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
  ],
  "days": [
-  {
-   "date": "2026-11-30",
-   "status": "published",
-   "formats": {
-    "dossier": "prêt",
-    "cultureg": "prêt",
-    "insolite": "prêt",
-    "notice": "prêt",
-    "quiz": "prêt"
-   }
-  },
   {
    "date": "2026-12-01",
    "status": "draft",
    "formats": {
+    "dossier": "prêt",
+    "cultureg": "prêt",
+    "insolite": "prêt",
+    "origine": "prêt",
     "quiz": "prêt"
    }
   },
@@ -54,8 +46,10 @@
   }
  ],
  "stock_moves": [
-  "2026-11-30/insolite : « Les fusées européennes décollent de la jungle (parce que la Terre y court plus vite) » prise dans la file (20261121-2044-fusees-jungle-kourou)",
-  "2026-11-30/dossier : « Comment pense une IA ? (Pas comme vous, et votre dissertation en souffre) » prise dans la file (20261127-1453-ia-comment-ca-pense)"
+  "2026-12-01/cultureg : « Le téléphone fixe raccroche pour de bon (rendez-vous en 2030) » prise dans la file (20261122-2042-telephone-fixe-raccroche-2030)",
+  "2026-12-01/insolite : « Le Père Noël a une adresse : La Poste, service des lutins » prise dans la file (20261122-2044-la-poste-repond-au-pere-noel)",
+  "2026-12-01/origine : « Avoir le cafard : un hypocrite, une blatte et un poète qui déprime » prise dans la file (20261122-2046-avoir-le-cafard-baudelaire)",
+  "2026-12-01/dossier : « L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres) » prise dans la file (20261127-1456-europe-ennemis-colocataires)"
  ],
  "paywall": true,
  "hidden": [
@@ -68,25 +62,25 @@
   "dossier",
   "cultureg",
   "insolite",
-  "notice"
+  "origine"
  ],
- "last_published": "2026-11-30",
+ "last_published": "2026-12-01",
  "stock": {
   "cultureg": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 4,
    "blocked": 0,
-   "images_left": 25,
-   "focus": "20261127-1450-plus-de-cercueils-que-de-berceaux (4 image(s) à faire)",
-   "next": "20261122-2042-telephone-fixe-raccroche-2030",
+   "images_left": 24,
+   "focus": "20261127-1450-plus-de-cercueils-que-de-berceaux (3 image(s) à faire)",
+   "next": null,
    "next_redo": 0
   },
   "insolite": {
    "ready": 0,
-   "waiting": 5,
+   "waiting": 4,
    "blocked": 0,
-   "images_left": 31,
-   "focus": "20261122-2044-la-poste-repond-au-pere-noel (7 image(s) à faire)",
+   "images_left": 24,
+   "focus": "20261127-1453-tour-eiffel-grandit-ete (6 image(s) à faire)",
    "next": null,
    "next_redo": 0
   },
@@ -100,69 +94,69 @@
    "next_redo": 0
   },
   "origine": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 0,
    "blocked": 0,
    "images_left": 0,
    "focus": null,
-   "next": "20261122-2046-avoir-le-cafard-baudelaire",
-   "next_redo": 1
+   "next": null,
+   "next_redo": 0
   },
   "dossier": {
    "ready": 0,
-   "waiting": 3,
+   "waiting": 2,
    "blocked": 0,
-   "images_left": 58,
-   "focus": "20261127-1456-europe-ennemis-colocataires (20 image(s) à faire)",
+   "images_left": 38,
+   "focus": "20261127-1508-retour-sur-la-lune (19 image(s) à faire)",
    "next": null,
    "next_redo": 0
   }
  },
  "days_ahead_drawn": 0,
- "days_ahead_written": 3,
- "quiz_days_ahead": 5,
+ "days_ahead_written": 2,
+ "quiz_days_ahead": 4,
  "quota": {
-  "day": "2026-11-30",
-  "count": 36,
-  "neurons": 6360,
+  "day": "2026-12-01",
+  "count": 35,
+  "neurons": 6400,
   "exhausted": false,
   "by_kind": {
-   "cast": 7,
-   "case": 28,
-   "cover": 1
+   "case": 29,
+   "cover": 1,
+   "cast": 5
   }
  },
  "fal": {
-  "month": "2026-11",
-  "spent_usd": 4.3033,
-  "images": 307,
+  "month": "2026-12",
+  "spent_usd": 0.18,
+  "images": 6,
   "today_usd": 0.18,
   "blocked": null
  },
  "rss": {
-  "collected_at": "2026-11-26T01:59:47.763604+01:00",
-  "age_hours": 117.1,
+  "collected_at": "2026-12-01T08:43:58.183211+01:00",
+  "age_hours": 3.2,
   "feeds": {
-   "Google Actualités": 33,
+   "Google Actualités": 34,
    "franceinfo": 29,
    "Le Monde": 16,
-   "Le Figaro": 18,
+   "Le Figaro": 19,
    "Libération": 50,
-   "20 Minutes": 24,
+   "20 Minutes": 27,
    "Ouest-France": 10,
    "Le Parisien": 100,
-   "BFMTV": 30,
+   "BFMTV": 29,
    "Les Échos": 0,
    "Les Échos Tech": 0,
    "Le Monde International": 20,
-   "BBC World": 29,
-   "Le Monde Sciences": 4,
-   "Sciences et Avenir": 8,
-   "Le Monde Planète": 10,
+   "BBC World": 20,
+   "Le Monde Sciences": 6,
+   "Sciences et Avenir": 5,
+   "Le Monde Planète": 13,
    "Le Monde Pixels": 8,
-   "Le Monde Santé": 3,
-   "Le Monde Culture": 11,
-   "HugoDécrypte - Actus du jour": 2
+   "Le Monde Santé": 4,
+   "Le Monde Culture": 6,
+   "HugoDécrypte - Actus du jour": 1
   },
   "empty_feeds": [
    "Les Échos",
@@ -171,19 +165,13 @@
  },
  "actu_balance": {
   "days": 14,
-  "editions": 10,
+  "editions": 9,
   "people": [
    {
     "name": "Donald Trump",
     "party": "étranger",
     "n": 2,
     "last": "2026-11-27"
-   },
-   {
-    "name": "Emmanuel Macron",
-    "party": "Renaissance",
-    "n": 2,
-    "last": "2026-11-23"
    },
    {
     "name": "Friedrich Merz",
@@ -214,6 +202,12 @@
     "party": "La France humaniste",
     "n": 1,
     "last": "2026-11-21"
+   },
+   {
+    "name": "Emmanuel Macron",
+    "party": "Renaissance",
+    "n": 1,
+    "last": "2026-11-23"
    },
    {
     "name": "François Ruffin",
@@ -271,7 +265,7 @@
    },
    {
     "party": "Renaissance",
-    "n": 3
+    "n": 2
    },
    {
     "party": "Debout !",

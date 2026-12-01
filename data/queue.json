@@ -1,24 +1,7 @@
 {
- "updated_at": "2026-11-30T23:07+01:00",
+ "updated_at": "2026-12-01T11:57+01:00",
  "stock": {
   "cultureg": [
-   {
-    "path": "stock/cultureg/20261122-2042-telephone-fixe-raccroche-2030",
-    "name": "20261122-2042-telephone-fixe-raccroche-2030",
-    "added": "20261122-2042",
-    "status": "ready",
-    "next": true,
-    "title": "Le téléphone fixe raccroche pour de bon (rendez-vous en 2030)",
-    "theme": "Informatique et numérique",
-    "tagline": "Un fil des années 1970, un grand-père têtu et une technicienne qui a tout son temps",
-    "minutes": 2,
-    "cases": 9,
-    "photos": 1,
-    "images_done": 7,
-    "images_total": 7,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/cultureg/20261127-1450-plus-de-cercueils-que-de-berceaux",
     "name": "20261127-1450-plus-de-cercueils-que-de-berceaux",
@@ -31,7 +14,7 @@
     "minutes": 2,
     "cases": 9,
     "photos": 1,
-    "images_done": 3,
+    "images_done": 4,
     "images_total": 7,
     "failed": 0,
     "redo": 0
@@ -89,23 +72,6 @@
    }
   ],
   "insolite": [
-   {
-    "path": "stock/insolite/20261122-2044-la-poste-repond-au-pere-noel",
-    "name": "20261122-2044-la-poste-repond-au-pere-noel",
-    "added": "20261122-2044",
-    "status": "waiting",
-    "next": false,
-    "title": "Le Père Noël a une adresse : La Poste, service des lutins",
-    "theme": "Entreprises et marques",
-    "tagline": "Pas de timbre, pas d’adresse, et pourtant une réponse : merci les postières rebelles",
-    "minutes": 1,
-    "cases": 8,
-    "photos": 1,
-    "images_done": 0,
-    "images_total": 7,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/insolite/20261127-1453-tour-eiffel-grandit-ete",
     "name": "20261127-1453-tour-eiffel-grandit-ete",
@@ -262,43 +228,8 @@
     "redo": 0
    }
   ],
-  "origine": [
-   {
-    "path": "stock/origine/20261122-2046-avoir-le-cafard-baudelaire",
-    "name": "20261122-2046-avoir-le-cafard-baudelaire",
-    "added": "20261122-2046",
-    "status": "ready",
-    "next": true,
-    "title": "Avoir le cafard : un hypocrite, une blatte et un poète qui déprime",
-    "theme": "Expression française",
-    "tagline": "Comment un faux dévot du XVIe siècle a fini en bestiole, puis en idées noires",
-    "minutes": 2,
-    "cases": 6,
-    "photos": 1,
-    "images_done": 5,
-    "images_total": 5,
-    "failed": 0,
-    "redo": 1
-   }
-  ],
+  "origine": [],
   "dossier": [
-   {
-    "path": "stock/dossier/20261127-1456-europe-ennemis-colocataires",
-    "name": "20261127-1456-europe-ennemis-colocataires",
-    "added": "20261127-1456",
-    "status": "waiting",
-    "next": false,
-    "title": "L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres)",
-    "theme": "Géopolitique",
-    "tagline": "Du charbon partagé de 1950 à l’euro dans nos poches : comment la France et l’Allemagne ont transformé trois guerres en marché commun, pas à pas",
-    "minutes": 4,
-    "cases": 24,
-    "photos": 2,
-    "images_done": 0,
-    "images_total": 20,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/dossier/20261127-1508-retour-sur-la-lune",
     "name": "20261127-1508-retour-sur-la-lune",
@@ -337,8 +268,8 @@
  },
  "editions": [
   {
-   "date": "2026-11-30",
-   "path": "editions/2026-11-30",
+   "date": "2026-12-01",
+   "path": "editions/2026-12-01",
    "status": "published",
    "newsletter": false,
    "formats": [
@@ -346,9 +277,9 @@
      "id": "dossier",
      "label": "Le Grand Dossier",
      "kind": "",
-     "title": "Comment pense une IA ? (Pas comme vous, et votre dissertation en souffre)",
-     "theme": "Informatique et numérique",
-     "tagline": "Un test de 1950, une machine de 5 tonnes, un Français qui lisait les chèques et une IA qui invente des livres : l’intelligence artificielle expliquée mot à mot",
+     "title": "L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres)",
+     "theme": "Géopolitique",
+     "tagline": "Du charbon partagé de 1950 à l’euro dans nos poches : comment la France et l’Allemagne ont transformé trois guerres en marché commun, pas à pas",
      "minutes": 5,
      "cases": 24,
      "photos": 2,
@@ -361,24 +292,24 @@
      "id": "cultureg",
      "label": "La Pilule de Culture G",
      "kind": "",
-     "title": "Les soldes, le seul moment où perdre de l’argent est autorisé par décret",
-     "theme": "Droit",
-     "tagline": "Une montagne d’anoraks, un inspecteur à calendrier et deux mercredis par an",
+     "title": "Le téléphone fixe raccroche pour de bon (rendez-vous en 2030)",
+     "theme": "Informatique et numérique",
+     "tagline": "Un fil des années 1970, un grand-père têtu et une technicienne qui a tout son temps",
      "minutes": 2,
-     "cases": 8,
+     "cases": 9,
      "photos": 1,
      "images_done": 7,
      "images_total": 7,
      "failed": 0,
-     "redo": 1
+     "redo": 0
     },
     {
      "id": "insolite",
      "label": "L’Insolite historique",
      "kind": "",
-     "title": "Les fusées européennes décollent de la jungle (parce que la Terre y court plus vite)",
-     "theme": "L’univers",
-     "tagline": "Un Brestois en pull de laine, un manège géant et 460 mètres par seconde offerts",
+     "title": "Le Père Noël a une adresse : La Poste, service des lutins",
+     "theme": "Entreprises et marques",
+     "tagline": "Pas de timbre, pas d’adresse, et pourtant une réponse : merci les postières rebelles",
      "minutes": 2,
      "cases": 8,
      "photos": 1,
@@ -388,12 +319,12 @@
      "redo": 0
     },
     {
-     "id": "notice",
-     "label": "La Notice",
+     "id": "origine",
+     "label": "D’où ça vient ?",
      "kind": "",
-     "title": "Le savon ne lave rien : il escorte la graisse jusqu’à la sortie",
-     "theme": "Médecine et santé",
-     "tagline": "Des molécules à deux bouts, des petites billes de gras, et une belle-mère qui attend sur le trottoir",
+     "title": "Avoir le cafard : un hypocrite, une blatte et un poète qui déprime",
+     "theme": "Expression française",
+     "tagline": "Comment un faux dévot du XVIe siècle a fini en bestiole, puis en idées noires",
      "minutes": 2,
      "cases": 6,
      "photos": 1,
@@ -402,21 +333,6 @@
      "failed": 0,
      "redo": 0
     },
-    {
-     "id": "quiz",
-     "label": "Qui a dit ça ?",
-     "kind": "citation",
-     "title": "Quatre phrases cultes, un seul faussaire",
-     "questions": 4
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "path": "editions/2026-12-01",
-   "status": "draft",
-   "newsletter": false,
-   "formats": [
     {
      "id": "quiz",
      "label": "Le Quiz du jour",
