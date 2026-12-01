@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T11:57:08.733779+01:00",
+ "updated_at": "2026-12-01T17:11:06.977041+01:00",
  "today": "2026-12-01",
  "problems": [
   "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
@@ -7,7 +7,7 @@
  "days": [
   {
    "date": "2026-12-01",
-   "status": "draft",
+   "status": "published",
    "formats": {
     "dossier": "prêt",
     "cultureg": "prêt",
@@ -45,12 +45,7 @@
    }
   }
  ],
- "stock_moves": [
-  "2026-12-01/cultureg : « Le téléphone fixe raccroche pour de bon (rendez-vous en 2030) » prise dans la file (20261122-2042-telephone-fixe-raccroche-2030)",
-  "2026-12-01/insolite : « Le Père Noël a une adresse : La Poste, service des lutins » prise dans la file (20261122-2044-la-poste-repond-au-pere-noel)",
-  "2026-12-01/origine : « Avoir le cafard : un hypocrite, une blatte et un poète qui déprime » prise dans la file (20261122-2046-avoir-le-cafard-baudelaire)",
-  "2026-12-01/dossier : « L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres) » prise dans la file (20261127-1456-europe-ennemis-colocataires)"
- ],
+ "stock_moves": [],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -135,7 +130,7 @@
  },
  "rss": {
   "collected_at": "2026-12-01T08:43:58.183211+01:00",
-  "age_hours": 3.2,
+  "age_hours": 8.5,
   "feeds": {
    "Google Actualités": 34,
    "franceinfo": 29,
