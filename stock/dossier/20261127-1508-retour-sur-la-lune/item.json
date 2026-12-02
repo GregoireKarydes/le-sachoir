@@ -29,7 +29,7 @@
           "look": "Hélène, a French spacecraft engineer of 45 in 2026, short and wiry, a sharp silver-grey pixie cut, big round tortoiseshell glasses, light skin, a lemon-yellow engineer's polo shirt as main colour under a white clean-room overcoat left open, dark blue trousers, the checklist always clutched to her chest, a little magnifying glass on a cord around her neck",
           "role": "the perfectionist engineer who checks everything three times and never lets anyone leave before the last box is ticked; anxious and meticulous, frowning over details, pen always ready",
           "file": "cast/dossier-helene.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "sam",
@@ -37,7 +37,7 @@
           "look": "Sam, an astronaut of 40 in a near future, very tall and broad-shouldered like a rugby player, shaved head, short black beard, dark brown skin, a bright orange astronaut flight suit as main colour with white boots, a white helmet often carried under his arm, a huge confident grin",
           "role": "the impatient, boastful astronaut who wants to leave right now and thinks he could fly to the Moon by himself; restless, bouncing on his heels, arms spread wide",
           "file": "cast/dossier-sam.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "gene",
@@ -45,7 +45,7 @@
           "look": "Gene, a NASA flight controller of 35 in 1969, short and stout, slicked-back black hair with long sideburns, thick black-rimmed glasses, light pink skin, a mint-green short-sleeved shirt as main colour with a skinny dark tie, a pocket protector full of pens, a telephone headset on his head",
           "role": "the nostalgic 1960s controller who brags that everything was simpler and faster in his day; boastful and cocky, leaning back in his chair with his thumbs in his belt",
           "file": "cast/dossier-gene.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -55,8 +55,9 @@
           "helene"
         ],
         "file": "images/dossier-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -83,8 +84,9 @@
               "helene"
             ],
             "file": "images/dossier-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -105,8 +107,8 @@
               "gene"
             ],
             "file": "images/dossier-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -127,8 +129,8 @@
               "sam"
             ],
             "file": "images/dossier-03.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -143,8 +145,8 @@
               "sam"
             ],
             "file": "images/dossier-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -170,8 +172,9 @@
               "gene"
             ],
             "file": "images/dossier-05.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "failed",
+            "attempts": 3,
+            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (3496c54f-ac86-4a1c-88db-692bf1e20dd4)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
           }
         },
         {
@@ -208,8 +211,8 @@
               "gene"
             ],
             "file": "images/dossier-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 2
           }
         },
         {
@@ -224,8 +227,8 @@
               "gene"
             ],
             "file": "images/dossier-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -252,8 +255,8 @@
               "sam"
             ],
             "file": "images/dossier-09.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -274,8 +277,8 @@
               "helene"
             ],
             "file": "images/dossier-10.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -309,8 +312,8 @@
               "sam"
             ],
             "file": "images/dossier-12.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -331,8 +334,8 @@
               "helene"
             ],
             "file": "images/dossier-13.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -353,8 +356,8 @@
               "sam"
             ],
             "file": "images/dossier-14.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -385,8 +388,8 @@
               "helene"
             ],
             "file": "images/dossier-16.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -413,8 +416,8 @@
               "helene"
             ],
             "file": "images/dossier-17.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -435,8 +438,8 @@
               "sam"
             ],
             "file": "images/dossier-18.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -469,8 +472,9 @@
               "gene"
             ],
             "file": "images/dossier-20.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "failed",
+            "attempts": 3,
+            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (b23edf4e-2849-4370-bb29-35698f32bb10)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
           }
         },
         {
@@ -497,8 +501,8 @@
               "sam"
             ],
             "file": "images/dossier-21.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -519,8 +523,8 @@
               "sam"
             ],
             "file": "images/dossier-22.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],
@@ -572,5 +576,6 @@
         }
       ]
     }
-  ]
+  ],
+  "blocked": "image en échec après plusieurs essais : simplifier son prompt et remettre attempts à 0"
 }

@@ -27,7 +27,7 @@
           "look": "Hervé, a short pot-bellied tour guide in his fifties, a big curly ginger moustache, a shiny bald head under a straw boater hat, light skin, a bright orange polo shirt as main colour, beige shorts, always holding the umbrella",
           "role": "a pompous tour guide obsessed with exact figures who cannot stand being contradicted; chest puffed out, umbrella raised high, sulks when proven wrong",
           "file": "cast/insolite-herve.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "lucie",
@@ -35,7 +35,7 @@
           "look": "Lucie, a tall and wiry rope-access engineer in her thirties, short silver-blond pixie cut, freckled light skin, a royal-blue harness work suit as main colour, a white safety helmet, the laser clipped to her belt",
           "role": "a calm, amused structural engineer who dangles from the rope as casually as sitting in an armchair; often upside down, never in a hurry",
           "file": "cast/insolite-lucie.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -45,8 +45,9 @@
           "lucie"
         ],
         "file": "images/insolite-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -73,8 +74,9 @@
               "lucie"
             ],
             "file": "images/insolite-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -101,8 +103,8 @@
               "lucie"
             ],
             "file": "images/insolite-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -142,8 +144,8 @@
               "lucie"
             ],
             "file": "images/insolite-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -186,8 +188,8 @@
               "lucie"
             ],
             "file": "images/insolite-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -208,8 +210,8 @@
               "herve"
             ],
             "file": "images/insolite-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 2
           }
         }
       ],
