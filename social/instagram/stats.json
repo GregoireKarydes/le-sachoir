@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T10:58:50+00:00",
+ "updated_at": "2026-12-02T10:54:15+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -408,7 +408,7 @@
     "shares": 0,
     "reach": 255,
     "totalTimeWatched": 52.68,
-    "averageTimeWatched": 10.9
+    "averageTimeWatched": 10.86
    },
    "interactions": 15,
    "shares_per_reach": 0.0,
@@ -662,13 +662,13 @@
     "engagementRate": 6.47,
     "views": 433,
     "shares": 1,
-    "reach": 432,
-    "totalTimeWatched": 85.2,
-    "averageTimeWatched": 10.56
+    "reach": 433,
+    "totalTimeWatched": 85.27,
+    "averageTimeWatched": 10.55
    },
    "interactions": 28,
    "shares_per_reach": 0.0023,
-   "engagement_rate": 0.0648,
+   "engagement_rate": 0.0647,
    "outlier": 1.83
   },
   {
@@ -727,8 +727,8 @@
     "views": 312,
     "shares": 0,
     "reach": 293,
-    "totalTimeWatched": 59.28,
-    "averageTimeWatched": 10.75
+    "totalTimeWatched": 59.32,
+    "averageTimeWatched": 10.72
    },
    "interactions": 30,
    "shares_per_reach": 0.0,
@@ -855,8 +855,8 @@
     "views": 231,
     "shares": 0,
     "reach": 216,
-    "totalTimeWatched": 32.3,
-    "averageTimeWatched": 8.08
+    "totalTimeWatched": 30.9,
+    "averageTimeWatched": 7.73
    },
    "interactions": 7,
    "shares_per_reach": 0.0,
@@ -919,8 +919,8 @@
     "views": 222,
     "shares": 0,
     "reach": 220,
-    "totalTimeWatched": 38.55,
-    "averageTimeWatched": 9.84
+    "totalTimeWatched": 36.18,
+    "averageTimeWatched": 9.24
    },
    "interactions": 13,
    "shares_per_reach": 0.0,
@@ -979,17 +979,17 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 7.94,
-    "views": 277,
+    "engagementRate": 7.91,
+    "views": 278,
     "shares": 1,
     "reach": 258,
-    "totalTimeWatched": 62.98,
-    "averageTimeWatched": 12.6
+    "totalTimeWatched": 57.37,
+    "averageTimeWatched": 11.47
    },
    "interactions": 22,
    "shares_per_reach": 0.0039,
    "engagement_rate": 0.0853,
-   "outlier": 1.17
+   "outlier": 1.18
   },
   {
    "post": "2026-11-23-sitcom-cultureg",
