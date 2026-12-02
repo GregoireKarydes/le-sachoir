@@ -1,6 +1,60 @@
 {
- "updated_at": "2026-12-01T23:21:59.520158+01:00",
+ "updated_at": "2026-12-02T11:53:26.119024+01:00",
  "editions": [
+  {
+   "date": "2026-12-02",
+   "demo": false,
+   "formats": [
+    {
+     "id": "cultureg",
+     "label": "La Pilule de Culture G",
+     "title": "Plus de cercueils que de berceaux, et pourtant la France grandit",
+     "kind": "",
+     "url": "histoires/2026-12-02-plus-de-cercueils-que-de-berceaux-et-pourtant-la-france-grandit/",
+     "theme": "Démographie",
+     "minutes": 2,
+     "tagline": "Une officière d’état civil qui tient le score, un statisticien qui tient les comptes",
+     "cases": 9,
+     "cover": "images/cultureg-cover.webp"
+    },
+    {
+     "id": "insolite",
+     "label": "L’Insolite historique",
+     "title": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)",
+     "kind": "",
+     "url": "histoires/2026-12-02-la-tour-eiffel-prend-des-centimetres-l-ete-et-se-penche-pour-fuir/",
+     "theme": "Sciences physiques",
+     "minutes": 2,
+     "tagline": "Un guide qui ne jure que par les chiffres, une ingénieure suspendue qui les fait bouger",
+     "cases": 7,
+     "cover": "images/insolite-cover.webp"
+    },
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "title": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille",
+     "kind": "",
+     "url": "histoires/2026-12-02-votre-carte-sans-contact-n-a-pas-de-pile-c-est-le-terminal-qui/",
+     "theme": "Informatique et numérique",
+     "minutes": 2,
+     "tagline": "Une antenne cachée dans le plastique, un champ magnétique timide, et une file d’attente qui s’allonge",
+     "cases": 6,
+     "cover": "images/notice-cover.webp"
+    },
+    {
+     "id": "quiz",
+     "label": "Le Quiz géo",
+     "title": "Trois questions, zéro GPS (et un numéro à deviner)",
+     "kind": "geo",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "demo": false,

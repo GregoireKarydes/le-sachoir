@@ -1,24 +1,7 @@
 {
- "updated_at": "2026-12-01T23:21+01:00",
+ "updated_at": "2026-12-02T11:53+01:00",
  "stock": {
   "cultureg": [
-   {
-    "path": "stock/cultureg/20261127-1450-plus-de-cercueils-que-de-berceaux",
-    "name": "20261127-1450-plus-de-cercueils-que-de-berceaux",
-    "added": "20261127-1450",
-    "status": "waiting",
-    "next": false,
-    "title": "Plus de cercueils que de berceaux, et pourtant la France grandit",
-    "theme": "Démographie",
-    "tagline": "Une officière d’état civil qui tient le score, un statisticien qui tient les comptes",
-    "minutes": 2,
-    "cases": 9,
-    "photos": 1,
-    "images_done": 4,
-    "images_total": 7,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/cultureg/20261127-1454-joconde-chambre-a-elle",
     "name": "20261127-1454-joconde-chambre-a-elle",
@@ -73,23 +56,6 @@
   ],
   "insolite": [
    {
-    "path": "stock/insolite/20261127-1453-tour-eiffel-grandit-ete",
-    "name": "20261127-1453-tour-eiffel-grandit-ete",
-    "added": "20261127-1453",
-    "status": "waiting",
-    "next": false,
-    "title": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)",
-    "theme": "Sciences physiques",
-    "tagline": "Un guide qui ne jure que par les chiffres, une ingénieure suspendue qui les fait bouger",
-    "minutes": 1,
-    "cases": 7,
-    "photos": 1,
-    "images_done": 0,
-    "images_total": 6,
-    "failed": 0,
-    "redo": 0
-   },
-   {
     "path": "stock/insolite/20261127-1455-france-championne-ronds-points",
     "name": "20261127-1455-france-championne-ronds-points",
     "added": "20261127-1455",
@@ -142,23 +108,6 @@
    }
   ],
   "notice": [
-   {
-    "path": "stock/notice/20261117-2046-carte-sans-contact-sans-pile",
-    "name": "20261117-2046-carte-sans-contact-sans-pile",
-    "added": "20261117-2046",
-    "status": "ready",
-    "next": true,
-    "title": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille",
-    "theme": "Informatique et numérique",
-    "tagline": "Une antenne cachée dans le plastique, un champ magnétique timide, et une file d’attente qui s’allonge",
-    "minutes": 2,
-    "cases": 6,
-    "photos": 1,
-    "images_done": 5,
-    "images_total": 5,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/notice/20261120-2043-arc-en-ciel-accroche-a-votre-tete",
     "name": "20261120-2043-arc-en-ciel-accroche-a-votre-tete",
@@ -234,7 +183,7 @@
     "path": "stock/dossier/20261127-1508-retour-sur-la-lune",
     "name": "20261127-1508-retour-sur-la-lune",
     "added": "20261127-1508",
-    "status": "waiting",
+    "status": "blocked",
     "next": false,
     "title": "Retour sur la Lune : 56 ans pour retrouver les clés (et une place au pôle Sud)",
     "theme": "L’univers",
@@ -242,9 +191,9 @@
     "minutes": 4,
     "cases": 22,
     "photos": 2,
-    "images_done": 0,
+    "images_done": 17,
     "images_total": 19,
-    "failed": 0,
+    "failed": 2,
     "redo": 0
    },
    {
@@ -268,33 +217,18 @@
  },
  "editions": [
   {
-   "date": "2026-12-01",
-   "path": "editions/2026-12-01",
+   "date": "2026-12-02",
+   "path": "editions/2026-12-02",
    "status": "published",
    "newsletter": false,
    "formats": [
     {
-     "id": "dossier",
-     "label": "Le Grand Dossier",
-     "kind": "",
-     "title": "L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres)",
-     "theme": "Géopolitique",
-     "tagline": "Du charbon partagé de 1950 à l’euro dans nos poches : comment la France et l’Allemagne ont transformé trois guerres en marché commun, pas à pas",
-     "minutes": 5,
-     "cases": 24,
-     "photos": 2,
-     "images_done": 20,
-     "images_total": 20,
-     "failed": 0,
-     "redo": 0
-    },
-    {
      "id": "cultureg",
      "label": "La Pilule de Culture G",
      "kind": "",
-     "title": "Le téléphone fixe raccroche pour de bon (rendez-vous en 2030)",
-     "theme": "Informatique et numérique",
-     "tagline": "Un fil des années 1970, un grand-père têtu et une technicienne qui a tout son temps",
+     "title": "Plus de cercueils que de berceaux, et pourtant la France grandit",
+     "theme": "Démographie",
+     "tagline": "Une officière d’état civil qui tient le score, un statisticien qui tient les comptes",
      "minutes": 2,
      "cases": 9,
      "photos": 1,
@@ -307,24 +241,24 @@
      "id": "insolite",
      "label": "L’Insolite historique",
      "kind": "",
-     "title": "Le Père Noël a une adresse : La Poste, service des lutins",
-     "theme": "Entreprises et marques",
-     "tagline": "Pas de timbre, pas d’adresse, et pourtant une réponse : merci les postières rebelles",
+     "title": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)",
+     "theme": "Sciences physiques",
+     "tagline": "Un guide qui ne jure que par les chiffres, une ingénieure suspendue qui les fait bouger",
      "minutes": 2,
-     "cases": 8,
+     "cases": 7,
      "photos": 1,
-     "images_done": 7,
-     "images_total": 7,
+     "images_done": 6,
+     "images_total": 6,
      "failed": 0,
      "redo": 0
     },
     {
-     "id": "origine",
-     "label": "D’où ça vient ?",
+     "id": "notice",
+     "label": "La Notice",
      "kind": "",
-     "title": "Avoir le cafard : un hypocrite, une blatte et un poète qui déprime",
-     "theme": "Expression française",
-     "tagline": "Comment un faux dévot du XVIe siècle a fini en bestiole, puis en idées noires",
+     "title": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille",
+     "theme": "Informatique et numérique",
+     "tagline": "Une antenne cachée dans le plastique, un champ magnétique timide, et une file d’attente qui s’allonge",
      "minutes": 2,
      "cases": 6,
      "photos": 1,
@@ -333,21 +267,6 @@
      "failed": 0,
      "redo": 0
     },
-    {
-     "id": "quiz",
-     "label": "Le Quiz du jour",
-     "kind": "culture",
-     "title": "Cinq questions pour faire le tour de la France (avec escale en Californie)",
-     "questions": 5
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "path": "editions/2026-12-02",
-   "status": "draft",
-   "newsletter": false,
-   "formats": [
     {
      "id": "quiz",
      "label": "Le Quiz géo",

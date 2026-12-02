@@ -1,25 +1,18 @@
 {
- "updated_at": "2026-12-01T23:21:59.520158+01:00",
- "today": "2026-12-01",
+ "updated_at": "2026-12-02T11:53:26.119024+01:00",
+ "today": "2026-12-02",
  "problems": [
+  "file dossier : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
  ],
  "days": [
   {
-   "date": "2026-12-01",
-   "status": "published",
-   "formats": {
-    "dossier": "prêt",
-    "cultureg": "prêt",
-    "insolite": "prêt",
-    "origine": "prêt",
-    "quiz": "prêt"
-   }
-  },
-  {
    "date": "2026-12-02",
    "status": "draft",
    "formats": {
+    "cultureg": "prêt",
+    "insolite": "prêt",
+    "notice": "prêt",
     "quiz": "prêt"
    }
   },
@@ -45,7 +38,11 @@
    }
   }
  ],
- "stock_moves": [],
+ "stock_moves": [
+  "2026-12-02/cultureg : « Plus de cercueils que de berceaux, et pourtant la France grandit » prise dans la file (20261127-1450-plus-de-cercueils-que-de-berceaux)",
+  "2026-12-02/insolite : « La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil) » prise dans la file (20261127-1453-tour-eiffel-grandit-ete)",
+  "2026-12-02/notice : « Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille » prise dans la file (20261117-2046-carte-sans-contact-sans-pile)"
+ ],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -54,38 +51,37 @@
  ],
  "today_published": true,
  "today_stories": [
-  "dossier",
   "cultureg",
   "insolite",
-  "origine"
+  "notice"
  ],
- "last_published": "2026-12-01",
+ "last_published": "2026-12-02",
  "stock": {
   "cultureg": {
    "ready": 0,
-   "waiting": 4,
+   "waiting": 3,
    "blocked": 0,
-   "images_left": 24,
-   "focus": "20261127-1450-plus-de-cercueils-que-de-berceaux (3 image(s) à faire)",
+   "images_left": 21,
+   "focus": "20261127-1454-joconde-chambre-a-elle (7 image(s) à faire)",
    "next": null,
    "next_redo": 0
   },
   "insolite": {
    "ready": 0,
-   "waiting": 4,
+   "waiting": 3,
    "blocked": 0,
-   "images_left": 24,
-   "focus": "20261127-1453-tour-eiffel-grandit-ete (6 image(s) à faire)",
+   "images_left": 18,
+   "focus": "20261127-1455-france-championne-ronds-points (6 image(s) à faire)",
    "next": null,
    "next_redo": 0
   },
   "notice": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 4,
    "blocked": 0,
    "images_left": 24,
    "focus": "20261120-2043-arc-en-ciel-accroche-a-votre-tete (6 image(s) à faire)",
-   "next": "20261117-2046-carte-sans-contact-sans-pile",
+   "next": null,
    "next_redo": 0
   },
   "origine": {
@@ -99,38 +95,37 @@
   },
   "dossier": {
    "ready": 0,
-   "waiting": 2,
-   "blocked": 0,
-   "images_left": 38,
-   "focus": "20261127-1508-retour-sur-la-lune (19 image(s) à faire)",
+   "waiting": 1,
+   "blocked": 1,
+   "images_left": 19,
+   "focus": "20261127-1512-haute-couture-paris (19 image(s) à faire)",
    "next": null,
    "next_redo": 0
   }
  },
  "days_ahead_drawn": 0,
- "days_ahead_written": 2,
- "quiz_days_ahead": 4,
+ "days_ahead_written": 1,
+ "quiz_days_ahead": 3,
  "quota": {
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "count": 35,
   "neurons": 6400,
   "exhausted": false,
   "by_kind": {
-   "case": 29,
-   "cover": 1,
+   "case": 30,
    "cast": 5
   }
  },
  "fal": {
   "month": "2026-12",
-  "spent_usd": 0.18,
-  "images": 6,
-  "today_usd": 0.18,
+  "spent_usd": 0.3,
+  "images": 10,
+  "today_usd": 0.12,
   "blocked": null
  },
  "rss": {
   "collected_at": "2026-12-01T08:43:58.183211+01:00",
-  "age_hours": 14.6,
+  "age_hours": 27.2,
   "feeds": {
    "Google Actualités": 34,
    "franceinfo": 29,
@@ -160,7 +155,7 @@
  },
  "actu_balance": {
   "days": 14,
-  "editions": 9,
+  "editions": 8,
   "people": [
    {
     "name": "Donald Trump",
@@ -173,12 +168,6 @@
     "party": "étranger",
     "n": 2,
     "last": "2026-11-28"
-   },
-   {
-    "name": "Aleksandar Vučić",
-    "party": "étranger",
-    "n": 1,
-    "last": "2026-11-18"
    },
    {
     "name": "Antonio Costa",
@@ -256,7 +245,7 @@
   "parties": [
    {
     "party": "étranger",
-    "n": 6
+    "n": 5
    },
    {
     "party": "Renaissance",

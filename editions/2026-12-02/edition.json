@@ -1,7 +1,721 @@
 {
   "date": "2026-12-02",
-  "status": "draft",
+  "status": "published",
   "formats": [
+    {
+      "id": "cultureg",
+      "label": "La Pilule de Culture G",
+      "title": "Plus de cercueils que de berceaux, et pourtant la France grandit",
+      "tagline": "Une officière d’état civil qui tient le score, un statisticien qui tient les comptes",
+      "teaser": "Monique arbitre chaque année le match berceaux contre cercueils. En 2025, l’arbitre a dû vérifier la vidéo.",
+      "minutes": 2,
+      "theme": "Démographie",
+      "epoque": "present",
+      "art": {
+        "subject": "why France recorded more deaths than births in 2025 for the first time since 1945, yet its population still grew thanks to migration",
+        "setting": "the civil registry office of a French town hall: a long wooden counter, filing shelves full of folders, a small French flag on a pole in a corner, a window onto a winter square",
+        "era": "today, France, January 2026",
+        "props": {
+          "scoreboard": "a small green chalkboard on a wooden easel, split into two blank columns of white tally marks",
+          "registers": "two thick leather-bound registers, one light blue and one black",
+          "stamp": "a big wooden rubber stamp with a red handle"
+        }
+      },
+      "cast": [
+        {
+          "id": "monique",
+          "name": "Monique",
+          "look": "Monique, a tall and bony registrar in her fifties, steel-grey hair in a tight high bun, light skin, a mustard-yellow cardigan as main colour, a black pencil skirt, half-moon glasses on a beaded chain, always holding the stamp",
+          "role": "an overzealous civil registrar who treats births versus deaths like a football match she must win; fiercely competitive, fists clenched, stamping papers like scoring goals",
+          "file": "cast/cultureg-monique.png",
+          "status": "done"
+        },
+        {
+          "id": "bastien",
+          "name": "Bastien",
+          "look": "Bastien, a short and plump young statistician, shaved head and a neat black beard, warm brown skin, a navy-blue puffer jacket as main colour, light jeans, a laptop clutched under his arm and a pocket calculator in his hand",
+          "role": "a deadpan number-cruncher from the statistics institute who corrects everyone with total calm; never smiles, taps his calculator before every sentence",
+          "file": "cast/cultureg-bastien.png",
+          "status": "done"
+        }
+      ],
+      "cover": {
+        "prompt": "in the town hall registry office: Monique (tall, bony, steel-grey high bun, mustard-yellow cardigan) on the left fiercely chalks a tally mark on the scoreboard like a football coach; on the right Bastien (short, plump, shaved head, black beard, navy-blue puffer jacket) taps his calculator, unimpressed, the two registers on the counter between them. medium wide shot",
+        "cast": [
+          "monique",
+          "bastien"
+        ],
+        "file": "images/cultureg-cover.webp",
+        "status": "done",
+        "attempts": 1
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Janvier 2026",
+          "caption": "Plus de décès que de naissances en 2025, et pourtant plus d’habitants : comment ? Janvier 2026, dans une mairie.",
+          "bubbles": [
+            {
+              "who": "monique",
+              "text": "Berceaux contre cercueils : chaque année, je tiens le score.",
+              "side": "l"
+            },
+            {
+              "who": "bastien",
+              "text": "L’Insee veut le score final. Sans arbitrage maison.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "the registry office of a French town hall seen from the entrance: behind the long wooden counter on the left, Monique (tall, bony, steel-grey high bun, mustard-yellow cardigan) stands proudly next to the scoreboard on its easel, stamp raised like a trophy; Bastien (short, plump, shaved head, black beard, navy-blue puffer jacket) walks in on the right, laptop under his arm, snow on his shoulders. wide shot",
+            "cast": [
+              "monique",
+              "bastien"
+            ],
+            "file": "images/cultureg-01.webp",
+            "status": "done",
+            "attempts": 2,
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "Le décompte",
+          "caption": "Chaque naissance et chaque décès est inscrit en mairie ; l’Insee, l’institut de la statistique, fait le total national.",
+          "bubbles": [
+            {
+              "who": "monique",
+              "text": "645 000 naissances en 2025. Un bébé toutes les 49 secondes !",
+              "side": "l"
+            },
+            {
+              "who": "bastien",
+              "text": "Et 651 000 décès. Un peu plus souvent.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Monique (tall, bony, steel-grey high bun, mustard-yellow cardigan) on the left slams the light-blue register open on the counter, triumphant, pointing at a page; on the right, seated on a stool in the background, Bastien (short, plump, shaved head, black beard, navy-blue puffer jacket) calmly opens the black register on his knees and taps his calculator. medium shot",
+            "cast": [
+              "monique",
+              "bastien"
+            ],
+            "file": "images/cultureg-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "",
+          "tag": "Le score",
+          "caption": "Résultat : 6 000 décès de plus que de naissances. Une première depuis la fin de la Seconde Guerre mondiale, en 1945.",
+          "bubbles": [],
+          "image": {
+            "prompt": "Monique alone (tall, bony, steel-grey high bun, half-moon glasses, mustard-yellow cardigan), face and shoulders, frozen in shock in front of the scoreboard, mouth wide open, the piece of white chalk slipping from her fingers and breaking, her glasses sliding down her nose, a light-blue sweat drop on her temple. close-up",
+            "cast": [
+              "monique"
+            ],
+            "file": "images/cultureg-03.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 4,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Pourquoi les décès passent devant",
+          "steps": [
+            "1946 à 1974 : le baby-boom fait naître des générations très nombreuses",
+            "Depuis 2011, elles arrivent aux âges où l’on meurt le plus",
+            "Les plus anciens de ces enfants du baby-boom ont 80 ans en 2026",
+            "En face, moins de bébés : la fécondité baisse depuis 2010"
+          ],
+          "joke": "Les bébés du baby-boom ont désormais des déambulateurs."
+        },
+        {
+          "n": 5,
+          "kind": "",
+          "tag": "Moins de bébés",
+          "caption": "1,56 enfant par femme en 2025, le plus bas depuis 1918 : pas moins de femmes, mais moins d’enfants chacune.",
+          "bubbles": [
+            {
+              "who": "monique",
+              "text": "J’affiche partout : « Naissez chez nous, accueil chaleureux ! »",
+              "side": "l"
+            },
+            {
+              "who": "bastien",
+              "text": "Les bébés ne lisent pas, madame. Pas encore.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Monique (tall, bony, steel-grey high bun, mustard-yellow cardigan) climbs a wobbly stepladder on the left and frantically tapes a big blank poster with a drawn stork onto the wall of the registry office; below on the right, Bastien (short, plump, shaved head, black beard, navy-blue puffer jacket) holds the ladder with one hand, reading his calculator with the other, expressionless. low angle",
+            "cast": [
+              "monique",
+              "bastien"
+            ],
+            "file": "images/cultureg-05.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 6,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Un acte de naissance de 1825",
+          "text": "Un acte de naissance rédigé en mairie en 1825. Aujourd’hui encore, chaque naissance et chaque décès donne un acte d’état civil : ce sont eux que l’Insee additionne chaque année.",
+          "photo": {
+            "commons": "File:JAMMES Jean-Vital Birth Certificate 1825.JPG",
+            "credit": "Jean Joseph Cyprien Roubres, mayor of Le Passage d'Agen Jean GUERIN 2, photographer of mic",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:JAMMES_Jean-Vital_Birth_Certificate_1825.JPG",
+            "file": "images/photo-6-jammes-jean-vital-birth-certificate.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 7,
+          "kind": "",
+          "tag": "La troisième colonne",
+          "caption": "La France gagne pourtant des habitants : 69,1 millions début 2026, +0,25 % en un an, grâce aux arrivées de l’étranger.",
+          "bubbles": [
+            {
+              "who": "bastien",
+              "text": "Il manque une colonne : ceux qui s’installent en France, moins ceux qui partent.",
+              "side": "r"
+            },
+            {
+              "who": "monique",
+              "text": "On a droit aux remplaçants ? Personne ne me l’avait dit !",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "over the shoulder of Bastien (short, plump, shaved head, black beard, navy-blue puffer jacket) in the foreground on the right, who draws a third column on the scoreboard with chalk: Monique (tall, bony, steel-grey high bun, mustard-yellow cardigan) on the left leans in, wide-eyed, clutching the stamp to her chest as if a new player had entered the pitch. over-the-shoulder",
+            "cast": [
+              "monique",
+              "bastien"
+            ],
+            "file": "images/cultureg-07.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 8,
+          "kind": "explain",
+          "tag": "Le mécanisme",
+          "title": "Deux soldes, un seul total",
+          "text": "Solde naturel : naissances moins décès, –6 000 en 2025.\nSolde migratoire : arrivées moins départs du pays. Positif, c’est lui qui fait encore grandir la population.",
+          "joke": "Le match se joue aussi aux frontières."
+        },
+        {
+          "n": 9,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "Le baby-boom vieillit et les naissances baissent : les décès passent devant. La population grandit encore grâce au solde migratoire.",
+          "bubbles": [
+            {
+              "who": "monique",
+              "text": "Score final : on perd le match, mais on monte au classement.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Monique alone (tall, bony, steel-grey high bun, half-moon glasses, mustard-yellow cardigan), head and shoulders, raising the stamp like a winner's cup with a proud, slightly vexed grin, one eyebrow cocked at the reader; behind her the scoreboard now has three columns. medium close-up",
+            "cast": [
+              "monique"
+            ],
+            "file": "images/cultureg-09.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "En 2025, la fécondité française est tombée à 1,56 enfant par femme : son plus bas niveau depuis 1918, à la fin de la Première Guerre mondiale.",
+        "source": "Vidal (APMnews) — Bilan démographique Insee 2025"
+      },
+      "story": "Chaque naissance et chaque décès est inscrit sur les registres d’état civil des mairies, et l’Insee, l’institut national de la statistique, en fait le total chaque année. Son bilan publié le 13 janvier 2026 a marqué un tournant : en 2025, la France a compté environ 645 000 naissances et 651 000 décès. Le solde naturel, c’est-à-dire les naissances moins les décès, est donc négatif, à –6 000, pour la première fois depuis la fin de la Seconde Guerre mondiale.\nDeux mouvements se croisent. D’un côté, les décès augmentent parce que les générations très nombreuses du baby-boom, nées entre 1946 et 1974, arrivent depuis 2011 aux âges où la mortalité est forte ; les plus anciennes ont 80 ans en 2026. De l’autre, les naissances baissent : l’indicateur de fécondité est tombé à 1,56 enfant par femme en 2025, contre 1,61 en 2024, son plus bas niveau depuis 1918. Ce n’est pas faute de mères potentielles : le nombre de femmes en âge d’avoir des enfants ne diminue pas depuis 2016 ; chacune en a simplement moins.\nPourtant, la population continue d’augmenter : 69,1 millions d’habitants au 1er janvier 2026, soit 0,25 % de plus en un an. La différence vient du solde migratoire, les arrivées dans le pays moins les départs, qui reste positif. Pour l’instant, c’est lui qui fait grandir la France.",
+      "sources": [
+        {
+          "title": "Vidal (APMnews) — La baisse des naissances s’est poursuivie en 2025, les décès sont désormais plus nombreux (Insee)",
+          "url": "https://www.vidal.fr/actualites/37334-la-baisse-des-naissances-s-est-poursuivie-en-2025-en-france-les-deces-sont-desormais-plus-nombreux-insee.html"
+        },
+        {
+          "title": "Insee — Bilan démographique 2025",
+          "url": "https://www.insee.fr/fr/statistiques/8721209"
+        },
+        {
+          "title": "Public Sénat — Démographie : il y a désormais plus de décès que de naissances en France, une première depuis 1945",
+          "url": "https://www.publicsenat.fr/actualites/societe/demographie-il-y-a-desormais-plus-de-deces-que-de-naissances-en-france-une-premiere-depuis-1945"
+        },
+        {
+          "title": "Wikimedia Commons — JAMMES Jean-Vital Birth Certificate 1825",
+          "url": "https://en.wikipedia.com/wiki/File:JAMMES_Jean-Vital_Birth_Certificate_1825.JPG"
+        }
+      ],
+      "from_stock": "20261127-1450-plus-de-cercueils-que-de-berceaux"
+    },
+    {
+      "id": "insolite",
+      "label": "L’Insolite historique",
+      "title": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)",
+      "tagline": "Un guide qui ne jure que par les chiffres, une ingénieure suspendue qui les fait bouger",
+      "teaser": "Hervé annonce la hauteur de la tour Eiffel au mètre près depuis vingt ans. Elle n’a jamais été d’accord.",
+      "minutes": 2,
+      "theme": "Sciences physiques",
+      "epoque": "present",
+      "art": {
+        "subject": "why the iron Eiffel Tower grows taller in summer heat, shrinks in winter and leans away from the sun",
+        "setting": "the second-floor viewing platform of the Eiffel Tower on a scorching summer afternoon: brown iron girders and rivets, a metal railing, Paris rooftops far below",
+        "era": "today, Paris, summer heatwave",
+        "props": {
+          "umbrella": "a folded bright red umbrella held up high as a tour guide's flag",
+          "laser": "a small yellow laser measuring device",
+          "rope": "a thick orange climbing rope with a steel carabiner"
+        }
+      },
+      "cast": [
+        {
+          "id": "herve",
+          "name": "Hervé",
+          "look": "Hervé, a short pot-bellied tour guide in his fifties, a big curly ginger moustache, a shiny bald head under a straw boater hat, light skin, a bright orange polo shirt as main colour, beige shorts, always holding the umbrella",
+          "role": "a pompous tour guide obsessed with exact figures who cannot stand being contradicted; chest puffed out, umbrella raised high, sulks when proven wrong",
+          "file": "cast/insolite-herve.png",
+          "status": "done"
+        },
+        {
+          "id": "lucie",
+          "name": "Lucie",
+          "look": "Lucie, a tall and wiry rope-access engineer in her thirties, short silver-blond pixie cut, freckled light skin, a royal-blue harness work suit as main colour, a white safety helmet, the laser clipped to her belt",
+          "role": "a calm, amused structural engineer who dangles from the rope as casually as sitting in an armchair; often upside down, never in a hurry",
+          "file": "cast/insolite-lucie.png",
+          "status": "done"
+        }
+      ],
+      "cover": {
+        "prompt": "on the Eiffel Tower viewing platform in the heat: Hervé (short, pot-bellied, ginger moustache, straw boater, bright orange polo) on the left proudly raises the umbrella, sweating; on the right Lucie (tall, wiry, silver-blond pixie cut, royal-blue harness suit, white helmet) hangs upside down from the rope beside a brown iron girder, pointing the laser at him with an amused smile. medium wide shot",
+        "cast": [
+          "herve",
+          "lucie"
+        ],
+        "file": "images/insolite-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Un été de canicule",
+          "caption": "La tour Eiffel a-t-elle toujours la même taille ? Un après-midi de canicule, le guide Hervé l’annonce au mètre près.",
+          "bubbles": [
+            {
+              "who": "herve",
+              "text": "330 mètres, antenne de 2022 comprise. Pas un millimètre de plus.",
+              "side": "l"
+            },
+            {
+              "who": "lucie",
+              "text": "Ce matin, peut-être. Là, il fait très chaud.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "the second-floor platform of the Eiffel Tower, Paris rooftops far below: Hervé (short, pot-bellied, ginger moustache, straw boater, bright orange polo) on the left stands on tiptoe on a bench, umbrella raised high, lecturing an unseen group; on the right Lucie (tall, wiry, silver-blond pixie cut, royal-blue harness suit, white helmet) slides down the rope beside a brown iron girder and stops right next to his head. wide shot",
+            "cast": [
+              "herve",
+              "lucie"
+            ],
+            "file": "images/insolite-01.webp",
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "Le fer puddlé",
+          "caption": "Parce que la tour est en fer puddlé, un fer affiné à chaud, et que le métal s’allonge quand il chauffe : c’est la dilatation.",
+          "bubbles": [
+            {
+              "who": "lucie",
+              "text": "Près de 4 millimètres de plus par degré, sur toute la hauteur.",
+              "side": "r"
+            },
+            {
+              "who": "herve",
+              "text": "Elle grandit pendant ma visite ? C’est d’un sans-gêne.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Lucie (tall, wiry, silver-blond pixie cut, royal-blue harness suit, white helmet) on the right, dangling sideways from the rope, aims the laser at a brown riveted iron girder; in the foreground on the left Hervé (short, pot-bellied, ginger moustache, straw boater, bright orange polo) furiously measures the same girder with a tiny pocket tape measure, nose against the metal. medium shot",
+            "cast": [
+              "herve",
+              "lucie"
+            ],
+            "file": "images/insolite-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Comment une tour de fer grandit",
+          "steps": [
+            "Le soleil chauffe les 7 300 tonnes de fer de la charpente",
+            "Chaque mètre de fer s’allonge d’environ 12 millièmes de millimètre par degré",
+            "Sur 300 mètres, ça fait près de 4 mm par degré",
+            "D’un hiver glacial à une canicule : jusqu’à une quinzaine de centimètres"
+          ],
+          "joke": "La seule Parisienne qui prend des centimètres en vacances."
+        },
+        {
+          "n": 4,
+          "kind": "",
+          "tag": "Le côté au soleil",
+          "caption": "Mieux : le soleil ne chauffe qu’un côté à la fois. Ce côté s’allonge plus, donc le sommet penche de l’autre côté.",
+          "bubbles": [
+            {
+              "who": "herve",
+              "text": "Elle fuit le soleil ? Comme tout Paris au mois d’août.",
+              "side": "l"
+            },
+            {
+              "who": "lucie",
+              "text": "De quelques centimètres. Son sommet tourne avec le soleil, toute la journée.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "from behind Hervé (short, pot-bellied, ginger moustache, straw boater, bright orange polo), who leans far over the railing on the left, shielding his eyes, opening the umbrella like a parasol towards the blazing sun as if to protect the tower; Lucie (tall, wiry, silver-blond pixie cut, royal-blue harness suit, white helmet) on the right hangs from the rope, tilting her whole body to one side to mimic the leaning tower. from behind",
+            "cast": [
+              "herve",
+              "lucie"
+            ],
+            "file": "images/insolite-04.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 5,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Le fer de la tour, vu d’en dessous",
+          "text": "Le pilier sud de la tour Eiffel vu d’en dessous : des poutrelles de fer puddlé assemblées par des rivets. C’est ce métal qui s’allonge au soleil et se rétracte l’hiver.",
+          "photo": {
+            "commons": "File:Tour Eiffel pilier sud vu de dessous.jpg",
+            "credit": "Jebulon",
+            "license": "CC0",
+            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_pilier_sud_vu_de_dessous.jpg",
+            "file": "images/photo-5-tour-eiffel-pilier-sud-vu-de-dessou.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "",
+          "tag": "Décembre 1999",
+          "caption": "Le vent aussi la fait bouger : en décembre 1999, pendant la tempête Lothar, son sommet a oscillé de 13 centimètres.",
+          "bubbles": [
+            {
+              "who": "herve",
+              "text": "Je ne fais plus la visite. Je m’accroche.",
+              "side": "l"
+            },
+            {
+              "who": "lucie",
+              "text": "Treize centimètres, au bout de 300 mètres. Elle a à peine dansé.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Hervé (short, pot-bellied, ginger moustache, straw boater, bright orange polo) on the left hugs a brown iron girder with arms and legs like a koala, eyes shut, straw boater flying off in the wind, a light-blue sweat drop; on the right Lucie (tall, wiry, silver-blond pixie cut, royal-blue harness suit, white helmet) swings gently on the rope, sipping from a small water bottle. high angle",
+            "cast": [
+              "herve",
+              "lucie"
+            ],
+            "file": "images/insolite-06.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 7,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "Le fer se dilate à la chaleur : l’été, la tour grandit et penche à l’opposé du soleil ; l’hiver, elle rapetisse.",
+          "bubbles": [
+            {
+              "who": "herve",
+              "text": "Mesdames et messieurs : 330 mètres. Environ. Selon la météo.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Hervé alone (short, pot-bellied, ginger moustache, straw boater, bright orange polo), head and shoulders, umbrella raised but drooping, holding a small weather thermometer in his other hand, with a sulky, defeated half-smile and one eyebrow raised at the reader. close-up",
+            "cast": [
+              "herve"
+            ],
+            "file": "images/insolite-07.webp",
+            "status": "done",
+            "attempts": 2
+          }
+        }
+      ],
+      "final": {
+        "text": "Au fil d’une journée ensoleillée, le sommet de la tour Eiffel décrit une courbe d’environ 15 centimètres de diamètre, en s’écartant du soleil.",
+        "source": "Sortiraparis — Did you know the Eiffel Tower changes size with the weather?"
+      },
+      "story": "La tour Eiffel, inaugurée en 1889 pour l’Exposition universelle, est faite d’environ 7 300 tonnes de fer puddlé, un fer affiné à chaud. Comme tous les métaux, ce fer se dilate quand il chauffe : il s’allonge d’environ 12 millionièmes de sa longueur par degré. Sur une structure d’environ 300 mètres, cela fait près de 4 millimètres par degré. Entre un hiver glacial et une canicule, la tour peut ainsi gagner une quinzaine de centimètres ; certaines sources parlent même de 20. L’hiver, elle rapetisse d’autant.\nLe soleil ajoute une bizarrerie : il ne chauffe qu’un côté à la fois. Ce côté s’allonge un peu plus que les autres, donc le sommet s’incline légèrement du côté opposé, de quelques centimètres. Comme le soleil tourne dans la journée, le sommet suit une courbe d’environ 15 centimètres de diamètre.\nLe vent la fait aussi bouger, sans danger : pendant la tempête Lothar, en décembre 1999, son sommet a oscillé de 13 centimètres. Avec l’antenne ajoutée en 2022, la tour mesure aujourd’hui 330 mètres, au lieu de 312 à son ouverture. Sa hauteur officielle reste donc un chiffre… à température ambiante.",
+      "sources": [
+        {
+          "title": "Futura Sciences — La tour Eiffel change-t-elle de taille ?",
+          "url": "https://www.futura-sciences.com/planete/questions-reponses/monuments-tour-eiffel-change-t-elle-taille-12124/"
+        },
+        {
+          "title": "Sortiraparis — Did you know the Eiffel Tower changes size with the weather?",
+          "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/331658-anecdote-did-you-know-the-eiffel-tower-changes-size-with-the-weather-heat-season"
+        },
+        {
+          "title": "Le Tribunal du Net — La tour Eiffel grandit-elle l’été ? Vrai ou faux",
+          "url": "https://www.letribunaldunet.fr/insolite/tour-eiffel-grandit-ete-vrai-faux.html"
+        },
+        {
+          "title": "Wikimedia Commons — Tour Eiffel pilier sud vu de dessous",
+          "url": "https://commons.wikipedia.com/wiki/File:Tour_Eiffel_pilier_sud_vu_de_dessous.jpg"
+        }
+      ],
+      "from_stock": "20261127-1453-tour-eiffel-grandit-ete"
+    },
+    {
+      "id": "notice",
+      "label": "La Notice",
+      "title": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille",
+      "tagline": "Une antenne cachée dans le plastique, un champ magnétique timide, et une file d’attente qui s’allonge",
+      "teaser": "Bastien agite sa carte à 30 cm de la machine et accuse la batterie. Problème : sa carte n’en a jamais eu.",
+      "minutes": 2,
+      "theme": "Informatique et numérique",
+      "art": {
+        "subject": "how a contactless bank card with no battery is powered for a split second by the magnetic field of the payment terminal, through a coil antenna hidden inside the card",
+        "setting": "a small French bakery in Lille on a Saturday morning: a wooden counter with baguettes in baskets, a glass display of pastries, a short queue of customers",
+        "era": "today",
+        "props": {
+          "card": "a plain blue plastic bank card with a small gold chip, no text, no logo",
+          "terminal": "a small black handheld card payment terminal with a blank grey screen and a keypad"
+        }
+      },
+      "cast": [
+        {
+          "id": "bastien",
+          "name": "Bastien",
+          "look": "Bastien, a short wiry young man in his twenties, warm beige skin, dark-brown hair in a small messy man-bun, thin dark stubble, a puffy sunflower-yellow puffer jacket as main colour, black joggers, white sneakers, the card always in his hand",
+          "file": "cast/notice-bastien.png",
+          "status": "done",
+          "role": "the hurried customer of bad faith: always blames the machine, never himself; waves his arms, puffs out his chest when he thinks he is right"
+        },
+        {
+          "id": "odette",
+          "name": "Odette",
+          "look": "Odette, a tall broad-shouldered baker in her fifties, deep brown skin, steel-grey hair cut in a sharp short bob, a pencil behind her ear, a flour-dusted navy-blue apron as main colour over a white baker's blouse, flour on her forearms",
+          "file": "cast/notice-odette.png",
+          "status": "pending",
+          "role": "the bakery owner, a former electronics technician, dry and deadpan; answers without raising her voice, one eyebrow up, arms crossed",
+          "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (7b68b676-2194-4726-8c95-4d206e94bf1b)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
+        }
+      ],
+      "cover": {
+        "prompt": "a small French bakery with baguettes in baskets. Bastien (short, wiry, dark man-bun, sunflower-yellow puffer jacket) on the left, holding the card at arm's length far above the terminal and shaking it like a thermometer, frustrated; Odette (tall, broad, steel-grey bob, navy-blue floury apron) behind the counter on the right, arms crossed, one eyebrow raised, the terminal on the counter between them. medium wide shot",
+        "cast": [
+          "bastien",
+          "odette"
+        ],
+        "file": "images/notice-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Samedi, 8 h",
+          "caption": "Boulangerie de Lille. Bastien agite sa carte à 30 cm du terminal : rien. Comment paie-t-on sans contact, au juste ?",
+          "bubbles": [
+            {
+              "who": "bastien",
+              "text": "Ma carte n’a plus de batterie. Vous avez un chargeur ?",
+              "side": "l"
+            },
+            {
+              "who": "odette",
+              "text": "Elle n’a jamais eu de batterie.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "inside a small French bakery, baguettes in baskets and a glass pastry display, a short queue of blurry customers behind. Bastien (short, wiry, dark man-bun, sunflower-yellow puffer jacket) on the left, swinging the card high in the air far from the terminal, arm fully stretched, annoyed; Odette (tall, broad, steel-grey bob, navy-blue floury apron) behind the counter on the right, holding the terminal flat on her palm, unimpressed. wide shot",
+            "cast": [
+              "bastien",
+              "odette"
+            ],
+            "file": "images/notice-01.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 2,
+          "kind": "fact",
+          "tag": "Le principe",
+          "caption": "La carte n’a ni pile ni batterie. C’est le terminal qui lui prête de l’énergie, par un champ magnétique invisible.",
+          "bubbles": [
+            {
+              "who": "odette",
+              "text": "C’est ma machine qui allume votre carte. Seulement de très près.",
+              "side": "r"
+            },
+            {
+              "who": "bastien",
+              "text": "Elle est éteinte, là ? Depuis quand ?",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "behind the bakery counter. Odette (tall, broad, steel-grey bob, pencil behind her ear, navy-blue floury apron) on the right, holding the terminal up close to her face and tapping it with one floury finger, explaining calmly; Bastien (short, wiry, dark man-bun, sunflower-yellow puffer jacket) on the left in the foreground, seen from the side, staring at his card with horror as if it were a dead pet. medium close-up",
+            "cast": [
+              "odette",
+              "bastien"
+            ],
+            "file": "images/notice-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "explain",
+          "tag": "Le mécanisme",
+          "title": "Comment une carte sans pile se réveille",
+          "steps": [
+            "Le terminal fait vibrer un champ magnétique 13,56 millions de fois par seconde",
+            "Dans la carte, une antenne, un fil enroulé, fait le tour du plastique",
+            "Tout près du terminal, ce champ fait naître un petit courant dans l’antenne : c’est l’induction",
+            "Ce courant allume la puce, qui répond au terminal par le même champ"
+          ],
+          "joke": "Votre carte dort dans votre poche. Le terminal la réveille, le temps d’un bip."
+        },
+        {
+          "n": 4,
+          "kind": "",
+          "tag": "Et les pirates ?",
+          "caption": "Ce champ faiblit très vite : au-delà de quelques centimètres, plus rien. Il faut presque toucher le terminal.",
+          "bubbles": [
+            {
+              "who": "bastien",
+              "text": "Et le gars derrière moi, il peut me pirater à distance ?",
+              "side": "l"
+            },
+            {
+              "who": "odette",
+              "text": "À quatre centimètres ? Il serait dans votre doudoune.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "in the bakery queue. Bastien (short, wiry, dark man-bun, sunflower-yellow puffer jacket) in the foreground hugging his card against his chest and glaring suspiciously back over his shoulder at a tall man in a grey coat behind him, seen from behind, who is innocently reading a newspaper; Odette (tall, broad, steel-grey bob, navy-blue floury apron) in the background behind the counter, rolling her eyes. over-the-shoulder",
+            "cast": [
+              "bastien",
+              "odette"
+            ],
+            "file": "images/notice-04.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 5,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Dans le ventre d’une carte sans contact",
+          "text": "L’intérieur d’une carte de transport sans contact : la puce et son antenne, cachées dans le plastique. Les cartes bancaires sans contact cachent le même genre d’antenne.",
+          "photo": {
+            "commons": "File:IC Inlay of Standard Ticket Transit Card.jpg",
+            "credit": "Z22",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:IC_Inlay_of_Standard_Ticket_Transit_Card.jpg",
+            "file": "images/photo-5-ic-inlay-of-standard-ticket-transit.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "En résumé : la carte n’a aucune énergie à elle. Le terminal la lui prête, à quelques centimètres, le temps du paiement.",
+          "bubbles": [
+            {
+              "who": "bastien",
+              "text": "Bip ! Voilà. Je l’ai rechargée.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "on the bakery counter. Bastien (short, wiry, dark man-bun, sunflower-yellow puffer jacket) leaning over the counter, pressing the card flat onto the terminal with both hands, eyes closed, chin up, triumphant smug grin, yellow sparkles around the card. close-up",
+            "cast": [
+              "bastien"
+            ],
+            "file": "images/notice-06.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "Le champ magnétique d’un terminal sans contact oscille 13,56 millions de fois par seconde : la fréquence commune à toutes ces cartes.",
+        "source": "TechTarget — Near-field communication (NFC)"
+      },
+      "story": "Une carte bancaire sans contact ne contient ni pile ni batterie. Elle cache pourtant une puce électronique et, tout autour du plastique, une antenne : un fil enroulé en boucle, invisible à l’œil nu. C’est le terminal de paiement qui fournit l’énergie.\nLe terminal fait circuler un courant dans sa propre antenne et crée un champ magnétique qui change de sens 13,56 millions de fois par seconde. Quand on approche la carte à quelques centimètres, ce champ traverse la boucle de fil et y fait naître un petit courant électrique : c’est l’induction électromagnétique, le même principe que celui des plaques à induction ou des chargeurs sans fil. Ce courant suffit à allumer la puce le temps d’un échange, et la puce répond au terminal par le même champ. La technologie s’appelle NFC, pour « communication en champ proche ».\nCe champ s’affaiblit très vite avec la distance : il faut tenir la carte à 3 ou 4 cm du terminal, ce qui rend l’espionnage de loin très difficile. Le code à 4 chiffres et le code à 3 chiffres du dos de la carte ne sont pas transmis pendant un paiement sans contact. Par sécurité, chaque banque fixe aussi un plafond cumulé (souvent autour de 100 € par jour ou par semaine) au-delà duquel il faut taper son code.",
+      "sources": [
+        {
+          "title": "TechTarget — Near-field communication (NFC)",
+          "url": "https://www.techtarget.com/enterprise-software/definition/near-field-communication-NFC?amp=1"
+        },
+        {
+          "title": "Tangem — Comment fonctionne le NFC (énergie par induction, sans batterie)",
+          "url": "https://tangem.com/fr/learning-hub/post/how-does-tangem-nfc-work/"
+        },
+        {
+          "title": "INC — Le paiement sans contact",
+          "url": "https://www.inc-conso.fr/content/le-paiement-sans-contact-0"
+        },
+        {
+          "title": "Tom’s Guide — NFC : fonctionnement, utilisations",
+          "url": "https://www.tomsguide.fr/nfc-utilisations-fonctionnement-activation-tout-savoir-sur-la-technologie-de-communication-sans-contact/"
+        },
+        {
+          "title": "Wikimedia Commons — IC Inlay of Standard Ticket Transit Card",
+          "url": "https://Www.Wikipedia.org/wiki/File:IC_Inlay_of_Standard_Ticket_Transit_Card.jpg"
+        }
+      ],
+      "from_stock": "20261117-2046-carte-sans-contact-sans-pile"
+    },
     {
       "id": "quiz",
       "kind": "geo",
@@ -15,35 +729,67 @@
           "map": "france",
           "q": "Où se trouve Montpellier ?",
           "hint": "Une grande ville du bord de la Méditerranée.",
-          "target": { "lat": 43.612, "lon": 3.877 },
+          "target": {
+            "lat": 43.612,
+            "lon": 3.877
+          },
           "name": "Montpellier",
           "explain": "Montpellier, dans l’Hérault, entre Nîmes et Béziers, à deux pas de la Méditerranée. Si vous avez visé Marseille, vous étiez au bon bord de mer, juste un peu trop à droite.",
-          "source": { "title": "LatLong.net — Montpellier, Occitanie, France", "url": "https://www.latlong.net/place/montpellier-occitan-france-30089.html" }
+          "source": {
+            "title": "LatLong.net — Montpellier, Occitanie, France",
+            "url": "https://www.latlong.net/place/montpellier-occitan-france-30089.html"
+          }
         },
         {
           "type": "choice",
           "q": "Wellington est la capitale de quel pays ?",
           "hint": "Pensez au pays des All Blacks.",
-          "choices": ["Australie", "Nouvelle-Zélande", "Canada", "Afrique du Sud"],
+          "choices": [
+            "Australie",
+            "Nouvelle-Zélande",
+            "Canada",
+            "Afrique du Sud"
+          ],
           "answer": 1,
           "explain": "La Nouvelle-Zélande. Le Parlement s’y installe en 1865 ; avant, il siégeait à Auckland, la plus grande ville du pays. Comme quoi, être la plus grande ne suffit pas.",
-          "source": { "title": "NZHistory — Wellington, capitale depuis 150 ans", "url": "https://nzhistory.govt.nz/politics/capital-150" }
+          "source": {
+            "title": "NZHistory — Wellington, capitale depuis 150 ans",
+            "url": "https://nzhistory.govt.nz/politics/capital-150"
+          }
         },
         {
           "type": "choice",
           "q": "Le numéro : quel département porte le numéro 74 ?",
           "hint": "Un grand lac, des montagnes, et sa voisine porte le 73.",
-          "choices": ["Haute-Savoie", "Savoie", "Haute-Garonne", "Vosges"],
+          "choices": [
+            "Haute-Savoie",
+            "Savoie",
+            "Haute-Garonne",
+            "Vosges"
+          ],
           "answer": 0,
           "explain": "La Haute-Savoie, préfecture Annecy. Sa voisine la Savoie a le 73 : deux numéros qui se suivent pour deux départements qui se touchent, pour une fois c’est logique.",
-          "source": { "title": "Larousse — Haute-Savoie (74)", "url": "https://www.larousse.fr/encyclopedie/departement/wd/143404" }
+          "source": {
+            "title": "Larousse — Haute-Savoie (74)",
+            "url": "https://www.larousse.fr/encyclopedie/departement/wd/143404"
+          }
         }
       ],
       "sources": [
-        { "title": "LatLong.net — Montpellier, Occitanie, France", "url": "https://www.latlong.net/place/montpellier-occitan-france-30089.html" },
-        { "title": "NZHistory — Wellington, capitale depuis 150 ans", "url": "https://nzhistory.govt.nz/politics/capital-150" },
-        { "title": "Larousse — Haute-Savoie (74)", "url": "https://www.larousse.fr/encyclopedie/departement/wd/143404" }
+        {
+          "title": "LatLong.net — Montpellier, Occitanie, France",
+          "url": "https://www.latlong.net/place/montpellier-occitan-france-30089.html"
+        },
+        {
+          "title": "NZHistory — Wellington, capitale depuis 150 ans",
+          "url": "https://nzhistory.govt.nz/politics/capital-150"
+        },
+        {
+          "title": "Larousse — Haute-Savoie (74)",
+          "url": "https://www.larousse.fr/encyclopedie/departement/wd/143404"
+        }
       ]
     }
-  ]
+  ],
+  "published_at": "2026-12-02T11:53:26.119024+01:00"
 }

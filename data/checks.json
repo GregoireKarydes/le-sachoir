@@ -1,17 +1,7 @@
 {
- "updated_at": "2026-12-01T23:22+01:00",
+ "updated_at": "2026-12-02T11:53+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
-  {
-   "path": "stock/cultureg/20261127-1450-plus-de-cercueils-que-de-berceaux",
-   "titles": {
-    "cultureg": "Plus de cercueils que de berceaux, et pourtant la France grandit"
-   },
-   "errors": [],
-   "warnings": [
-    "cultureg : case 3 : récitatif de 21 mots (max 20)"
-   ]
-  },
   {
    "path": "stock/cultureg/20261127-1454-joconde-chambre-a-elle",
    "titles": {
@@ -77,17 +67,6 @@
    ]
   },
   {
-   "path": "stock/insolite/20261127-1453-tour-eiffel-grandit-ete",
-   "titles": {
-    "insolite": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)"
-   },
-   "errors": [],
-   "warnings": [
-    "insolite : case 2 : récitatif de 24 mots (max 20)",
-    "insolite : case 4 : récitatif de 21 mots (max 20)"
-   ]
-  },
-  {
    "path": "stock/insolite/20261127-1455-france-championne-ronds-points",
    "titles": {
     "insolite": "La France, championne du monde de tourner en rond"
@@ -113,16 +92,6 @@
    ]
   },
   {
-   "path": "stock/notice/20261117-2046-carte-sans-contact-sans-pile",
-   "titles": {
-    "notice": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille"
-   },
-   "errors": [],
-   "warnings": [
-    "notice : case 6 : récitatif de 21 mots (max 20)"
-   ]
-  },
-  {
    "path": "stock/notice/20261127-2040-induction-casserole-mamie",
    "titles": {
     "notice": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole"
@@ -139,26 +108,23 @@
    },
    "errors": [],
    "warnings": [
-    "notice : fiche sanaa : même tête qu'un personnage récent (black hair, red main colour : 2026-11-17/actu, 2026-11-25/notice) ; changer coiffure ou couleur dominante"
+    "notice : fiche sanaa : même tête qu'un personnage récent (black hair, red main colour : 2026-11-25/notice) ; changer coiffure ou couleur dominante"
    ]
   },
   {
-   "path": "editions/2026-12-01",
+   "path": "editions/2026-12-02",
    "titles": {
-    "dossier": "L’Europe : comment de vieux ennemis sont devenus colocataires (27 noms sur la boîte aux lettres)",
-    "cultureg": "Le téléphone fixe raccroche pour de bon (rendez-vous en 2030)",
-    "insolite": "Le Père Noël a une adresse : La Poste, service des lutins",
-    "origine": "Avoir le cafard : un hypocrite, une blatte et un poète qui déprime",
-    "quiz": "Cinq questions pour faire le tour de la France (avec escale en Californie)"
+    "cultureg": "Plus de cercueils que de berceaux, et pourtant la France grandit",
+    "insolite": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)",
+    "notice": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille",
+    "quiz": "Trois questions, zéro GPS (et un numéro à deviner)"
    },
    "errors": [],
    "warnings": [
-    "dossier : case 6 : récitatif de 21 mots (max 20)",
-    "dossier : case 11 : récitatif de 27 mots (max 20)",
-    "dossier : case 16 : récitatif de 21 mots (max 20)",
-    "cultureg : case 9 : récitatif de 21 mots (max 20)",
-    "insolite : case 2 : récitatif de 21 mots (max 20)",
-    "origine : case 6 : récitatif de 21 mots (max 20)"
+    "cultureg : case 3 : récitatif de 21 mots (max 20)",
+    "insolite : case 2 : récitatif de 24 mots (max 20)",
+    "insolite : case 4 : récitatif de 21 mots (max 20)",
+    "notice : case 6 : récitatif de 21 mots (max 20)"
    ]
   }
  ]
