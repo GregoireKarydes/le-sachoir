@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T11:53:26.119024+01:00",
+ "updated_at": "2026-12-02T22:38:15.147121+01:00",
  "today": "2026-12-02",
  "problems": [
   "file dossier : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -8,7 +8,7 @@
  "days": [
   {
    "date": "2026-12-02",
-   "status": "draft",
+   "status": "published",
    "formats": {
     "cultureg": "prêt",
     "insolite": "prêt",
@@ -38,11 +38,7 @@
    }
   }
  ],
- "stock_moves": [
-  "2026-12-02/cultureg : « Plus de cercueils que de berceaux, et pourtant la France grandit » prise dans la file (20261127-1450-plus-de-cercueils-que-de-berceaux)",
-  "2026-12-02/insolite : « La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil) » prise dans la file (20261127-1453-tour-eiffel-grandit-ete)",
-  "2026-12-02/notice : « Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille » prise dans la file (20261117-2046-carte-sans-contact-sans-pile)"
- ],
+ "stock_moves": [],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -124,28 +120,28 @@
   "blocked": null
  },
  "rss": {
-  "collected_at": "2026-12-01T08:43:58.183211+01:00",
-  "age_hours": 27.2,
+  "collected_at": "2026-12-02T15:27:42.942126+01:00",
+  "age_hours": 7.2,
   "feeds": {
-   "Google Actualités": 34,
-   "franceinfo": 29,
+   "Google Actualités": 33,
+   "franceinfo": 27,
    "Le Monde": 16,
    "Le Figaro": 19,
    "Libération": 50,
-   "20 Minutes": 27,
+   "20 Minutes": 26,
    "Ouest-France": 10,
    "Le Parisien": 100,
-   "BFMTV": 29,
+   "BFMTV": 30,
    "Les Échos": 0,
    "Les Échos Tech": 0,
    "Le Monde International": 20,
-   "BBC World": 20,
-   "Le Monde Sciences": 6,
-   "Sciences et Avenir": 5,
-   "Le Monde Planète": 13,
-   "Le Monde Pixels": 8,
-   "Le Monde Santé": 4,
-   "Le Monde Culture": 6,
+   "BBC World": 28,
+   "Le Monde Sciences": 9,
+   "Sciences et Avenir": 10,
+   "Le Monde Planète": 17,
+   "Le Monde Pixels": 11,
+   "Le Monde Santé": 7,
+   "Le Monde Culture": 19,
    "HugoDécrypte - Actus du jour": 1
   },
   "empty_feeds": [
