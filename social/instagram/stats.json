@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T10:54:15+00:00",
+ "updated_at": "2026-12-03T15:04:01+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -721,19 +721,19 @@
    "caption_words": 78,
    "network": "tiktok",
    "metrics": {
-    "reactions": 30,
+    "reactions": 31,
     "comments": 0,
-    "engagementRate": 9.62,
-    "views": 312,
+    "engagementRate": 9.78,
+    "views": 317,
     "shares": 0,
     "reach": 293,
     "totalTimeWatched": 59.32,
     "averageTimeWatched": 10.72
    },
-   "interactions": 30,
+   "interactions": 31,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.1024,
-   "outlier": 1.32
+   "engagement_rate": 0.1058,
+   "outlier": 1.34
   },
   {
    "post": "2026-11-21-sitcom-origine",
@@ -979,8 +979,8 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 7.91,
-    "views": 278,
+    "engagementRate": 7.89,
+    "views": 279,
     "shares": 1,
     "reach": 258,
     "totalTimeWatched": 57.37,
@@ -1043,17 +1043,17 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 9.13,
-    "views": 230,
+    "engagementRate": 9.05,
+    "views": 232,
     "shares": 0,
     "reach": 221,
-    "totalTimeWatched": 51.67,
-    "averageTimeWatched": 12.61
+    "totalTimeWatched": 48.15,
+    "averageTimeWatched": 11.74
    },
    "interactions": 21,
    "shares_per_reach": 0.0,
    "engagement_rate": 0.095,
-   "outlier": 0.97
+   "outlier": 0.98
   },
   {
    "post": "2026-11-23-sitcom-insolite",
@@ -1106,17 +1106,17 @@
    "metrics": {
     "reactions": 9,
     "comments": 0,
-    "engagementRate": 4.69,
-    "views": 213,
+    "engagementRate": 4.65,
+    "views": 215,
     "shares": 1,
     "reach": 203,
-    "totalTimeWatched": 36.42,
-    "averageTimeWatched": 9.5
+    "totalTimeWatched": 33.55,
+    "averageTimeWatched": 8.75
    },
    "interactions": 10,
    "shares_per_reach": 0.0049,
    "engagement_rate": 0.0493,
-   "outlier": 0.9
+   "outlier": 0.91
   },
   {
    "post": "2026-11-23-sitcom-origine",
@@ -1170,12 +1170,12 @@
    "metrics": {
     "reactions": 19,
     "comments": 0,
-    "engagementRate": 8.96,
-    "views": 212,
+    "engagementRate": 8.92,
+    "views": 213,
     "shares": 0,
     "reach": 209,
-    "totalTimeWatched": 48.48,
-    "averageTimeWatched": 12.65
+    "totalTimeWatched": 44.53,
+    "averageTimeWatched": 11.62
    },
    "interactions": 19,
    "shares_per_reach": 0.0,
