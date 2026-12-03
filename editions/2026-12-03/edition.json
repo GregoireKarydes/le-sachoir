@@ -1,7 +1,753 @@
 {
   "date": "2026-12-03",
-  "status": "draft",
+  "status": "published",
   "formats": [
+    {
+      "id": "cultureg",
+      "label": "La Pilule de Culture G",
+      "title": "Le moustique tigre ne vient pas chez vous : il y est né",
+      "tagline": "Un jardinier qui jure que son jardin est impeccable, une entomologiste qui soulève les soucoupes",
+      "teaser": "Raymond voulait juste déjeuner dehors. Une entomologiste a trouvé une maternité de moustiques dans son nain de jardin.",
+      "minutes": 2,
+      "theme": "Sciences du vivant",
+      "epoque": "present",
+      "art": {
+        "subject": "why the tiger mosquito now bites in daytime almost everywhere in France: it breeds in tiny pools of still water in our gardens and barely travels",
+        "setting": "a small suburban garden near Lyon in summer: a garden table set for lunch, potted plants, a low green hedge, a garden shed",
+        "era": "today, France, summer 2026",
+        "props": {
+          "saucer": "a terracotta plant pot standing on a saucer full of still water",
+          "gnome": "a small garden gnome with a tall red pointed hat",
+          "can": "a green metal watering can",
+          "net": "a small white butterfly net with a wooden handle"
+        }
+      },
+      "cast": [
+        {
+          "id": "raymond",
+          "name": "Raymond",
+          "look": "Raymond, a short and wiry retired gardener in his seventies, bald on top with a white horseshoe fringe and a big white handlebar moustache, tanned light skin, a faded denim-blue gardening apron as main colour over a white vest, green rubber boots, a red-and-white checked napkin tucked into his collar",
+          "role": "a proud gardener in total denial who swears his garden is spotless; chin up, arms crossed, gets bitten while saying it",
+          "file": "cast/cultureg-raymond.png",
+          "status": "done"
+        },
+        {
+          "id": "aicha",
+          "name": "Aïcha",
+          "look": "Aïcha, a tall and broad-shouldered entomologist in her forties, thick black curly hair in a low bun under a wide-brimmed khaki hat, brown skin, a bright tangerine-orange field vest with many pockets as main colour, beige trousers, a big magnifying glass and the net",
+          "role": "a cheerful, unstoppable mosquito hunter from the health agency who finds stagnant water everywhere; kneels, crawls, lifts everything with delight",
+          "file": "cast/cultureg-aicha.png",
+          "status": "done"
+        }
+      ],
+      "cover": {
+        "prompt": "in a small suburban garden in summer: Raymond (short, wiry, white handlebar moustache, faded denim-blue apron, checked napkin in his collar) on the left sits at the garden table with his lunch, swatting the air; on the right Aïcha (tall, broad, black curly bun under a khaki hat, tangerine-orange field vest) kneels by the pots, lifting the saucer full of water with a triumphant grin, magnifying glass in hand. medium wide shot",
+        "cast": [
+          "raymond",
+          "aicha"
+        ],
+        "file": "images/cultureg-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Juillet 2026",
+          "caption": "Pourquoi le moustique tigre pique-t-il désormais presque partout en France ? Juillet 2026 : Raymond veut déjeuner dans son jardin.",
+          "bubbles": [
+            {
+              "who": "raymond",
+              "text": "Un moustique à midi ? Les moustiques, c’est le soir.",
+              "side": "l"
+            },
+            {
+              "who": "aicha",
+              "text": "Pas lui. Le moustique tigre pique surtout le jour.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "a small suburban garden near Lyon in summer, seen from the shed: Raymond (short, wiry, white handlebar moustache, faded denim-blue apron, checked napkin in his collar) on the left sits at the garden table, fork raised, slapping his own neck; on the right Aïcha (tall, broad, black curly bun under a khaki hat, tangerine-orange field vest) pops her head over the low hedge, net raised. wide shot",
+            "cast": [
+              "raymond",
+              "aicha"
+            ],
+            "file": "images/cultureg-01.webp",
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "Depuis 2004",
+          "caption": "Ce moustique noir rayé de blanc, d’environ 5 mm, a été repéré pour la première fois en France en 2004, dans les Alpes-Maritimes.",
+          "bubbles": [
+            {
+              "who": "raymond",
+              "text": "Les Alpes-Maritimes ? On est à Lyon, ici.",
+              "side": "l"
+            },
+            {
+              "who": "aicha",
+              "text": "Il a pris son temps, mais il est monté.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Aïcha (tall, broad, black curly bun under a khaki hat, tangerine-orange field vest) on the right, now inside the garden, holds her big magnifying glass over the garden table, enlarging a tiny black-and-white striped mosquito on the bread basket; Raymond (short, wiry, white handlebar moustache, faded denim-blue apron) on the left leans back in his chair, arms crossed, sceptical. medium shot",
+            "cast": [
+              "raymond",
+              "aicha"
+            ],
+            "file": "images/cultureg-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "",
+          "tag": "Mai 2026",
+          "caption": "En mai 2026, il avait colonisé 83 départements sur 96 en métropole : plus de huit sur dix, en vingt-deux ans.",
+          "bubbles": [],
+          "image": {
+            "prompt": "Raymond alone (short, wiry, bald top with white horseshoe fringe, white handlebar moustache, faded denim-blue apron, checked napkin in his collar), head and shoulders, slumped at the table, his bald head, nose and arms dotted with small red bite marks, staring blankly at the reader while one tiny striped mosquito sits on the tip of his moustache. close-up",
+            "cast": [
+              "raymond"
+            ],
+            "file": "images/cultureg-03.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 4,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Pourquoi il adore nos jardins",
+          "steps": [
+            "Seule la femelle pique : il lui faut du sang pour ses œufs",
+            "Elle pond environ 150 œufs tous les 12 jours, dans de petites eaux stagnantes",
+            "Soucoupes, arrosoirs, gouttières, bâches : 80 % de ces gîtes sont créés par l’homme",
+            "En une semaine environ, les larves deviennent des moustiques adultes"
+          ],
+          "joke": "Une coupelle oubliée, c’est une maternité ouverte jour et nuit."
+        },
+        {
+          "n": 5,
+          "kind": "",
+          "tag": "Le voisinage",
+          "caption": "Il vole peu : quelques centaines de mètres dans toute sa vie. Celui qui vous pique est souvent né tout près.",
+          "bubbles": [
+            {
+              "who": "raymond",
+              "text": "Chez moi ? Impossible. Mon jardin est impeccable.",
+              "side": "l"
+            },
+            {
+              "who": "aicha",
+              "text": "Et ça ? Une piscine olympique, pour une larve.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "seen from ground level among the pots: Aïcha (tall, broad, black curly bun under a khaki hat, tangerine-orange field vest) on her knees on the right lifts the terracotta pot, revealing the saucer full of still water with tiny wriggling larvae; behind her on the left Raymond (short, wiry, white handlebar moustache, faded denim-blue apron, green rubber boots) stands with hands on hips, chin up, offended. low angle",
+            "cast": [
+              "raymond",
+              "aicha"
+            ],
+            "file": "images/cultureg-05.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 6,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Le vrai moustique tigre",
+          "text": "Une femelle moustique tigre en train de piquer : corps noir, rayures blanches sur les pattes et l’abdomen. Ce pelage rayé lui a donné son nom.",
+          "photo": {
+            "commons": "File:CDC-Gathany-Aedes-albopictus-2.jpg",
+            "credit": "James Gathany, CDC",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:CDC-Gathany-Aedes-albopictus-2.jpg",
+            "file": "images/photo-6-cdc-gathany-aedes-albopictus-2-jpg.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 7,
+          "kind": "",
+          "tag": "Le risque",
+          "caption": "Il peut transmettre dengue, chikungunya ou Zika. En 2025 : environ 800 cas de chikungunya attrapés en France, 26 fois plus qu’en 2024.",
+          "bubbles": [
+            {
+              "who": "raymond",
+              "text": "Bon. J’inspecte. Personnellement.",
+              "side": "l"
+            },
+            {
+              "who": "aicha",
+              "text": "L’arrosoir, la bâche, la gouttière… et votre nain de jardin.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "the garden seen from above: Raymond (short, wiry, white handlebar moustache, faded denim-blue apron, green rubber boots) runs across the lawn on the left, emptying the green watering can upside down in a big splash; Aïcha (tall, broad, black curly bun under a khaki hat, tangerine-orange field vest) on the right points her net at the garden gnome by the hedge. high angle",
+            "cast": [
+              "raymond",
+              "aicha"
+            ],
+            "file": "images/cultureg-07.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 8,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "Arrivé en 2004, le moustique tigre pond dans nos petites eaux stagnantes et voyage peu : on le combat en les vidant.",
+          "bubbles": [
+            {
+              "who": "raymond",
+              "text": "Même lui cachait une piscine. Le traître.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Raymond alone (short, wiry, white handlebar moustache, faded denim-blue apron, checked napkin in his collar), head and shoulders, holding the garden gnome upside down at arm's length as water pours out of its red pointed hat, glaring at it with deep betrayal, one eyebrow raised. medium close-up",
+            "cast": [
+              "raymond"
+            ],
+            "file": "images/cultureg-08.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "Le moustique tigre ne parcourt que quelques centaines de mètres dans sa vie : celui qui vous pique est souvent né dans votre jardin ou chez le voisin.",
+        "source": "ARS Provence-Alpes-Côte d’Azur — Le moustique tigre"
+      },
+      "story": "Le moustique tigre (Aedes albopictus) est un petit moustique d’environ 5 millimètres, noir, avec des rayures blanches sur les pattes et l’abdomen. Il a été observé pour la première fois en France métropolitaine en 2004, dans les Alpes-Maritimes. En mai 2026, il avait colonisé 83 départements sur 96. Contrairement aux moustiques que l’on connaît, il pique surtout le jour, tôt le matin et en fin d’après-midi, de mai à fin novembre.\nSon succès tient à sa façon de se reproduire. Seule la femelle pique, parce qu’elle a besoin de sang pour développer ses œufs. Elle en pond environ 150 tous les 12 jours dans de toutes petites quantités d’eau stagnante : coupelles de pots de fleurs, arrosoirs, récupérateurs d’eau de pluie, gouttières bouchées, bâches, jouets. Selon l’ARS, 80 % de ces « gîtes » sont créés par l’homme. En une semaine environ, les larves deviennent des adultes. Et comme le moustique ne se déplace que de quelques centaines de mètres dans sa vie, celui qui pique est presque toujours né tout près.\nIl peut transmettre la dengue, le chikungunya et le Zika, mais seulement si ces virus circulent. En 2025, la France hexagonale a compté environ 800 cas de chikungunya contractés sur place, 26 fois plus qu’en 2024. Le meilleur moyen de lutte est simple : vider, couvrir ou ranger tout ce qui retient l’eau, au moins une fois par semaine.",
+      "sources": [
+        {
+          "title": "ARS Provence-Alpes-Côte d’Azur — Le moustique tigre : comment se protéger ?",
+          "url": "https://www.paca.ars.sante.fr/moustique-tigre-comment-se-proteger-0"
+        },
+        {
+          "title": "Vidal (AFP) — Maladies transmises par les moustiques : appels à la vigilance après une année 2025 record",
+          "url": "https://www.vidal.fr/actualites/37793-maladies-transmises-par-les-moustiques-appels-a-la-vigilance-apres-une-annee-2025-record.html"
+        },
+        {
+          "title": "Santé publique France — Lancement de la surveillance renforcée de la dengue, du chikungunya et du Zika (2025)",
+          "url": "https://www.santepubliquefrance.fr/presse/2025/a-l-occasion-du-lancement-de-la-surveillance-renforcee-de-la-dengue-du-chikungunya-et-du-zika-en-france-metropolitaine-les-autorites-sanitaires-r"
+        },
+        {
+          "title": "Wikimedia Commons — CDC-Gathany-Aedes-albopictus-2",
+          "url": "https://commons.wikipedia.com/wiki/File:CDC-Gathany-Aedes-albopictus-2.jpg"
+        }
+      ],
+      "from_stock": "20261127-1504-moustique-tigre-ne-chez-vous"
+    },
+    {
+      "id": "insolite",
+      "label": "L’Insolite historique",
+      "title": "La France, championne du monde de tourner en rond",
+      "tagline": "Un maire fier de son escargot en bronze, une livreuse qui cherche la sortie",
+      "teaser": "Gilbert inaugure son rond-point avec ruban, fanfare et escargot géant. Sandrine, elle, voudrait juste sortir.",
+      "minutes": 2,
+      "theme": "Société",
+      "epoque": "present",
+      "art": {
+        "subject": "why France has more roundabouts than any other country in the world (about 43,000)",
+        "setting": "a brand-new roundabout at the edge of a small French town: a round grassy island in the middle, a giant bronze sculpture on it, a road ring around it, a retail park in the distance",
+        "era": "today, France",
+        "props": {
+          "snail": "a giant shiny bronze snail sculpture on a stone base in the middle of the roundabout",
+          "van": "a small white delivery van, slightly dented, packed with parcels",
+          "ribbon": "a long blue, white and red inauguration ribbon and a big pair of golden scissors"
+        }
+      },
+      "cast": [
+        {
+          "id": "gilbert",
+          "name": "Gilbert",
+          "look": "Gilbert, a round and very short small-town mayor in his sixties, a thick shock of snow-white hair combed into a high wave, pink-beige skin, a bottle-green three-piece suit as main colour, a blue, white and red sash across his chest, holding the golden scissors",
+          "role": "a vain mayor convinced his roundabout is a masterpiece; chest out, chin high, polishes his sculpture like a trophy",
+          "file": "cast/insolite-gilbert.png",
+          "status": "done"
+        },
+        {
+          "id": "sandrine",
+          "name": "Sandrine",
+          "look": "Sandrine, a lanky delivery driver in her forties, a long black braid under a backwards cap, dark brown skin, a bright purple fleece jacket as main colour, black work trousers, a phone with a map app clipped to her dashboard",
+          "role": "a weary, sarcastic delivery driver stuck going round and round; one elbow out of the van window, eyes rolling, getting dizzier each lap",
+          "file": "cast/insolite-sandrine.png",
+          "status": "done"
+        }
+      ],
+      "cover": {
+        "prompt": "at a brand-new roundabout: Gilbert (very short, round, high white hair wave, bottle-green suit, tricolour sash) on the left proudly cuts the ribbon in front of the snail; behind him on the right Sandrine (lanky, long black braid, backwards cap, bright purple fleece) drives the van around the ring, leaning out of the window with dizzy spiral eyes. medium wide shot",
+        "cast": [
+          "gilbert",
+          "sandrine"
+        ],
+        "file": "images/insolite-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Aujourd’hui",
+          "caption": "Pourquoi la France a-t-elle plus de ronds-points que n’importe quel pays ? Aujourd’hui, le maire Gilbert inaugure le sien.",
+          "bubbles": [
+            {
+              "who": "gilbert",
+              "text": "Mon rond-point ! Avec, au centre, un escargot géant en bronze.",
+              "side": "l"
+            },
+            {
+              "who": "sandrine",
+              "text": "Je cherche la sortie depuis trois tours.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "a brand-new roundabout at the edge of a small French town, a retail park in the distance: Gilbert (very short, round, high white hair wave, bottle-green suit, tricolour sash) stands on the grassy island on the left, arms spread wide before the snail, golden scissors in hand; on the right the van drives around the ring, Sandrine (lanky, long black braid, backwards cap, bright purple fleece) leaning out of the window, elbow out. wide shot",
+            "cast": [
+              "gilbert",
+              "sandrine"
+            ],
+            "file": "images/insolite-01.webp",
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "Le compte",
+          "caption": "Il y en aurait environ 43 000, d’après un classement de 2024 tiré de la carte collaborative OpenStreetMap : 65 % de plus qu’au Royaume-Uni.",
+          "bubbles": [
+            {
+              "who": "gilbert",
+              "text": "Quarante-trois mille ! Et le mien est le plus beau.",
+              "side": "l"
+            },
+            {
+              "who": "sandrine",
+              "text": "Il n’y a même pas de chiffre officiel. Personne n’est ressorti pour compter.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "inside the van, from the passenger seat: Sandrine (lanky, long black braid, backwards cap, bright purple fleece) on the right grips the wheel, eyes spinning, the map app on her phone showing an endless circle; through the window on the left, Gilbert (very short, round, high white hair wave, bottle-green suit, tricolour sash) waves proudly as she passes him again. medium close-up",
+            "cast": [
+              "gilbert",
+              "sandrine"
+            ],
+            "file": "images/insolite-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Comment la France s’est couverte de ronds-points",
+          "steps": [
+            "Années 1960 : les études d’accidents montrent que les carrefours à priorité à droite sont dangereux",
+            "Le giratoire supprime les chocs à angle droit : on y entre au ralenti",
+            "1er mai 1984 : priorité à ceux qui tournent déjà, l’anneau ne se bloque plus",
+            "Années 1980 : les zones commerciales se multiplient, et les ronds-points avec"
+          ],
+          "joke": "Le seul carrefour où l’on a raison de tourner en rond."
+        },
+        {
+          "n": 4,
+          "kind": "",
+          "tag": "Avant 1984",
+          "caption": "Avant le 1er mai 1984, ceux qui entraient avaient la priorité, et l’anneau se bouchait. Place de l’Étoile, à Paris, c’est toujours le cas.",
+          "bubbles": [
+            {
+              "who": "gilbert",
+              "text": "L’Étoile ! C’est là que tout a commencé, au début des années 1900.",
+              "side": "l"
+            },
+            {
+              "who": "sandrine",
+              "text": "Et c’est là que tout s’arrête. Surtout la circulation.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Gilbert (very short, round, high white hair wave, bottle-green suit, tricolour sash) on the left climbs onto the stone base of the snail and points dramatically into the distance like a general; below on the right Sandrine (lanky, long black braid, backwards cap, bright purple fleece) has stopped the van, slumped over the wheel, forehead on her arms. low angle",
+            "cast": [
+              "gilbert",
+              "sandrine"
+            ],
+            "file": "images/insolite-04.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 5,
+          "kind": "photo",
+          "tag": "Le vrai lieu",
+          "title": "La place de l’Étoile, vue d’en haut",
+          "text": "La place de l’Étoile, autour de l’Arc de triomphe : l’un des premiers grands carrefours giratoires, aménagé par l’urbaniste Eugène Hénard au début du XXe siècle. On y garde la priorité à droite.",
+          "photo": {
+            "commons": "File:ParisPlaceEtoile.jpg",
+            "credit": "Gérard Janot",
+            "license": "CC BY-SA 3.0",
+            "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:ParisPlaceEtoile.jpg",
+            "file": "images/photo-5-parisplaceetoile-jpg.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "",
+          "tag": "La facture",
+          "caption": "Un rond-point coûte de 300 000 à 800 000 € selon sa taille, et il s’en construisait environ 500 par an en 2017.",
+          "bubbles": [
+            {
+              "who": "gilbert",
+              "text": "L’escargot était en option. J’ai pris l’option.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Gilbert alone (very short, round, high white hair wave, bottle-green suit, tricolour sash) standing on tiptoe on a small stool, lovingly polishing the shell of the giant bronze snail with a cloth and his own breath, his reflection gleaming in the bronze, eyes closed in delight. medium shot",
+            "cast": [
+              "gilbert"
+            ],
+            "file": "images/insolite-06.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 7,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "Plus sûrs que les carrefours à priorité à droite et multipliés depuis les années 1980, les ronds-points ont fait de la France la championne.",
+          "bubbles": [
+            {
+              "who": "sandrine",
+              "text": "Cinquième tour. Je commence à l’aimer, son escargot.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Sandrine alone (lanky, long black braid, backwards cap, bright purple fleece), head and shoulders leaning out of the van window, cheek resting on her arm, dizzy little spiral eyes and a dreamy, resigned smile, the shiny bronze snail reflected in her side mirror. close-up",
+            "cast": [
+              "sandrine"
+            ],
+            "file": "images/insolite-07.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "Place de l’Étoile, à Paris, on roule toujours à l’ancienne : priorité à droite, donc à ceux qui entrent, pas à ceux qui tournent.",
+        "source": "Journal du Geek — Rond-point ou carrefour giratoire : la différence"
+      },
+      "story": "Personne n’a compté officiellement les ronds-points de France, mais un classement publié en 2024, tiré de la carte collaborative OpenStreetMap, en recense environ 43 000 : 65 % de plus qu’au Royaume-Uni (près de 26 000), loin devant l’Italie et l’Espagne. Il s’en construisait encore environ 500 par an en 2017, pour 300 000 à 800 000 euros chacun selon la taille.\nTout part de la sécurité routière. Dans les années 1960, les premières études d’accidents montrent que les carrefours à priorité à droite sont dangereux. Le carrefour giratoire évite les chocs à angle droit : on y entre au ralenti et on se croise dans le même sens. Encore fallait-il qu’il ne se bouche pas. Au début, ceux qui entraient avaient la priorité sur ceux qui tournaient, et l’anneau finissait bloqué. Le 1er mai 1984, la France inverse la règle : priorité à ceux qui sont déjà sur l’anneau, signalée par un panneau « Cédez le passage » à chaque entrée.\nLe nombre de ronds-points explose alors, porté par les zones commerciales et industrielles des années 1980, et décoré au passage de sculptures. Le doyen, lui, n’a pas changé : la place de l’Étoile, aménagée par l’urbaniste Eugène Hénard au début du XXe siècle, garde la priorité à droite. Ceux qui y entrent passent devant ceux qui tournent.",
+      "sources": [
+        {
+          "title": "L’info durable (AFP) — La France, championne du monde des ronds-points",
+          "url": "https://www.linfodurable.fr/la-france-championne-du-monde-des-ronds-points-43342"
+        },
+        {
+          "title": "Caradisiac — 500 nouveaux ronds-points par an en France",
+          "url": "https://www.caradisiac.com/500-nouveaux-ronds-points-par-an-en-france-165118.htm"
+        },
+        {
+          "title": "Journal du Geek — Rond-point ou carrefour giratoire : personne ne connaît la différence",
+          "url": "https://www.journaldugeek.com/2026/06/15/rond-point-ou-carrefour-giratoire-personne-ne-connait-la-difference-mais-elle-peut-vous-couter-cher/"
+        },
+        {
+          "title": "Techno-Science — Carrefour giratoire",
+          "url": "https://www.techno-science.net/fr/definitions/carrefour-giratoire"
+        },
+        {
+          "title": "Wikimedia Commons — ParisPlaceEtoile",
+          "url": "https://download.osmand.net/wiki/File:ParisPlaceEtoile.jpg"
+        }
+      ],
+      "from_stock": "20261127-1455-france-championne-ronds-points"
+    },
+    {
+      "id": "notice",
+      "label": "La Notice",
+      "title": "L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête",
+      "tagline": "Un trésor introuvable, des milliards de gouttes et un angle de 42 degrés",
+      "teaser": "Gérard a un détecteur de métaux, des bottes et une certitude : le trésor est juste derrière la haie. La physique a d’autres projets.",
+      "minutes": 2,
+      "theme": "Sciences physiques",
+      "epoque": "present",
+      "art": {
+        "subject": "why you can never reach the foot of a rainbow: sunlight bounced back by raindrops at about 42 degrees around the shadow of your own head",
+        "setting": "wet green countryside of today after a rain shower: muddy fields, low hedges, puddles, a grey rain curtain on one side and a low sun on the other",
+        "era": "present-day France",
+        "props": {
+          "detector": "a long silver metal detector with a round black plate at the end",
+          "rainbow": "a large bright rainbow arc standing low over the far fields, red on the outside, violet on the inside",
+          "shadow": "a long dark shadow of a person stretched on the wet grass"
+        }
+      },
+      "cast": [
+        {
+          "id": "gerard",
+          "name": "Gérard",
+          "look": "Gérard, a short and very round retired man in his seventies, bald on top with a fluffy white horseshoe fringe and huge white eyebrows, light pink-beige skin, a bright lime-green rain poncho as main colour, brown corduroy trousers, tall black rubber boots covered in mud, always holding the detector",
+          "file": "cast/notice-gerard.png",
+          "status": "done",
+          "role": "a stubborn, greedy treasure hunter convinced the pot of gold is behind the next hedge; charges forward chest first, never admits he is wrong"
+        },
+        {
+          "id": "ines",
+          "name": "Inès",
+          "look": "Inès, a tall and thin meteorologist in her thirties, dark brown skin, short cropped black afro with a yellow pencil tucked behind one ear, a deep magenta windbreaker as main colour, dark grey jeans, white sneakers, a small handheld wind gauge clipped to her pocket",
+          "file": "cast/notice-ines.png",
+          "status": "done",
+          "role": "Gérard's niece, a calm, dry-humoured meteorologist; walks slowly with hands in her pockets, explains with one pointed finger"
+        }
+      ],
+      "cover": {
+        "prompt": "a muddy green field after a rain shower, the rainbow low over the far fields. Gérard (short, very round, white horseshoe fringe, bright lime-green poncho, muddy boots) charges toward the rainbow, sweeping the detector, tongue out in effort; behind him on the right, Inès (tall, thin, cropped black afro, deep magenta windbreaker) strolls with hands in her pockets, one eyebrow raised. medium wide shot",
+        "cast": [
+          "gerard",
+          "ines"
+        ],
+        "file": "images/notice-cover.webp",
+        "status": "done",
+        "attempts": 1
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Après l’averse",
+          "caption": "Pourquoi n’atteint-on jamais le pied d’un arc-en-ciel ? Gérard veut y déterrer le trésor de la légende.",
+          "bubbles": [
+            {
+              "who": "gerard",
+              "text": "Il touche le sol juste derrière cette haie. Le trésor est à moi !",
+              "side": "l"
+            },
+            {
+              "who": "ines",
+              "text": "Tonton, ça fait trois haies que tu dis ça.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "wet green countryside after rain, the rainbow low over the far fields. Gérard (short, very round, white horseshoe fringe, bright lime-green poncho) on the left scrambles over a low hedge with the detector, one muddy boot caught in the branches; far behind on the right, Inès (tall, thin, cropped black afro, deep magenta windbreaker) walks calmly along a muddy path, hands in her pockets. wide shot",
+            "cast": [
+              "gerard",
+              "ines"
+            ],
+            "file": "images/notice-01.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "Le principe",
+          "caption": "Un arc-en-ciel n’est posé nulle part : c’est du soleil renvoyé vers vos yeux par des gouttes de pluie.",
+          "bubbles": [
+            {
+              "who": "ines",
+              "text": "Regarde : le soleil dans ton dos, la pluie devant toi. Toujours.",
+              "side": "r"
+            },
+            {
+              "who": "gerard",
+              "text": "Je creuse où, alors ?",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "the same muddy field. Inès (tall, thin, cropped black afro, deep magenta windbreaker) on the right points one finger over her shoulder toward a low sun behind them, then at a grey curtain of rain ahead; Gérard (short, very round, white horseshoe fringe, bright lime-green poncho) on the left already holds a small shovel in one hand and the detector in the other, looking at her suspiciously. medium shot",
+            "cast": [
+              "ines",
+              "gerard"
+            ],
+            "file": "images/notice-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "explain",
+          "tag": "Le mécanisme",
+          "title": "Ce qui se passe dans une goutte de pluie",
+          "steps": [
+            "La lumière du soleil entre dans la goutte et se courbe : c’est la réfraction",
+            "Chaque couleur se courbe un peu différemment : le blanc se sépare",
+            "La lumière rebondit sur le fond de la goutte, comme sur un miroir",
+            "Elle ressort vers l’arrière, à environ 42° pour le rouge et 40° pour le violet"
+          ],
+          "joke": "Chaque goutte ne vous envoie qu’une couleur. L’arc-en-ciel est un travail d’équipe."
+        },
+        {
+          "n": 4,
+          "kind": "",
+          "tag": "Le secret",
+          "caption": "Seules les gouttes vues à 42° de l’ombre de votre tête brillent pour vous : elles dessinent un cercle autour.",
+          "bubbles": [
+            {
+              "who": "ines",
+              "text": "Le centre de l’arc-en-ciel, c’est l’ombre de ta tête.",
+              "side": "r"
+            },
+            {
+              "who": "gerard",
+              "text": "Ma tête est le centre de quelque chose ? Enfin !",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "seen from above, the wet grass of the field: the shadow of Gérard stretched long on the grass, its round bald head shadow clearly visible. Gérard (short, very round, white horseshoe fringe, bright lime-green poncho) stands at the foot of his shadow, hands on his hips, chest puffed out with pride and yellow sparkles around him; Inès (tall, thin, cropped black afro, deep magenta windbreaker) kneels beside the shadow's head, pointing at it with her pencil. high angle",
+            "cast": [
+              "gerard",
+              "ines"
+            ],
+            "file": "images/notice-04.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 5,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Le croquis de Descartes, en 1637",
+          "text": "Dans « Les Météores », publiés en 1637, le Français René Descartes explique l’arc-en-ciel par le trajet de la lumière dans les gouttes. Son schéma suit les rayons du soleil jusqu’à l’œil de l’observateur.",
+          "photo": {
+            "commons": "File:Descartes Rainbow.png",
+            "credit": "René Descartes",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Descartes_Rainbow.png",
+            "file": "images/photo-5-descartes-rainbow-png.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "",
+          "tag": "Pourquoi on ne l’attrape pas",
+          "caption": "Quand Gérard avance, son ombre avance, et le cercle des 42° avec elle : l’arc recule à la même vitesse.",
+          "bubbles": [
+            {
+              "who": "gerard",
+              "text": "Alors je cours plus vite que lui !",
+              "side": "r"
+            },
+            {
+              "who": "ines",
+              "text": "Il te suivra. C’est ton arc-en-ciel à toi.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Inès (tall, thin, cropped black afro, deep magenta windbreaker) in the left foreground seen from behind, hands in her pockets, watching; far away in the middle of the muddy field, tiny Gérard (very round, bright lime-green poncho) sprints toward the rainbow with the detector raised like a spear, splashing through puddles, his long shadow running ahead of him. from behind",
+            "cast": [
+              "ines",
+              "gerard"
+            ],
+            "file": "images/notice-06.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 7,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Pourquoi le matin ou en fin d’après-midi",
+          "text": "Le cercle est centré à l’opposé du soleil, sous l’horizon. Si le soleil monte à plus de 42°, tout l’arc passe sous le sol : invisible. D’où les arcs-en-ciel du matin et de fin d’après-midi.\nEn avion, le sol ne gêne plus : on aperçoit parfois le cercle entier.",
+          "joke": "Le pied de l’arc-en-ciel, c’est juste là où la Terre vous cache la suite."
+        },
+        {
+          "n": 8,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "L’arc-en-ciel, c’est du soleil renvoyé par la pluie à 42° de votre ombre : il se déplace avec vous.",
+          "bubbles": [
+            {
+              "who": "gerard",
+              "text": "Un trésor qui me suit partout… En fait, je suis riche.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Gérard alone (short, very round, white horseshoe fringe, huge white eyebrows, bright lime-green poncho) sitting in a big mud puddle, soaked, the detector across his knees, with a huge satisfied grin and eyes closed, mud splashed on his bald head. close-up",
+            "cast": [
+              "gerard"
+            ],
+            "file": "images/notice-08.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "Deux personnes côte à côte ne voient jamais exactement le même arc-en-ciel : chacune reçoit la lumière de ses propres gouttes.",
+        "source": "MétéoMédia — Quelques faits que vous ignoriez sur les arcs-en-ciel"
+      },
+      "story": "Un arc-en-ciel n’est pas un objet posé dans le paysage : c’est de la lumière du soleil renvoyée vers nos yeux par des gouttes de pluie. Pour en voir un, il faut avoir le soleil dans le dos et la pluie devant soi.\nDans chaque goutte, la lumière du soleil entre et se courbe : c’est la réfraction. Comme chaque couleur se courbe un peu différemment, la lumière blanche se sépare en couleurs. La lumière rebondit ensuite sur le fond de la goutte, puis ressort vers l’arrière, à environ 42° de la direction du soleil pour le rouge et 40° pour le violet. C’est pourquoi le rouge est à l’extérieur de l’arc et le violet à l’intérieur.\nSeules les gouttes situées à cet angle autour du point opposé au soleil, là où tombe l’ombre de votre tête, vous envoient leur lumière. Elles forment donc un cercle centré sur cette ombre. Si l’on avance, l’ombre avance, et le cercle aussi : impossible d’atteindre le « pied » de l’arc. Deux personnes côte à côte ne voient d’ailleurs jamais exactement le même arc-en-ciel.\nLe centre du cercle est sous l’horizon : le sol en cache le bas. Quand le soleil monte à plus de 42° au-dessus de l’horizon, l’arc disparaît entièrement sous le sol, d’où les arcs-en-ciel du matin et de fin d’après-midi. Depuis un avion, on voit parfois le cercle entier. En 1637, dans « Les Météores », René Descartes avait déjà expliqué l’arc-en-ciel par le trajet de la lumière dans les gouttes.",
+      "sources": [
+        {
+          "title": "Organisation météorologique mondiale, Atlas international des nuages — Primary rainbow",
+          "url": "https://cloudatlas.wmo.int/en/primary-rainbow.html"
+        },
+        {
+          "title": "L’Encyclopédie canadienne — Arc-en-ciel",
+          "url": "https://www.thecanadianencyclopedia.ca/fr/article/arc-en-ciel"
+        },
+        {
+          "title": "MétéoMédia — Quelques faits que vous ignoriez sur les arcs-en-ciel",
+          "url": "https://www.meteomedia.com/fr/nouvelles/meteo/saisons/quelque-faits-que-vous-ignoriez-sur-les-arcs-en-ciel"
+        },
+        {
+          "title": "Les Sherpas — Dispersion de la lumière et formation de l’arc-en-ciel",
+          "url": "https://sherpas.com/blog/dispersion-lumiere/"
+        },
+        {
+          "title": "University of Oklahoma Libraries — Descartes, Météores (1637)",
+          "url": "https://galileo.ou.edu/exhibits/meteorology.html"
+        },
+        {
+          "title": "Wikimedia Commons — Descartes Rainbow.png",
+          "url": "https://commons.wikimedia.org/wiki/File:Descartes_Rainbow.png"
+        }
+      ],
+      "from_stock": "20261120-2043-arc-en-ciel-accroche-a-votre-tete"
+    },
     {
       "id": "quiz",
       "kind": "frise",
@@ -16,13 +762,29 @@
           "q": "Du plus ancien au plus récent",
           "hint": "Les Jeux d’hiver des Alpes arrivent après ceux de Paris.",
           "items": [
-            { "name": "Jeux olympiques d’hiver dans les Alpes françaises", "year": 2030, "label": "prévu en 2030" },
-            { "name": "Arrivée des pièces et billets en euros", "year": 2002 },
-            { "name": "Jeux olympiques d’été de Paris", "year": 2024 },
-            { "name": "Adoption de l’accord de Paris sur le climat", "year": 2015 }
+            {
+              "name": "Jeux olympiques d’hiver dans les Alpes françaises",
+              "year": 2030,
+              "label": "prévu en 2030"
+            },
+            {
+              "name": "Arrivée des pièces et billets en euros",
+              "year": 2002
+            },
+            {
+              "name": "Jeux olympiques d’été de Paris",
+              "year": 2024
+            },
+            {
+              "name": "Adoption de l’accord de Paris sur le climat",
+              "year": 2015
+            }
           ],
           "explain": "Euro en poche le 1er janvier 2002, accord de Paris le 12 décembre 2015, JO de Paris à l’été 2024, et Jeux d’hiver dans les Alpes prévus du 1er au 17 février 2030. Paris a le sens du rendez-vous.",
-          "source": { "title": "Team Belgium — Jeux olympiques d’hiver Alpes françaises 2030", "url": "https://www.teambelgium.be/fr/jeux/Jeux-Olympiques-d-hiver-Alpes-francaises-2030-01022030-French-Alps-84-fr" }
+          "source": {
+            "title": "Team Belgium — Jeux olympiques d’hiver Alpes françaises 2030",
+            "url": "https://www.teambelgium.be/fr/jeux/Jeux-Olympiques-d-hiver-Alpes-francaises-2030-01022030-French-Alps-84-fr"
+          }
         },
         {
           "type": "order",
@@ -30,13 +792,28 @@
           "q": "Du plus ancien au plus récent",
           "hint": "Le bac est plus vieux que le droit de vote des Françaises.",
           "items": [
-            { "name": "Les Françaises obtiennent le droit de vote", "year": 1944 },
-            { "name": "Victoire de François Ier à Marignan", "year": 1515 },
-            { "name": "Abolition de la peine de mort en France", "year": 1981 },
-            { "name": "Napoléon crée le baccalauréat", "year": 1808 }
+            {
+              "name": "Les Françaises obtiennent le droit de vote",
+              "year": 1944
+            },
+            {
+              "name": "Victoire de François Ier à Marignan",
+              "year": 1515
+            },
+            {
+              "name": "Abolition de la peine de mort en France",
+              "year": 1981
+            },
+            {
+              "name": "Napoléon crée le baccalauréat",
+              "year": 1808
+            }
           ],
           "explain": "Marignan en 1515, le bac en 1808, le vote des femmes par l’ordonnance du 21 avril 1944, l’abolition le 9 octobre 1981. Il a fallu 136 ans de bac avant que les bachelières puissent voter.",
-          "source": { "title": "Info.gouv.fr — Le 9 octobre 1981, la peine de mort est abolie en France", "url": "https://www.info.gouv.fr/actualite/le-9-octobre-1981-la-peine-de-mort-est-abolie-en-france" }
+          "source": {
+            "title": "Info.gouv.fr — Le 9 octobre 1981, la peine de mort est abolie en France",
+            "url": "https://www.info.gouv.fr/actualite/le-9-octobre-1981-la-peine-de-mort-est-abolie-en-france"
+          }
         },
         {
           "type": "order",
@@ -44,28 +821,79 @@
           "q": "Du plus ancien au plus récent",
           "hint": "Alexandre le Grand n’a jamais connu l’Empire romain.",
           "items": [
-            { "name": "Éruption du Vésuve qui ensevelit Pompéi", "year": 79 },
-            { "name": "Fondation de Rome, selon la tradition", "year": -753, "label": "753 av. J.-C." },
-            { "name": "Fin de l’Empire romain d’Occident", "year": 476 },
-            { "name": "Mort d’Alexandre le Grand, à Babylone", "year": -323, "label": "323 av. J.-C." }
+            {
+              "name": "Éruption du Vésuve qui ensevelit Pompéi",
+              "year": 79
+            },
+            {
+              "name": "Fondation de Rome, selon la tradition",
+              "year": -753,
+              "label": "753 av. J.-C."
+            },
+            {
+              "name": "Fin de l’Empire romain d’Occident",
+              "year": 476
+            },
+            {
+              "name": "Mort d’Alexandre le Grand, à Babylone",
+              "year": -323,
+              "label": "323 av. J.-C."
+            }
           ],
           "explain": "Rome naît en 753 av. J.-C. selon la légende, Alexandre meurt en 323 av. J.-C., le Vésuve engloutit Pompéi en 79, et l’Empire d’Occident s’éteint en 476. Rome aura duré plus de douze siècles.",
-          "source": { "title": "Hérodote — Survol de l’histoire de Rome, de 750 av. J.-C. à 476", "url": "https://www.herodote.net/De_750_av_J_C_a_476_un_millenaire_qui_dure_toujours-synthese-3180-594.php" }
+          "source": {
+            "title": "Hérodote — Survol de l’histoire de Rome, de 750 av. J.-C. à 476",
+            "url": "https://www.herodote.net/De_750_av_J_C_a_476_un_millenaire_qui_dure_toujours-synthese-3180-594.php"
+          }
         }
       ],
       "sources": [
-        { "title": "Banque de France — L’euro dans nos poches depuis vingt ans", "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/leuro-dans-nos-poches-depuis-vingt-ans" },
-        { "title": "Vie publique — Qu’est-ce que l’accord de Paris sur le climat ?", "url": "https://www.vie-publique.fr/fiches/274839-quest-ce-que-laccord-de-paris-sur-le-climat" },
-        { "title": "Paris.fr — La Seine, superstar de la cérémonie d’ouverture des Jeux de Paris 2024", "url": "https://www.paris.fr/pages/la-seine-superstar-de-la-ceremonie-d-ouverture-des-jeux-de-paris-2024-19965" },
-        { "title": "Team Belgium — Jeux olympiques d’hiver Alpes françaises 2030", "url": "https://www.teambelgium.be/fr/jeux/Jeux-Olympiques-d-hiver-Alpes-francaises-2030-01022030-French-Alps-84-fr" },
-        { "title": "Universalis — Bataille de Marignan (13-14 sept. 1515)", "url": "https://www.universalis.fr/encyclopedie/bataille-de-marignan/" },
-        { "title": "Hérodote — 17 mars 1808, naissance du baccalauréat", "url": "https://www.herodote.net/almanach-ID-2681.php" },
-        { "title": "Slate — Le 21 avril 1944, le droit de vote était accordé aux femmes en France", "url": "https://www.slate.fr/grand-format/droit-vote-femmes-france-21-avril-1944-histoire-feminisme-egalite-hommes-suffrage-universel" },
-        { "title": "Info.gouv.fr — Le 9 octobre 1981, la peine de mort est abolie en France", "url": "https://www.info.gouv.fr/actualite/le-9-octobre-1981-la-peine-de-mort-est-abolie-en-france" },
-        { "title": "Hérodote — 13 juin 323 av. J.-C., mort d’Alexandre", "url": "https://www.herodote.net/13_juin_323_av_J_C-evenement--3230613.php" },
-        { "title": "Hérodote — Éruption du Vésuve, an 79", "url": "https://www.herodote.net/24_octobre_79-evenement-00790824.php" },
-        { "title": "Hérodote — Survol de l’histoire de Rome, de 750 av. J.-C. à 476", "url": "https://www.herodote.net/De_750_av_J_C_a_476_un_millenaire_qui_dure_toujours-synthese-3180-594.php" }
+        {
+          "title": "Banque de France — L’euro dans nos poches depuis vingt ans",
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/leuro-dans-nos-poches-depuis-vingt-ans"
+        },
+        {
+          "title": "Vie publique — Qu’est-ce que l’accord de Paris sur le climat ?",
+          "url": "https://www.vie-publique.fr/fiches/274839-quest-ce-que-laccord-de-paris-sur-le-climat"
+        },
+        {
+          "title": "Paris.fr — La Seine, superstar de la cérémonie d’ouverture des Jeux de Paris 2024",
+          "url": "https://www.paris.fr/pages/la-seine-superstar-de-la-ceremonie-d-ouverture-des-jeux-de-paris-2024-19965"
+        },
+        {
+          "title": "Team Belgium — Jeux olympiques d’hiver Alpes françaises 2030",
+          "url": "https://www.teambelgium.be/fr/jeux/Jeux-Olympiques-d-hiver-Alpes-francaises-2030-01022030-French-Alps-84-fr"
+        },
+        {
+          "title": "Universalis — Bataille de Marignan (13-14 sept. 1515)",
+          "url": "https://www.universalis.fr/encyclopedie/bataille-de-marignan/"
+        },
+        {
+          "title": "Hérodote — 17 mars 1808, naissance du baccalauréat",
+          "url": "https://www.herodote.net/almanach-ID-2681.php"
+        },
+        {
+          "title": "Slate — Le 21 avril 1944, le droit de vote était accordé aux femmes en France",
+          "url": "https://www.slate.fr/grand-format/droit-vote-femmes-france-21-avril-1944-histoire-feminisme-egalite-hommes-suffrage-universel"
+        },
+        {
+          "title": "Info.gouv.fr — Le 9 octobre 1981, la peine de mort est abolie en France",
+          "url": "https://www.info.gouv.fr/actualite/le-9-octobre-1981-la-peine-de-mort-est-abolie-en-france"
+        },
+        {
+          "title": "Hérodote — 13 juin 323 av. J.-C., mort d’Alexandre",
+          "url": "https://www.herodote.net/13_juin_323_av_J_C-evenement--3230613.php"
+        },
+        {
+          "title": "Hérodote — Éruption du Vésuve, an 79",
+          "url": "https://www.herodote.net/24_octobre_79-evenement-00790824.php"
+        },
+        {
+          "title": "Hérodote — Survol de l’histoire de Rome, de 750 av. J.-C. à 476",
+          "url": "https://www.herodote.net/De_750_av_J_C_a_476_un_millenaire_qui_dure_toujours-synthese-3180-594.php"
+        }
       ]
     }
-  ]
+  ],
+  "published_at": "2026-12-03T09:26:44.238894+01:00"
 }

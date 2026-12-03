@@ -1,6 +1,60 @@
 {
- "updated_at": "2026-12-03T04:32:31.731343+01:00",
+ "updated_at": "2026-12-03T09:26:44.238894+01:00",
  "editions": [
+  {
+   "date": "2026-12-03",
+   "demo": false,
+   "formats": [
+    {
+     "id": "cultureg",
+     "label": "La Pilule de Culture G",
+     "title": "Le moustique tigre ne vient pas chez vous : il y est né",
+     "kind": "",
+     "url": "histoires/2026-12-03-le-moustique-tigre-ne-vient-pas-chez-vous-il-y-est-ne/",
+     "theme": "Sciences du vivant",
+     "minutes": 2,
+     "tagline": "Un jardinier qui jure que son jardin est impeccable, une entomologiste qui soulève les soucoupes",
+     "cases": 8,
+     "cover": "images/cultureg-cover.webp"
+    },
+    {
+     "id": "insolite",
+     "label": "L’Insolite historique",
+     "title": "La France, championne du monde de tourner en rond",
+     "kind": "",
+     "url": "histoires/2026-12-03-la-france-championne-du-monde-de-tourner-en-rond/",
+     "theme": "Société",
+     "minutes": 2,
+     "tagline": "Un maire fier de son escargot en bronze, une livreuse qui cherche la sortie",
+     "cases": 7,
+     "cover": "images/insolite-cover.webp"
+    },
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "title": "L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête",
+     "kind": "",
+     "url": "histoires/2026-12-03-l-arc-en-ciel-n-a-pas-de-pied-il-est-accroche-a-l-ombre-de-votre-tete/",
+     "theme": "Sciences physiques",
+     "minutes": 2,
+     "tagline": "Un trésor introuvable, des milliards de gouttes et un angle de 42 degrés",
+     "cases": 8,
+     "cover": "images/notice-cover.webp"
+    },
+    {
+     "id": "quiz",
+     "label": "La Frise",
+     "title": "Douze dates, de Rome aux pistes de ski de 2030",
+     "kind": "frise",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "demo": false,

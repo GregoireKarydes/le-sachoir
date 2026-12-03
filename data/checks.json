@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T04:32+01:00",
+ "updated_at": "2026-12-03T09:26+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
   {
@@ -12,19 +12,6 @@
     "cultureg : case 2 : récitatif de 22 mots (max 20)",
     "cultureg : case 5 : bulle de 16 mots (max 15)",
     "cultureg : case 8 : récitatif de 23 mots (max 20)"
-   ]
-  },
-  {
-   "path": "stock/cultureg/20261127-1504-moustique-tigre-ne-chez-vous",
-   "titles": {
-    "cultureg": "Le moustique tigre ne vient pas chez vous : il y est né"
-   },
-   "errors": [],
-   "warnings": [
-    "cultureg : carte « Pour briller » : redite du titre ; donner plutôt le fait le plus surprenant, celui qu'on ressort au dîner",
-    "cultureg : case 2 : récitatif de 23 mots (max 20)",
-    "cultureg : case 7 : récitatif de 22 mots (max 20)",
-    "cultureg : case 8 : récitatif de 21 mots (max 20)"
    ]
   },
   {
@@ -67,20 +54,6 @@
    ]
   },
   {
-   "path": "stock/insolite/20261127-1455-france-championne-ronds-points",
-   "titles": {
-    "insolite": "La France, championne du monde de tourner en rond"
-   },
-   "errors": [],
-   "warnings": [
-    "insolite : fiche sandrine : même tête qu'un personnage récent (black hair, purple main colour : 2026-11-19/dossier, 2026-11-27/actu) ; changer coiffure ou couleur dominante",
-    "insolite : case 2 : récitatif de 23 mots (max 20)",
-    "insolite : case 4 : récitatif de 24 mots (max 20)",
-    "insolite : case 6 : récitatif de 22 mots (max 20)",
-    "insolite : case 7 : récitatif de 24 mots (max 20)"
-   ]
-  },
-  {
    "path": "stock/insolite/20261127-1505-seine-baignade-102-ans",
    "titles": {
     "insolite": "Se baigner dans la Seine : 102 ans d’interdiction, un plongeon"
@@ -109,6 +82,26 @@
    "errors": [],
    "warnings": [
     "notice : fiche sanaa : même tête qu'un personnage récent (black hair, red main colour : 2026-11-25/notice) ; changer coiffure ou couleur dominante"
+   ]
+  },
+  {
+   "path": "editions/2026-12-03",
+   "titles": {
+    "cultureg": "Le moustique tigre ne vient pas chez vous : il y est né",
+    "insolite": "La France, championne du monde de tourner en rond",
+    "notice": "L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête",
+    "quiz": "Douze dates, de Rome aux pistes de ski de 2030"
+   },
+   "errors": [],
+   "warnings": [
+    "cultureg : carte « Pour briller » : redite du titre ; donner plutôt le fait le plus surprenant, celui qu'on ressort au dîner",
+    "cultureg : case 2 : récitatif de 23 mots (max 20)",
+    "cultureg : case 7 : récitatif de 22 mots (max 20)",
+    "cultureg : case 8 : récitatif de 21 mots (max 20)",
+    "insolite : case 2 : récitatif de 23 mots (max 20)",
+    "insolite : case 4 : récitatif de 24 mots (max 20)",
+    "insolite : case 6 : récitatif de 22 mots (max 20)",
+    "insolite : case 7 : récitatif de 24 mots (max 20)"
    ]
   }
  ]

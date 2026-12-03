@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-03T04:32+01:00",
+ "updated_at": "2026-12-03T09:26+01:00",
  "stock": {
   "cultureg": [
    {
     "path": "stock/cultureg/20261127-1454-joconde-chambre-a-elle",
     "name": "20261127-1454-joconde-chambre-a-elle",
     "added": "20261127-1454",
-    "status": "waiting",
+    "status": "blocked",
     "next": false,
     "title": "La Joconde va enfin avoir sa chambre à elle (vers 2031, si tout va bien)",
     "theme": "Histoire de l’art",
@@ -14,26 +14,9 @@
     "minutes": 2,
     "cases": 8,
     "photos": 1,
-    "images_done": 0,
+    "images_done": 6,
     "images_total": 7,
-    "failed": 0,
-    "redo": 0
-   },
-   {
-    "path": "stock/cultureg/20261127-1504-moustique-tigre-ne-chez-vous",
-    "name": "20261127-1504-moustique-tigre-ne-chez-vous",
-    "added": "20261127-1504",
-    "status": "waiting",
-    "next": false,
-    "title": "Le moustique tigre ne vient pas chez vous : il y est né",
-    "theme": "Sciences du vivant",
-    "tagline": "Un jardinier qui jure que son jardin est impeccable, une entomologiste qui soulève les soucoupes",
-    "minutes": 2,
-    "cases": 8,
-    "photos": 1,
-    "images_done": 0,
-    "images_total": 7,
-    "failed": 0,
+    "failed": 1,
     "redo": 0
    },
    {
@@ -55,23 +38,6 @@
    }
   ],
   "insolite": [
-   {
-    "path": "stock/insolite/20261127-1455-france-championne-ronds-points",
-    "name": "20261127-1455-france-championne-ronds-points",
-    "added": "20261127-1455",
-    "status": "waiting",
-    "next": false,
-    "title": "La France, championne du monde de tourner en rond",
-    "theme": "Société",
-    "tagline": "Un maire fier de son escargot en bronze, une livreuse qui cherche la sortie",
-    "minutes": 1,
-    "cases": 7,
-    "photos": 1,
-    "images_done": 0,
-    "images_total": 6,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/insolite/20261127-1505-seine-baignade-102-ans",
     "name": "20261127-1505-seine-baignade-102-ans",
@@ -108,23 +74,6 @@
    }
   ],
   "notice": [
-   {
-    "path": "stock/notice/20261120-2043-arc-en-ciel-accroche-a-votre-tete",
-    "name": "20261120-2043-arc-en-ciel-accroche-a-votre-tete",
-    "added": "20261120-2043",
-    "status": "waiting",
-    "next": false,
-    "title": "L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête",
-    "theme": "Sciences physiques",
-    "tagline": "Un trésor introuvable, des milliards de gouttes et un angle de 42 degrés",
-    "minutes": 2,
-    "cases": 8,
-    "photos": 1,
-    "images_done": 0,
-    "images_total": 6,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/notice/20261121-2044-ecran-tactile-moufles",
     "name": "20261121-2044-ecran-tactile-moufles",
@@ -208,7 +157,7 @@
     "minutes": 4,
     "cases": 23,
     "photos": 2,
-    "images_done": 0,
+    "images_done": 1,
     "images_total": 19,
     "failed": 0,
     "redo": 0
@@ -219,9 +168,54 @@
   {
    "date": "2026-12-03",
    "path": "editions/2026-12-03",
-   "status": "draft",
+   "status": "published",
    "newsletter": false,
    "formats": [
+    {
+     "id": "cultureg",
+     "label": "La Pilule de Culture G",
+     "kind": "",
+     "title": "Le moustique tigre ne vient pas chez vous : il y est né",
+     "theme": "Sciences du vivant",
+     "tagline": "Un jardinier qui jure que son jardin est impeccable, une entomologiste qui soulève les soucoupes",
+     "minutes": 2,
+     "cases": 8,
+     "photos": 1,
+     "images_done": 7,
+     "images_total": 7,
+     "failed": 0,
+     "redo": 0
+    },
+    {
+     "id": "insolite",
+     "label": "L’Insolite historique",
+     "kind": "",
+     "title": "La France, championne du monde de tourner en rond",
+     "theme": "Société",
+     "tagline": "Un maire fier de son escargot en bronze, une livreuse qui cherche la sortie",
+     "minutes": 2,
+     "cases": 7,
+     "photos": 1,
+     "images_done": 6,
+     "images_total": 6,
+     "failed": 0,
+     "redo": 0
+    },
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "kind": "",
+     "title": "L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête",
+     "theme": "Sciences physiques",
+     "tagline": "Un trésor introuvable, des milliards de gouttes et un angle de 42 degrés",
+     "minutes": 2,
+     "cases": 8,
+     "photos": 1,
+     "images_done": 6,
+     "images_total": 6,
+     "failed": 0,
+     "redo": 0
+    },
     {
      "id": "quiz",
      "label": "La Frise",
