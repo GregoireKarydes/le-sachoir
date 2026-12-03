@@ -27,7 +27,8 @@
           "look": "Josiane, a short and stout museum guard in her sixties, a big puffy auburn perm, light skin, a dark burgundy guard blazer as main colour with a small gold badge, grey trousers, black comfortable shoes, one arm always held out in a weary move-along gesture",
           "role": "a worn-out, melodramatic museum guard who has said the same sentence twenty thousand times a day; sighs theatrically, slumps, sarcastic about everything",
           "file": "cast/cultureg-josiane.png",
-          "status": "pending"
+          "status": "pending",
+          "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (f6922e63-3740-4ccf-9263-55af3342959d)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
         },
         {
           "id": "theo",
@@ -35,7 +36,7 @@
           "look": "Théo, a very tall and skinny young architect, slicked-back jet-black hair with one white streak, light olive skin, a pistachio-green turtleneck as main colour, thick round black glasses, always carrying the blueprint under his arm",
           "role": "a vain young architect of the renovation team who already sees his name on the building; strikes grand poses, sweeps his arms, talks about himself",
           "file": "cast/cultureg-theo.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -45,8 +46,9 @@
           "theo"
         ],
         "file": "images/cultureg-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -73,8 +75,9 @@
               "theo"
             ],
             "file": "images/cultureg-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -95,8 +98,8 @@
               "josiane"
             ],
             "file": "images/cultureg-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 2
           }
         },
         {
@@ -111,8 +114,9 @@
               "theo"
             ],
             "file": "images/cultureg-03.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "failed",
+            "attempts": 3,
+            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (dde61678-f7fd-48b5-99f6-55b739984327)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
           }
         },
         {
@@ -152,8 +156,8 @@
               "theo"
             ],
             "file": "images/cultureg-05.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 2
           }
         },
         {
@@ -196,8 +200,8 @@
               "theo"
             ],
             "file": "images/cultureg-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -218,8 +222,8 @@
               "josiane"
             ],
             "file": "images/cultureg-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 2
           }
         }
       ],
@@ -251,5 +255,6 @@
         }
       ]
     }
-  ]
+  ],
+  "blocked": "image en échec après plusieurs essais : simplifier son prompt et remettre attempts à 0"
 }

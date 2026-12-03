@@ -534,9 +534,8 @@
           "name": "Odette",
           "look": "Odette, a tall broad-shouldered baker in her fifties, deep brown skin, steel-grey hair cut in a sharp short bob, a pencil behind her ear, a flour-dusted navy-blue apron as main colour over a white baker's blouse, flour on her forearms",
           "file": "cast/notice-odette.png",
-          "status": "pending",
-          "role": "the bakery owner, a former electronics technician, dry and deadpan; answers without raising her voice, one eyebrow up, arms crossed",
-          "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (7b68b676-2194-4726-8c95-4d206e94bf1b)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
+          "status": "done",
+          "role": "the bakery owner, a former electronics technician, dry and deadpan; answers without raising her voice, one eyebrow up, arms crossed"
         }
       ],
       "cover": {

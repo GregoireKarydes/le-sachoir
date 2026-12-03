@@ -26,7 +26,7 @@
           "name": "Gérard",
           "look": "Gérard, a short and very round retired man in his seventies, bald on top with a fluffy white horseshoe fringe and huge white eyebrows, light pink-beige skin, a bright lime-green rain poncho as main colour, brown corduroy trousers, tall black rubber boots covered in mud, always holding the detector",
           "file": "cast/notice-gerard.png",
-          "status": "pending",
+          "status": "done",
           "role": "a stubborn, greedy treasure hunter convinced the pot of gold is behind the next hedge; charges forward chest first, never admits he is wrong"
         },
         {
@@ -34,7 +34,7 @@
           "name": "Inès",
           "look": "Inès, a tall and thin meteorologist in her thirties, dark brown skin, short cropped black afro with a yellow pencil tucked behind one ear, a deep magenta windbreaker as main colour, dark grey jeans, white sneakers, a small handheld wind gauge clipped to her pocket",
           "file": "cast/notice-ines.png",
-          "status": "pending",
+          "status": "done",
           "role": "Gérard's niece, a calm, dry-humoured meteorologist; walks slowly with hands in her pockets, explains with one pointed finger"
         }
       ],
@@ -45,8 +45,8 @@
           "ines"
         ],
         "file": "images/notice-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1
       },
       "cases": [
         {
@@ -73,8 +73,8 @@
               "ines"
             ],
             "file": "images/notice-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -101,8 +101,8 @@
               "gerard"
             ],
             "file": "images/notice-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -142,8 +142,8 @@
               "ines"
             ],
             "file": "images/notice-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -186,8 +186,8 @@
               "gerard"
             ],
             "file": "images/notice-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -216,8 +216,8 @@
               "gerard"
             ],
             "file": "images/notice-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

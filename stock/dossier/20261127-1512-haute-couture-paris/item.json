@@ -29,7 +29,8 @@
           "look": "Charles Frederick Worth, an English dressmaker of 32 in 1858, tall and imposing with a big round belly, thick dark brown hair and a heavy drooping moustache, light pink skin, a floppy bottle-green velvet artist's beret and a matching bottle-green cape trimmed with brown fur as main colour, the yellow measuring tape always around his neck",
           "role": "the vain dressmaker who sees himself as a great artist and tells empresses what to wear; haughty, chin up, waving a hand dismissively at anyone who disagrees",
           "file": "cast/dossier-worth.png",
-          "status": "pending"
+          "status": "pending",
+          "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (f478e6bc-dc41-4aa4-bc49-7c0395552b4e)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
         },
         {
           "id": "marie",
@@ -37,7 +38,7 @@
           "look": "Marie Vernet, Worth's French wife and his model, 25 in 1858, slim and very upright, glossy black hair in a low bun with two ringlets, light skin, a wide sky-blue silk crinoline gown with ruffles as main colour, small pearl earrings, a resigned polite smile",
           "role": "the endlessly patient wife who becomes the first fashion model and spins on the platform for hours; deadpan, polite, slightly dizzy",
           "file": "cast/dossier-marie.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "chanel",
@@ -45,7 +46,7 @@
           "look": "Gabrielle Chanel, a French designer of 43 in 1926, small, thin and very straight, short dark wavy bob with a small black bow, thick dark eyebrows, light olive skin, a cream-white jersey suit with a long loose jacket as main colour, many long strings of white pearls, a pair of big tailor's scissors in her hand",
           "role": "the sharp-tongued designer who despises frills and corsets and mocks every rival; cutting and sarcastic, one eyebrow up, snipping the air with her scissors",
           "file": "cast/dossier-chanel.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "dior",
@@ -53,7 +54,7 @@
           "look": "Christian Dior, a French designer of 42 in 1947, short and round with a soft pink face, receding thinning light brown hair combed back, light skin, a dove-grey three-piece suit as main colour with a small white flower in his buttonhole, a pencil behind his ear",
           "role": "the shy, gentle designer who hates being in the spotlight but dreams of extravagant dresses; timid, hiding behind curtains, blushing when praised",
           "file": "cast/dossier-dior.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -63,8 +64,8 @@
           "marie"
         ],
         "file": "images/dossier-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1
       },
       "cases": [
         {

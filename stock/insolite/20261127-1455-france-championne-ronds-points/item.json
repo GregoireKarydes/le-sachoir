@@ -27,7 +27,7 @@
           "look": "Gilbert, a round and very short small-town mayor in his sixties, a thick shock of snow-white hair combed into a high wave, pink-beige skin, a bottle-green three-piece suit as main colour, a blue, white and red sash across his chest, holding the golden scissors",
           "role": "a vain mayor convinced his roundabout is a masterpiece; chest out, chin high, polishes his sculpture like a trophy",
           "file": "cast/insolite-gilbert.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "sandrine",
@@ -35,7 +35,7 @@
           "look": "Sandrine, a lanky delivery driver in her forties, a long black braid under a backwards cap, dark brown skin, a bright purple fleece jacket as main colour, black work trousers, a phone with a map app clipped to her dashboard",
           "role": "a weary, sarcastic delivery driver stuck going round and round; one elbow out of the van window, eyes rolling, getting dizzier each lap",
           "file": "cast/insolite-sandrine.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -45,8 +45,9 @@
           "sandrine"
         ],
         "file": "images/insolite-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -73,8 +74,9 @@
               "sandrine"
             ],
             "file": "images/insolite-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -101,8 +103,8 @@
               "sandrine"
             ],
             "file": "images/insolite-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -142,8 +144,8 @@
               "sandrine"
             ],
             "file": "images/insolite-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -180,8 +182,8 @@
               "gilbert"
             ],
             "file": "images/insolite-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -202,8 +204,8 @@
               "sandrine"
             ],
             "file": "images/insolite-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

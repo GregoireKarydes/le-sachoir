@@ -28,7 +28,7 @@
           "look": "Raymond, a short and wiry retired gardener in his seventies, bald on top with a white horseshoe fringe and a big white handlebar moustache, tanned light skin, a faded denim-blue gardening apron as main colour over a white vest, green rubber boots, a red-and-white checked napkin tucked into his collar",
           "role": "a proud gardener in total denial who swears his garden is spotless; chin up, arms crossed, gets bitten while saying it",
           "file": "cast/cultureg-raymond.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "aicha",
@@ -36,7 +36,7 @@
           "look": "Aïcha, a tall and broad-shouldered entomologist in her forties, thick black curly hair in a low bun under a wide-brimmed khaki hat, brown skin, a bright tangerine-orange field vest with many pockets as main colour, beige trousers, a big magnifying glass and the net",
           "role": "a cheerful, unstoppable mosquito hunter from the health agency who finds stagnant water everywhere; kneels, crawls, lifts everything with delight",
           "file": "cast/cultureg-aicha.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -46,8 +46,9 @@
           "aicha"
         ],
         "file": "images/cultureg-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -74,8 +75,9 @@
               "aicha"
             ],
             "file": "images/cultureg-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -102,8 +104,8 @@
               "aicha"
             ],
             "file": "images/cultureg-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -118,8 +120,8 @@
               "raymond"
             ],
             "file": "images/cultureg-03.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -159,8 +161,8 @@
               "aicha"
             ],
             "file": "images/cultureg-05.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -203,8 +205,8 @@
               "aicha"
             ],
             "file": "images/cultureg-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -225,8 +227,8 @@
               "raymond"
             ],
             "file": "images/cultureg-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],
