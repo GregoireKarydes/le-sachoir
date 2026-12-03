@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T22:38+01:00",
+ "updated_at": "2026-12-03T02:59+01:00",
  "stock": {
   "cultureg": [
    {
@@ -216,66 +216,6 @@
   ]
  },
  "editions": [
-  {
-   "date": "2026-12-02",
-   "path": "editions/2026-12-02",
-   "status": "published",
-   "newsletter": false,
-   "formats": [
-    {
-     "id": "cultureg",
-     "label": "La Pilule de Culture G",
-     "kind": "",
-     "title": "Plus de cercueils que de berceaux, et pourtant la France grandit",
-     "theme": "Démographie",
-     "tagline": "Une officière d’état civil qui tient le score, un statisticien qui tient les comptes",
-     "minutes": 2,
-     "cases": 9,
-     "photos": 1,
-     "images_done": 7,
-     "images_total": 7,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "insolite",
-     "label": "L’Insolite historique",
-     "kind": "",
-     "title": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)",
-     "theme": "Sciences physiques",
-     "tagline": "Un guide qui ne jure que par les chiffres, une ingénieure suspendue qui les fait bouger",
-     "minutes": 2,
-     "cases": 7,
-     "photos": 1,
-     "images_done": 6,
-     "images_total": 6,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "notice",
-     "label": "La Notice",
-     "kind": "",
-     "title": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille",
-     "theme": "Informatique et numérique",
-     "tagline": "Une antenne cachée dans le plastique, un champ magnétique timide, et une file d’attente qui s’allonge",
-     "minutes": 2,
-     "cases": 6,
-     "photos": 1,
-     "images_done": 5,
-     "images_total": 5,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "quiz",
-     "label": "Le Quiz géo",
-     "kind": "geo",
-     "title": "Trois questions, zéro GPS (et un numéro à deviner)",
-     "questions": 3
-    }
-   ]
-  },
   {
    "date": "2026-12-03",
    "path": "editions/2026-12-03",

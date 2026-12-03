@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T22:38+01:00",
+ "updated_at": "2026-12-03T02:59+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
   {
@@ -73,7 +73,7 @@
    },
    "errors": [],
    "warnings": [
-    "insolite : fiche sandrine : même tête qu'un personnage récent (black hair, purple main colour : 2026-11-18/actu, 2026-11-19/dossier, 2026-11-27/actu) ; changer coiffure ou couleur dominante",
+    "insolite : fiche sandrine : même tête qu'un personnage récent (black hair, purple main colour : 2026-11-19/dossier, 2026-11-27/actu) ; changer coiffure ou couleur dominante",
     "insolite : case 2 : récitatif de 23 mots (max 20)",
     "insolite : case 4 : récitatif de 24 mots (max 20)",
     "insolite : case 6 : récitatif de 22 mots (max 20)",
@@ -109,22 +109,6 @@
    "errors": [],
    "warnings": [
     "notice : fiche sanaa : même tête qu'un personnage récent (black hair, red main colour : 2026-11-25/notice) ; changer coiffure ou couleur dominante"
-   ]
-  },
-  {
-   "path": "editions/2026-12-02",
-   "titles": {
-    "cultureg": "Plus de cercueils que de berceaux, et pourtant la France grandit",
-    "insolite": "La tour Eiffel prend des centimètres l’été (et se penche pour fuir le soleil)",
-    "notice": "Votre carte sans contact n’a pas de pile : c’est le terminal qui la réveille",
-    "quiz": "Trois questions, zéro GPS (et un numéro à deviner)"
-   },
-   "errors": [],
-   "warnings": [
-    "cultureg : case 3 : récitatif de 21 mots (max 20)",
-    "insolite : case 2 : récitatif de 24 mots (max 20)",
-    "insolite : case 4 : récitatif de 21 mots (max 20)",
-    "notice : case 6 : récitatif de 21 mots (max 20)"
    ]
   }
  ]
