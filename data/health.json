@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T09:26:44.238894+01:00",
+ "updated_at": "2026-12-03T16:03:15.438533+01:00",
  "today": "2026-12-03",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -9,7 +9,7 @@
  "days": [
   {
    "date": "2026-12-03",
-   "status": "draft",
+   "status": "published",
    "formats": {
     "cultureg": "prêt",
     "insolite": "prêt",
@@ -32,11 +32,7 @@
    }
   }
  ],
- "stock_moves": [
-  "2026-12-03/cultureg : « Le moustique tigre ne vient pas chez vous : il y est né » prise dans la file (20261127-1504-moustique-tigre-ne-chez-vous)",
-  "2026-12-03/insolite : « La France, championne du monde de tourner en rond » prise dans la file (20261127-1455-france-championne-ronds-points)",
-  "2026-12-03/notice : « L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête » prise dans la file (20261120-2043-arc-en-ciel-accroche-a-votre-tete)"
- ],
+ "stock_moves": [],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -120,7 +116,7 @@
  },
  "rss": {
   "collected_at": "2026-12-02T15:27:42.942126+01:00",
-  "age_hours": 18.0,
+  "age_hours": 24.6,
   "feeds": {
    "Google Actualités": 33,
    "franceinfo": 27,
