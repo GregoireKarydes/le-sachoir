@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T02:19:04.426320+01:00",
+ "updated_at": "2026-12-04T05:06:15.102011+01:00",
  "today": "2026-12-04",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -11,6 +11,8 @@
    "date": "2026-12-04",
    "status": "draft",
    "formats": {
+    "cultureg": "prêt",
+    "notice": "prêt",
     "quiz": "prêt"
    }
   },
@@ -22,24 +24,30 @@
    }
   }
  ],
- "stock_moves": [],
+ "stock_moves": [
+  "2026-12-04/cultureg : « Le Parlement européen fait ses valises tous les mois (et c’est écrit dans les traités) » prise dans la file (20261127-1506-parlement-europeen-demenage-strasbourg)",
+  "2026-12-04/notice : « Votre écran tactile ne sent pas votre doigt : il sent votre électricité » prise dans la file (20261121-2044-ecran-tactile-moufles)"
+ ],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
   "2026-11-06|insolite",
   "2026-11-07|cultureg"
  ],
- "today_published": false,
- "today_stories": [],
- "last_published": "2026-12-03",
+ "today_published": true,
+ "today_stories": [
+  "cultureg",
+  "notice"
+ ],
+ "last_published": "2026-12-04",
  "stock": {
   "cultureg": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 0,
    "blocked": 1,
    "images_left": 0,
    "focus": null,
-   "next": "20261127-1506-parlement-europeen-demenage-strasbourg",
+   "next": null,
    "next_redo": 0
   },
   "insolite": {
@@ -52,12 +60,12 @@
    "next_redo": 0
   },
   "notice": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 2,
    "blocked": 0,
    "images_left": 12,
    "focus": "20261127-2040-induction-casserole-mamie (6 image(s) à faire)",
-   "next": "20261121-2044-ecran-tactile-moufles",
+   "next": null,
    "next_redo": 0
   },
   "origine": {
@@ -80,7 +88,7 @@
   }
  },
  "days_ahead_drawn": 0,
- "days_ahead_written": 1,
+ "days_ahead_written": 0,
  "quiz_days_ahead": 1,
  "quota": {
   "day": "2026-12-04",
@@ -102,7 +110,7 @@
  },
  "rss": {
   "collected_at": "2026-12-03T19:49:49.979458+01:00",
-  "age_hours": 6.5,
+  "age_hours": 9.3,
   "feeds": {
    "Google Actualités": 33,
    "franceinfo": 28,

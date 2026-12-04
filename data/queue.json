@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T02:19+01:00",
+ "updated_at": "2026-12-04T05:06+01:00",
  "stock": {
   "cultureg": [
    {
@@ -17,23 +17,6 @@
     "images_done": 6,
     "images_total": 7,
     "failed": 1,
-    "redo": 0
-   },
-   {
-    "path": "stock/cultureg/20261127-1506-parlement-europeen-demenage-strasbourg",
-    "name": "20261127-1506-parlement-europeen-demenage-strasbourg",
-    "added": "20261127-1506",
-    "status": "ready",
-    "next": true,
-    "title": "Le Parlement européen fait ses valises tous les mois (et c’est écrit dans les traités)",
-    "theme": "Géopolitique",
-    "tagline": "Une assistante qui étiquette tout, un déménageur qui commence à connaître l’autoroute",
-    "minutes": 2,
-    "cases": 8,
-    "photos": 1,
-    "images_done": 7,
-    "images_total": 7,
-    "failed": 0,
     "redo": 0
    }
   ],
@@ -74,23 +57,6 @@
    }
   ],
   "notice": [
-   {
-    "path": "stock/notice/20261121-2044-ecran-tactile-moufles",
-    "name": "20261121-2044-ecran-tactile-moufles",
-    "added": "20261121-2044",
-    "status": "ready",
-    "next": true,
-    "title": "Votre écran tactile ne sent pas votre doigt : il sent votre électricité",
-    "theme": "Informatique et numérique",
-    "tagline": "Des moufles, un petit-fils qui appelle et une grille invisible sous la vitre",
-    "minutes": 2,
-    "cases": 8,
-    "photos": 1,
-    "images_done": 6,
-    "images_total": 6,
-    "failed": 0,
-    "redo": 0
-   },
    {
     "path": "stock/notice/20261127-2040-induction-casserole-mamie",
     "name": "20261127-2040-induction-casserole-mamie",
@@ -168,9 +134,39 @@
   {
    "date": "2026-12-04",
    "path": "editions/2026-12-04",
-   "status": "draft",
+   "status": "published",
    "newsletter": false,
    "formats": [
+    {
+     "id": "cultureg",
+     "label": "La Pilule de Culture G",
+     "kind": "",
+     "title": "Le Parlement européen fait ses valises tous les mois (et c’est écrit dans les traités)",
+     "theme": "Géopolitique",
+     "tagline": "Une assistante qui étiquette tout, un déménageur qui commence à connaître l’autoroute",
+     "minutes": 2,
+     "cases": 8,
+     "photos": 1,
+     "images_done": 7,
+     "images_total": 7,
+     "failed": 0,
+     "redo": 0
+    },
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "kind": "",
+     "title": "Votre écran tactile ne sent pas votre doigt : il sent votre électricité",
+     "theme": "Informatique et numérique",
+     "tagline": "Des moufles, un petit-fils qui appelle et une grille invisible sous la vitre",
+     "minutes": 2,
+     "cases": 8,
+     "photos": 1,
+     "images_done": 6,
+     "images_total": 6,
+     "failed": 0,
+     "redo": 0
+    },
     {
      "id": "quiz",
      "label": "Le Dico menteur",

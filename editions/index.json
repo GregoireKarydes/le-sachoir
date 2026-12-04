@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-04T02:19:04.426320+01:00",
+ "updated_at": "2026-12-04T05:06:15.102011+01:00",
  "editions": [
+  {
+   "date": "2026-12-04",
+   "demo": false,
+   "formats": [
+    {
+     "id": "cultureg",
+     "label": "La Pilule de Culture G",
+     "title": "Le Parlement européen fait ses valises tous les mois (et c’est écrit dans les traités)",
+     "kind": "",
+     "url": "histoires/2026-12-04-le-parlement-europeen-fait-ses-valises-tous-les-mois-et-c-est-ecrit/",
+     "theme": "Géopolitique",
+     "minutes": 2,
+     "tagline": "Une assistante qui étiquette tout, un déménageur qui commence à connaître l’autoroute",
+     "cases": 8,
+     "cover": "images/cultureg-cover.webp"
+    },
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "title": "Votre écran tactile ne sent pas votre doigt : il sent votre électricité",
+     "kind": "",
+     "url": "histoires/2026-12-04-votre-ecran-tactile-ne-sent-pas-votre-doigt-il-sent-votre-electricite/",
+     "theme": "Informatique et numérique",
+     "minutes": 2,
+     "tagline": "Des moufles, un petit-fils qui appelle et une grille invisible sous la vitre",
+     "cases": 8,
+     "cover": "images/notice-cover.webp"
+    },
+    {
+     "id": "quiz",
+     "label": "Le Dico menteur",
+     "title": "Deux mots d’hier, deux mots de maintenant, douze bobards",
+     "kind": "dico",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "demo": false,
