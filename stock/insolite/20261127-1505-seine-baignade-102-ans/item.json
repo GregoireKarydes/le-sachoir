@@ -27,7 +27,7 @@
           "look": "Gisèle, a tiny and very old Parisian woman in her eighties, a bright yellow swimming cap covered in rubber flowers, wrinkled light skin, a cherry-red one-piece swimsuit as main colour, round white sunglasses pushed up on her cap, a rolled-up towel under her arm",
           "role": "an impatient, boastful old swimmer who has waited for this dive since 1988 and reminds everyone of it; bounces on her toes, always half in the water already",
           "file": "cast/insolite-gisele.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "karim",
@@ -35,7 +35,7 @@
           "look": "Karim, a huge and muscular lifeguard in his thirties, a tall black flat-top haircut, dark olive skin, a turquoise lifeguard t-shirt as main colour, navy shorts, a silver whistle on a cord, holding the flags",
           "role": "a zealous lifeguard who lives by the rulebook and his coloured flags; stands stiff as a post, blows his whistle at everything",
           "file": "cast/insolite-karim.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -45,8 +45,9 @@
           "karim"
         ],
         "file": "images/insolite-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -73,8 +74,9 @@
               "karim"
             ],
             "file": "images/insolite-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -101,8 +103,8 @@
               "karim"
             ],
             "file": "images/insolite-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -143,7 +145,8 @@
             ],
             "file": "images/insolite-04.webp",
             "status": "pending",
-            "attempts": 0
+            "attempts": 2,
+            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (57b78863-1d56-46e1-b70b-25a53666b129)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
           }
         },
         {
@@ -186,8 +189,8 @@
               "karim"
             ],
             "file": "images/insolite-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -208,8 +211,8 @@
               "gisele"
             ],
             "file": "images/insolite-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

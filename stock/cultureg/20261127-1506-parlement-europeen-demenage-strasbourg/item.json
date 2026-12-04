@@ -27,7 +27,7 @@
           "look": "Léonie, a tall and rigid young parliamentary assistant, a severe sleek platinum-blond bob, pale skin, a cobalt-blue trouser suit as main colour, a lanyard badge, always holding a clipboard and the labeller",
           "role": "an obsessively organised assistant who labels everything and quotes the rules by heart; stands bolt upright, ticks boxes, never doubts",
           "file": "cast/cultureg-leonie.png",
-          "status": "pending"
+          "status": "done"
         },
         {
           "id": "piet",
@@ -35,7 +35,7 @@
           "look": "Piet, a stocky round-bellied Belgian removal driver in his fifties, a bushy brown beard, a grey woolly bobble hat, ruddy light skin, a moss-green work overall as main colour, heavy work gloves, a pencil behind his ear",
           "role": "a weary, grumbling removal driver who has carried the same trunks a hundred times; sighs, rolls his eyes, slumps on every trunk he can sit on",
           "file": "cast/cultureg-piet.png",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "cover": {
@@ -45,8 +45,9 @@
           "piet"
         ],
         "file": "images/cultureg-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -73,8 +74,9 @@
               "piet"
             ],
             "file": "images/cultureg-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -101,8 +103,8 @@
               "piet"
             ],
             "file": "images/cultureg-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -130,8 +132,8 @@
               "piet"
             ],
             "file": "images/cultureg-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -158,8 +160,8 @@
               "piet"
             ],
             "file": "images/cultureg-05.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -202,8 +204,8 @@
               "piet"
             ],
             "file": "images/cultureg-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -224,8 +226,8 @@
               "piet"
             ],
             "file": "images/cultureg-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

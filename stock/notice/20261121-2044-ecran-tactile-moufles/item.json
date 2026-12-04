@@ -26,7 +26,7 @@
           "name": "Odile",
           "look": "Odile, a tiny and very thin woman in her eighties, a puffy cloud of lilac-tinted white hair, light beige wrinkled skin, a long cherry-red quilted coat as main colour, the mittens on her hands, a big old-fashioned brown handbag",
           "file": "cast/notice-odile.png",
-          "status": "pending",
+          "status": "done",
           "role": "a stubborn grandmother convinced her phone is broken; jabs the screen harder and harder, refuses to take off her mittens"
         },
         {
@@ -34,7 +34,7 @@
           "name": "Yanis",
           "look": "Yanis, a tall and lanky phone repairman in his twenties, thick black hair in a high top fade, medium-brown skin, short neat black beard, a sunflower-yellow work apron over a grey t-shirt as main colour, a jeweller's magnifying loupe on a headband, a tiny screwdriver behind his ear",
           "file": "cast/notice-yanis.png",
-          "status": "pending",
+          "status": "done",
           "role": "the patient, slightly smug repairman at the market stall; explains with his tiny screwdriver like a conductor's baton, loves a good demonstration"
         }
       ],
@@ -45,8 +45,8 @@
           "yanis"
         ],
         "file": "images/notice-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1
       },
       "cases": [
         {
@@ -73,8 +73,9 @@
               "yanis"
             ],
             "file": "images/notice-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -101,8 +102,8 @@
               "odile"
             ],
             "file": "images/notice-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -142,8 +143,8 @@
               "yanis"
             ],
             "file": "images/notice-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -186,8 +187,8 @@
               "yanis"
             ],
             "file": "images/notice-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -216,8 +217,8 @@
               "odile"
             ],
             "file": "images/notice-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

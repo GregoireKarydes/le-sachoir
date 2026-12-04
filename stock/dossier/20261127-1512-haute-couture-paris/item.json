@@ -29,8 +29,7 @@
           "look": "Charles Frederick Worth, an English dressmaker of 32 in 1858, tall and imposing with a big round belly, thick dark brown hair and a heavy drooping moustache, light pink skin, a floppy bottle-green velvet artist's beret and a matching bottle-green cape trimmed with brown fur as main colour, the yellow measuring tape always around his neck",
           "role": "the vain dressmaker who sees himself as a great artist and tells empresses what to wear; haughty, chin up, waving a hand dismissively at anyone who disagrees",
           "file": "cast/dossier-worth.png",
-          "status": "pending",
-          "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (f478e6bc-dc41-4aa4-bc49-7c0395552b4e)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
+          "status": "done"
         },
         {
           "id": "marie",
@@ -86,8 +85,8 @@
               "worth"
             ],
             "file": "images/dossier-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -108,8 +107,8 @@
               "worth"
             ],
             "file": "images/dossier-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -136,7 +135,8 @@
             ],
             "file": "images/dossier-03.webp",
             "status": "pending",
-            "attempts": 0
+            "attempts": 1,
+            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (2720e17d-74e2-4baa-93eb-ec243df28c7d)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
           }
         },
         {
@@ -157,8 +157,8 @@
               "worth"
             ],
             "file": "images/dossier-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -179,8 +179,8 @@
               "worth"
             ],
             "file": "images/dossier-05.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -207,8 +207,8 @@
               "worth"
             ],
             "file": "images/dossier-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -223,8 +223,8 @@
               "marie"
             ],
             "file": "images/dossier-07.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -258,8 +258,8 @@
               "worth"
             ],
             "file": "images/dossier-09.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -280,8 +280,8 @@
               "worth"
             ],
             "file": "images/dossier-10.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -302,8 +302,8 @@
               "chanel"
             ],
             "file": "images/dossier-11.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -340,8 +340,8 @@
               "chanel"
             ],
             "file": "images/dossier-13.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -367,8 +367,8 @@
               "chanel"
             ],
             "file": "images/dossier-14.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -410,8 +410,8 @@
               "dior"
             ],
             "file": "images/dossier-16.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -432,8 +432,8 @@
               "dior"
             ],
             "file": "images/dossier-17.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
