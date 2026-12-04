@@ -1,22 +1,12 @@
 {
- "updated_at": "2026-12-03T16:03:15.438533+01:00",
- "today": "2026-12-03",
+ "updated_at": "2026-12-04T02:19:04.426320+01:00",
+ "today": "2026-12-04",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "file dossier : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
  ],
  "days": [
-  {
-   "date": "2026-12-03",
-   "status": "published",
-   "formats": {
-    "cultureg": "prêt",
-    "insolite": "prêt",
-    "notice": "prêt",
-    "quiz": "prêt"
-   }
-  },
   {
    "date": "2026-12-04",
    "status": "draft",
@@ -39,39 +29,35 @@
   "2026-11-06|insolite",
   "2026-11-07|cultureg"
  ],
- "today_published": true,
- "today_stories": [
-  "cultureg",
-  "insolite",
-  "notice"
- ],
+ "today_published": false,
+ "today_stories": [],
  "last_published": "2026-12-03",
  "stock": {
   "cultureg": {
-   "ready": 0,
-   "waiting": 1,
+   "ready": 1,
+   "waiting": 0,
    "blocked": 1,
-   "images_left": 7,
-   "focus": "20261127-1506-parlement-europeen-demenage-strasbourg (7 image(s) à faire)",
-   "next": null,
+   "images_left": 0,
+   "focus": null,
+   "next": "20261127-1506-parlement-europeen-demenage-strasbourg",
    "next_redo": 0
   },
   "insolite": {
    "ready": 0,
    "waiting": 2,
    "blocked": 0,
-   "images_left": 12,
-   "focus": "20261127-1505-seine-baignade-102-ans (6 image(s) à faire)",
+   "images_left": 7,
+   "focus": "20261127-1505-seine-baignade-102-ans (1 image(s) à faire)",
    "next": null,
    "next_redo": 0
   },
   "notice": {
-   "ready": 0,
-   "waiting": 3,
+   "ready": 1,
+   "waiting": 2,
    "blocked": 0,
-   "images_left": 18,
-   "focus": "20261121-2044-ecran-tactile-moufles (6 image(s) à faire)",
-   "next": null,
+   "images_left": 12,
+   "focus": "20261127-2040-induction-casserole-mamie (6 image(s) à faire)",
+   "next": "20261121-2044-ecran-tactile-moufles",
    "next_redo": 0
   },
   "origine": {
@@ -87,56 +73,56 @@
    "ready": 0,
    "waiting": 1,
    "blocked": 1,
-   "images_left": 18,
-   "focus": "20261127-1512-haute-couture-paris (18 image(s) à faire)",
+   "images_left": 5,
+   "focus": "20261127-1512-haute-couture-paris (5 image(s) à faire)",
    "next": null,
    "next_redo": 0
   }
  },
  "days_ahead_drawn": 0,
  "days_ahead_written": 1,
- "quiz_days_ahead": 2,
+ "quiz_days_ahead": 1,
  "quota": {
-  "day": "2026-12-03",
-  "count": 41,
-  "neurons": 6400,
+  "day": "2026-12-04",
+  "count": 36,
+  "neurons": 6360,
   "exhausted": false,
   "by_kind": {
-   "cast": 15,
-   "case": 24,
-   "cover": 2
+   "cast": 7,
+   "case": 28,
+   "cover": 1
   }
  },
  "fal": {
   "month": "2026-12",
-  "spent_usd": 0.48,
-  "images": 16,
+  "spent_usd": 0.66,
+  "images": 22,
   "today_usd": 0.18,
   "blocked": null
  },
  "rss": {
-  "collected_at": "2026-12-02T15:27:42.942126+01:00",
-  "age_hours": 24.6,
+  "collected_at": "2026-12-03T19:49:49.979458+01:00",
+  "age_hours": 6.5,
   "feeds": {
    "Google Actualités": 33,
-   "franceinfo": 27,
+   "franceinfo": 28,
    "Le Monde": 16,
    "Le Figaro": 19,
    "Libération": 50,
-   "20 Minutes": 26,
+   "20 Minutes": 28,
    "Ouest-France": 10,
    "Le Parisien": 100,
    "BFMTV": 30,
    "Les Échos": 0,
    "Les Échos Tech": 0,
    "Le Monde International": 20,
-   "BBC World": 28,
-   "Le Monde Sciences": 9,
+   "BBC World": 29,
+   "Le Monde Sciences": 8,
    "Sciences et Avenir": 10,
-   "Le Monde Planète": 17,
-   "Le Monde Pixels": 11,
-   "Le Monde Santé": 7,
-   "Le Monde Culture": 19,
+   "Le Monde Planète": 20,
+   "Le Monde Pixels": 20,
+   "Le Monde Santé": 6,
+   "Le Monde Culture": 13,
    "HugoDécrypte - Actus du jour": 1
   },
   "empty_feeds": [
@@ -146,7 +132,7 @@
  },
  "actu_balance": {
   "days": 14,
-  "editions": 7,
+  "editions": 6,
   "people": [
    {
     "name": "Friedrich Merz",
@@ -191,18 +177,6 @@
     "last": "2026-11-22"
    },
    {
-    "name": "Jean-Luc Mélenchon",
-    "party": "La France insoumise",
-    "n": 1,
-    "last": "2026-11-20"
-   },
-   {
-    "name": "Marine Tondelier",
-    "party": "Les Écologistes",
-    "n": 1,
-    "last": "2026-11-20"
-   },
-   {
     "name": "Murat Kurum",
     "party": "étranger",
     "n": 1,
@@ -213,12 +187,6 @@
     "party": "Renaissance",
     "n": 1,
     "last": "2026-11-29"
-   },
-   {
-    "name": "Yannick Jadot",
-    "party": "Les Écologistes",
-    "n": 1,
-    "last": "2026-11-20"
    }
   ],
   "parties": [
@@ -236,14 +204,6 @@
    },
    {
     "party": "La France humaniste",
-    "n": 1
-   },
-   {
-    "party": "La France insoumise",
-    "n": 1
-   },
-   {
-    "party": "Les Écologistes",
     "n": 1
    },
    {

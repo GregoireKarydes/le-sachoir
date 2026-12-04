@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T16:03+01:00",
+ "updated_at": "2026-12-04T02:19+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
   {
@@ -82,26 +82,6 @@
    "errors": [],
    "warnings": [
     "notice : fiche sanaa : même tête qu'un personnage récent (black hair, red main colour : 2026-11-25/notice) ; changer coiffure ou couleur dominante"
-   ]
-  },
-  {
-   "path": "editions/2026-12-03",
-   "titles": {
-    "cultureg": "Le moustique tigre ne vient pas chez vous : il y est né",
-    "insolite": "La France, championne du monde de tourner en rond",
-    "notice": "L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête",
-    "quiz": "Douze dates, de Rome aux pistes de ski de 2030"
-   },
-   "errors": [],
-   "warnings": [
-    "cultureg : carte « Pour briller » : redite du titre ; donner plutôt le fait le plus surprenant, celui qu'on ressort au dîner",
-    "cultureg : case 2 : récitatif de 23 mots (max 20)",
-    "cultureg : case 7 : récitatif de 22 mots (max 20)",
-    "cultureg : case 8 : récitatif de 21 mots (max 20)",
-    "insolite : case 2 : récitatif de 23 mots (max 20)",
-    "insolite : case 4 : récitatif de 24 mots (max 20)",
-    "insolite : case 6 : récitatif de 22 mots (max 20)",
-    "insolite : case 7 : récitatif de 24 mots (max 20)"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T16:03+01:00",
+ "updated_at": "2026-12-04T02:19+01:00",
  "stock": {
   "cultureg": [
    {
@@ -23,15 +23,15 @@
     "path": "stock/cultureg/20261127-1506-parlement-europeen-demenage-strasbourg",
     "name": "20261127-1506-parlement-europeen-demenage-strasbourg",
     "added": "20261127-1506",
-    "status": "waiting",
-    "next": false,
+    "status": "ready",
+    "next": true,
     "title": "Le Parlement européen fait ses valises tous les mois (et c’est écrit dans les traités)",
     "theme": "Géopolitique",
     "tagline": "Une assistante qui étiquette tout, un déménageur qui commence à connaître l’autoroute",
     "minutes": 2,
     "cases": 8,
     "photos": 1,
-    "images_done": 0,
+    "images_done": 7,
     "images_total": 7,
     "failed": 0,
     "redo": 0
@@ -50,7 +50,7 @@
     "minutes": 1,
     "cases": 7,
     "photos": 1,
-    "images_done": 0,
+    "images_done": 5,
     "images_total": 6,
     "failed": 0,
     "redo": 0
@@ -78,15 +78,15 @@
     "path": "stock/notice/20261121-2044-ecran-tactile-moufles",
     "name": "20261121-2044-ecran-tactile-moufles",
     "added": "20261121-2044",
-    "status": "waiting",
-    "next": false,
+    "status": "ready",
+    "next": true,
     "title": "Votre écran tactile ne sent pas votre doigt : il sent votre électricité",
     "theme": "Informatique et numérique",
     "tagline": "Des moufles, un petit-fils qui appelle et une grille invisible sous la vitre",
     "minutes": 2,
     "cases": 8,
     "photos": 1,
-    "images_done": 0,
+    "images_done": 6,
     "images_total": 6,
     "failed": 0,
     "redo": 0
@@ -157,7 +157,7 @@
     "minutes": 4,
     "cases": 23,
     "photos": 2,
-    "images_done": 1,
+    "images_done": 14,
     "images_total": 19,
     "failed": 0,
     "redo": 0
@@ -165,66 +165,6 @@
   ]
  },
  "editions": [
-  {
-   "date": "2026-12-03",
-   "path": "editions/2026-12-03",
-   "status": "published",
-   "newsletter": false,
-   "formats": [
-    {
-     "id": "cultureg",
-     "label": "La Pilule de Culture G",
-     "kind": "",
-     "title": "Le moustique tigre ne vient pas chez vous : il y est né",
-     "theme": "Sciences du vivant",
-     "tagline": "Un jardinier qui jure que son jardin est impeccable, une entomologiste qui soulève les soucoupes",
-     "minutes": 2,
-     "cases": 8,
-     "photos": 1,
-     "images_done": 7,
-     "images_total": 7,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "insolite",
-     "label": "L’Insolite historique",
-     "kind": "",
-     "title": "La France, championne du monde de tourner en rond",
-     "theme": "Société",
-     "tagline": "Un maire fier de son escargot en bronze, une livreuse qui cherche la sortie",
-     "minutes": 2,
-     "cases": 7,
-     "photos": 1,
-     "images_done": 6,
-     "images_total": 6,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "notice",
-     "label": "La Notice",
-     "kind": "",
-     "title": "L’arc-en-ciel n’a pas de pied : il est accroché à l’ombre de votre tête",
-     "theme": "Sciences physiques",
-     "tagline": "Un trésor introuvable, des milliards de gouttes et un angle de 42 degrés",
-     "minutes": 2,
-     "cases": 8,
-     "photos": 1,
-     "images_done": 6,
-     "images_total": 6,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "quiz",
-     "label": "La Frise",
-     "kind": "frise",
-     "title": "Douze dates, de Rome aux pistes de ski de 2030",
-     "questions": 3
-    }
-   ]
-  },
   {
    "date": "2026-12-04",
    "path": "editions/2026-12-04",
