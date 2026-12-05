@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T03:29+01:00",
+ "updated_at": "2026-12-05T08:52+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
   {
@@ -30,17 +30,6 @@
    ]
   },
   {
-   "path": "stock/dossier/20261127-1512-haute-couture-paris",
-   "titles": {
-    "dossier": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)"
-   },
-   "errors": [],
-   "warnings": [
-    "dossier : case 10 : récitatif de 21 mots (max 20)",
-    "dossier : case 13 : récitatif de 22 mots (max 20)"
-   ]
-  },
-  {
    "path": "stock/insolite/20261127-1505-seine-baignade-102-ans",
    "titles": {
     "insolite": "Se baigner dans la Seine : 102 ans d’interdiction, un plongeon"
@@ -52,12 +41,17 @@
    ]
   },
   {
-   "path": "stock/notice/20261127-2040-induction-casserole-mamie",
+   "path": "editions/2026-12-05",
    "titles": {
-    "notice": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole"
+    "dossier": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)",
+    "insolite": "Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît)",
+    "notice": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole",
+    "quiz": "Sept bolides, un seul compteur, zéro radar"
    },
    "errors": [],
    "warnings": [
+    "dossier : case 10 : récitatif de 21 mots (max 20)",
+    "dossier : case 13 : récitatif de 22 mots (max 20)",
     "notice : case 2 : bulle de 16 mots (max 15)"
    ]
   }

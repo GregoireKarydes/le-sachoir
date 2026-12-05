@@ -1,7 +1,1096 @@
 {
   "date": "2026-12-05",
-  "status": "draft",
+  "status": "published",
   "formats": [
+    {
+      "id": "dossier",
+      "label": "Le Grand Dossier",
+      "title": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)",
+      "tagline": "De la rue de la Paix en 1858 au label protégé par la loi : Worth, Chanel et Dior, ou comment Paris a appris au monde à s’habiller",
+      "teaser": "Un Anglais fauché, une épouse qui tourne sur elle-même et une petite robe comparée à une voiture : Paris, capitale de la mode.",
+      "minutes": 5,
+      "theme": "Mode et luxe",
+      "epoque": "passe",
+      "art": {
+        "subject": "how Paris became the world capital of fashion: Charles Frederick Worth, an Englishman who arrived penniless in 1846, opened his house in 1858 and invented the fashion designer, the label sewn in the dress and the live model; Empress Eugénie as his client; the 1868 couture trade body; Gabrielle Chanel's supple jersey and little black dress of 1926; Christian Dior's lavish New Look of 1947 after wartime rationing; and the legally protected haute couture label since 1945",
+        "setting": "a Paris street in 1846; an elegant 1858 dressmaking salon on the rue de la Paix with mirrors, rolls of silk and a small round platform; a palace room of the Second Empire; a 1920s Paris boutique with a staircase of mirrors; a grey Paris street in 1947; a 1947 salon with rows of gilt chairs; a modern fashion runway in Paris",
+        "era": "from the 1850s Second Empire (crinolines, frock coats, gaslight) through the 1920s (short bobs, jersey suits, pearls) and 1947 (post-war suits, hats) to today's Paris runways",
+        "props": {
+          "label": "a small rectangular woven fabric label, no readable text",
+          "tape": "a long yellow tailor's measuring tape",
+          "silk": "a large roll of shimmering sky-blue silk",
+          "blackdress": "a simple straight knee-length little black dress with long sleeves on a dress form",
+          "fabric": "an enormous mountain of soft ivory fabric"
+        }
+      },
+      "cast": [
+        {
+          "id": "worth",
+          "name": "Charles Frederick Worth",
+          "look": "Charles Frederick Worth, an English dressmaker of 32 in 1858, tall and imposing with a big round belly, thick dark brown hair and a heavy drooping moustache, light pink skin, a floppy bottle-green velvet artist's beret and a matching bottle-green cape trimmed with brown fur as main colour, the yellow measuring tape always around his neck",
+          "role": "the vain dressmaker who sees himself as a great artist and tells empresses what to wear; haughty, chin up, waving a hand dismissively at anyone who disagrees",
+          "file": "cast/dossier-worth.png",
+          "status": "done"
+        },
+        {
+          "id": "marie",
+          "name": "Marie Vernet",
+          "look": "Marie Vernet, Worth's French wife and his model, 25 in 1858, slim and very upright, glossy black hair in a low bun with two ringlets, light skin, a wide sky-blue silk crinoline gown with ruffles as main colour, small pearl earrings, a resigned polite smile",
+          "role": "the endlessly patient wife who becomes the first fashion model and spins on the platform for hours; deadpan, polite, slightly dizzy",
+          "file": "cast/dossier-marie.png",
+          "status": "done"
+        },
+        {
+          "id": "chanel",
+          "name": "Gabrielle Chanel",
+          "look": "Gabrielle Chanel, a French designer of 43 in 1926, small, thin and very straight, short dark wavy bob with a small black bow, thick dark eyebrows, light olive skin, a cream-white jersey suit with a long loose jacket as main colour, many long strings of white pearls, a pair of big tailor's scissors in her hand",
+          "role": "the sharp-tongued designer who despises frills and corsets and mocks every rival; cutting and sarcastic, one eyebrow up, snipping the air with her scissors",
+          "file": "cast/dossier-chanel.png",
+          "status": "done"
+        },
+        {
+          "id": "dior",
+          "name": "Christian Dior",
+          "look": "Christian Dior, a French designer of 42 in 1947, short and round with a soft pink face, receding thinning light brown hair combed back, light skin, a dove-grey three-piece suit as main colour with a small white flower in his buttonhole, a pencil behind his ear",
+          "role": "the shy, gentle designer who hates being in the spotlight but dreams of extravagant dresses; timid, hiding behind curtains, blushing when praised",
+          "file": "cast/dossier-dior.png",
+          "status": "done"
+        }
+      ],
+      "cover": {
+        "prompt": "an elegant 1858 Paris salon with tall mirrors. Worth (tall with a big belly, heavy moustache, floppy bottle-green velvet beret and fur-trimmed cape, yellow measuring tape) stands on the left with one arm flung out like an orchestra conductor, while Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) spins on a small round platform on the right, her skirt flaring like a bell. visual gag: Worth conducting the spin. wide shot",
+        "cast": [
+          "worth",
+          "marie"
+        ],
+        "file": "images/dossier-cover.webp",
+        "status": "done",
+        "attempts": 1
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Chapitre 1 · Un Anglais à Paris",
+          "caption": "Pourquoi le monde entier regarde-t-il Paris pour savoir comment s’habiller ? Tout commence en 1846, avec un Anglais.",
+          "bubbles": [
+            {
+              "who": "worth",
+              "text": "Je ne parle pas un mot de français. Mais j’ai du goût.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "a busy Paris street in 1846 with tall stone buildings and horse carriages. Worth (tall with a big belly, heavy moustache, floppy bottle-green velvet beret and fur-trimmed cape, yellow measuring tape) stands on the left in the middle of the pavement holding one small battered suitcase, chin raised, gazing at the elegant passers-by as if he already owned the city. wide shot",
+            "cast": [
+              "worth"
+            ],
+            "file": "images/dossier-01.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 2,
+          "kind": "fact",
+          "tag": "1846",
+          "caption": "En 1846, Charles Frederick Worth, 20 ans, débarque à Paris sans parler français, avec 5 livres anglaises en poche.",
+          "bubbles": [
+            {
+              "who": "worth",
+              "text": "Cinq livres. Largement de quoi conquérir Paris.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Worth (tall with a big belly, heavy moustache, floppy bottle-green velvet beret and fur-trimmed cape) sits on his suitcase on a Paris bench and proudly counts a few coins in his open palm, which hold almost nothing, while a pigeon at his feet looks at the coins with pity. visual gag: the tiny fortune. low angle",
+            "cast": [
+              "worth"
+            ],
+            "file": "images/dossier-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "fact",
+          "tag": "L’idée",
+          "caption": "Son idée : la cliente ne dicte plus sa robe. Le couturier crée, comme un artiste, et la cliente choisit.",
+          "bubbles": [
+            {
+              "who": "Une cliente",
+              "text": "Et vous ajouterez trois volants ici.",
+              "side": "r"
+            },
+            {
+              "who": "worth",
+              "text": "Madame, je ne fais pas les volants. Je fais l’art.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "an elegant salon with mirrors and the roll of silk on a table. On the right a plump lady in a pink bonnet points firmly at a sketch; on the left Worth (tall with a big belly, heavy moustache, bottle-green velvet beret and fur-trimmed cape) turns his back to her with his nose in the air, one hand raised dismissively. medium shot",
+            "cast": [
+              "worth"
+            ],
+            "file": "images/dossier-03.webp",
+            "status": "done",
+            "attempts": 2
+          }
+        },
+        {
+          "n": 4,
+          "kind": "react",
+          "tag": "1858",
+          "caption": "En 1858, il ouvre sa maison au 7, rue de la Paix. Deux inventions vont changer la mode.",
+          "bubbles": [
+            {
+              "who": "worth",
+              "text": "Paris ne le sait pas encore. Mais Paris m’attendait.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "a shop front on a Paris street in 1858 with large windows and a heavy wooden door. Worth (tall with a big belly, heavy moustache, bottle-green velvet beret and fur-trimmed cape) throws both doors wide open from inside, arms outstretched, chest puffed out, as a stunned crowd of elegant ladies gathers on the pavement. medium wide shot",
+            "cast": [
+              "worth"
+            ],
+            "file": "images/dossier-04.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 5,
+          "kind": "chap",
+          "tag": "Chapitre 2 · Les inventions de Worth",
+          "caption": "Première invention : coudre une étiquette à son nom dans chaque robe, comme un peintre signe son tableau.",
+          "bubbles": [
+            {
+              "who": "worth",
+              "text": "Une robe sans signature, c’est un tableau anonyme.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Worth (tall with a big belly, heavy moustache, bottle-green velvet beret) bends over a sky-blue gown laid on a table and solemnly sews the label inside its collar with a needle held high like a painter's brush, eyes half closed with pride. medium close-up",
+            "cast": [
+              "worth"
+            ],
+            "file": "images/dossier-05.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 6,
+          "kind": "fact",
+          "tag": "Années 1850",
+          "caption": "Deuxième invention : montrer ses robes portées par une femme vivante. Son épouse, Marie Vernet, devient le premier mannequin.",
+          "bubbles": [
+            {
+              "who": "marie",
+              "text": "Je tourne encore une fois ?",
+              "side": "r"
+            },
+            {
+              "who": "worth",
+              "text": "Douze. Et souriez.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "the salon with mirrors. Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) stands on the small round platform on the right, turning slowly with a polite smile; Worth (tall with a big belly, heavy moustache, bottle-green beret and cape) sits on a gilded chair on the left, twirling one finger in the air to make her turn, while two ladies watch. medium shot",
+            "cast": [
+              "marie",
+              "worth"
+            ],
+            "file": "images/dossier-06.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 7,
+          "kind": "react",
+          "tag": "La douzième",
+          "caption": "Les clientes ne regardent plus des robes posées sur une table : elles voient comment elles bougent sur quelqu’un.",
+          "bubbles": [],
+          "image": {
+            "prompt": "seen from above, Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) has just stopped spinning on the round platform: her eyes swirl with dizziness, she leans at a dangerous angle, still holding her polite smile, her skirt still swinging. visual gag: the dizzy model. high angle",
+            "cast": [
+              "marie"
+            ],
+            "file": "images/dossier-07.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 8,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Ce que Worth a inventé",
+          "steps": [
+            "Le couturier crée ses modèles, la cliente choisit",
+            "Les robes sont présentées sur des femmes vivantes",
+            "Chaque robe porte une étiquette au nom de la maison",
+            "Puis la robe est ajustée sur mesure à chaque cliente"
+          ],
+          "joke": "Il a inventé le défilé, la griffe et le caprice d’artiste. On le dit « père de la haute couture »."
+        },
+        {
+          "n": 9,
+          "kind": "fact",
+          "tag": "Second Empire",
+          "caption": "Sa cliente la plus importante : l’impératrice Eugénie, épouse de Napoléon III. Worth devient son couturier attitré.",
+          "bubbles": [
+            {
+              "who": "worth",
+              "text": "Une impératrice pour cliente. Qui dit mieux ?",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "a gilded Second Empire palace room. A graceful empress with auburn hair and a tiara stands in the centre in a huge white crinoline; Worth (tall with a big belly, heavy moustache, bottle-green beret and fur-trimmed cape) kneels beside her with the measuring tape, but turns his head to wink at the reader, very pleased with himself. wide shot",
+            "cast": [
+              "worth"
+            ],
+            "file": "images/dossier-09.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 10,
+          "kind": "fact",
+          "tag": "1868",
+          "caption": "En 1868, les couturiers parisiens fondent leur chambre syndicale, ancêtre de la Fédération de la haute couture et de la mode.",
+          "bubbles": [
+            {
+              "who": "Un couturier",
+              "text": "Un syndicat de grands artistes. Les réunions vont être calmes.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "seen from above, a round meeting table in 1868 where eight dressmakers in frock coats all talk at once, pulling a single roll of silk in every direction like a tug of war, measuring tapes flying; Worth (tall with a big belly, bottle-green beret) at the head of the table pulls the hardest. bird's-eye view",
+            "cast": [
+              "worth"
+            ],
+            "file": "images/dossier-10.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 11,
+          "kind": "chap",
+          "tag": "Chapitre 3 · Chanel coupe court",
+          "caption": "Dans les années 1910, Gabrielle Chanel ose le jersey, un tissu souple, et des coupes empruntées aux vêtements d’homme.",
+          "bubbles": [
+            {
+              "who": "chanel",
+              "text": "On doit pouvoir s’asseoir dans une robe. Révolutionnaire, je sais.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "a bright 1920s Paris boutique with a staircase of mirrors. Gabrielle Chanel (small and thin, short dark wavy bob with small black bow, cream-white jersey suit, many long pearl strings) sits casually on the stairs with her legs crossed in a supple suit, snipping the air with her scissors, while behind her a stiff old-fashioned corset hangs abandoned on a hook. medium wide shot",
+            "cast": [
+              "chanel"
+            ],
+            "file": "images/dossier-11.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 12,
+          "kind": "photo",
+          "tag": "Document d’époque",
+          "title": "Du Chanel en jersey, en 1917",
+          "text": "Illustration parue en mars 1917 dans Les Élégances parisiennes : des tenues de jour signées Chanel, vestes ceinturées et jupes amples en jersey.",
+          "photo": {
+            "commons": "File:Chanel jersey casual wear 1917,.jpg",
+            "credit": "Unknown authorUnknown author",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Chanel_jersey_casual_wear_1917,.jpg",
+            "file": "images/photo-12-chanel-jersey-casual-wear-1917-jpg.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 13,
+          "kind": "fact",
+          "tag": "Octobre 1926",
+          "caption": "En octobre 1926, Vogue publie sa petite robe noire et la compare à la Ford T, la voiture de tout le monde.",
+          "bubbles": [
+            {
+              "who": "chanel",
+              "text": "Simple, noire, pour toutes. Comme la voiture, sans le klaxon.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "in the 1920s boutique, Gabrielle Chanel (small and thin, short dark wavy bob with small black bow, cream-white jersey suit, pearl strings) presents the blackdress on its dress form with one sweeping gesture, while parked absurdly right next to it inside the shop stands a small old black car from the 1920s. visual gag: the car in the boutique. low angle",
+            "cast": [
+              "chanel"
+            ],
+            "file": "images/dossier-13.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 14,
+          "kind": "react",
+          "tag": "Le noir",
+          "caption": "Le noir était la couleur du deuil et des domestiques. Chanel en fait la couleur de l’élégance.",
+          "bubbles": [
+            {
+              "who": "Une cliente",
+              "text": "Du noir ? Mais personne n’est mort !",
+              "side": "l"
+            },
+            {
+              "who": "chanel",
+              "text": "Votre ancienne robe, si.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "over the shoulder of a shocked lady in an enormous feathered hat and a frilly pink dress, we see Gabrielle Chanel (small and thin, short dark wavy bob, cream-white jersey suit, pearl strings) calmly cutting a large frill off the lady's sleeve with her scissors, one eyebrow raised. over-the-shoulder",
+            "cast": [
+              "chanel"
+            ],
+            "file": "images/dossier-14.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 15,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Gabrielle Chanel dans l’entre-deux-guerres",
+          "text": "Gabrielle Chanel pose en marinière dans l’entre-deux-guerres : une tenue simple, bien loin des crinolines du temps de Worth.",
+          "photo": {
+            "commons": "File:Gabrielle Chanel en marinière.jpg",
+            "credit": "Unknown authorUnknown author",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Gabrielle_Chanel_en_marini%C3%A8re.jpg",
+            "file": "images/photo-15-gabrielle-chanel-en-marini-re-jpg.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 16,
+          "kind": "chap",
+          "tag": "Chapitre 4 · Le New Look",
+          "caption": "Le 12 février 1947, après la guerre et ses privations, Christian Dior présente sa toute première collection à Paris.",
+          "bubbles": [
+            {
+              "who": "dior",
+              "text": "J’ai voulu des femmes-fleurs.",
+              "side": "r"
+            },
+            {
+              "who": "Une journaliste",
+              "text": "C’est un look complètement nouveau !",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "a 1947 salon with rows of gilt chairs full of applauding guests in hats. A model in a tight-waisted jacket and a huge flared skirt walks down the middle; Christian Dior (short and round, soft pink face, thinning light brown hair, dove-grey suit with a white buttonhole flower) peeks out shyly from behind a curtain on the right, blushing. wide shot",
+            "cast": [
+              "dior"
+            ],
+            "file": "images/dossier-16.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 17,
+          "kind": "fact",
+          "tag": "1947",
+          "caption": "Taille serrée, jupes longues et très larges, des mètres de tissu : un luxe, alors que la France rationne encore tout.",
+          "bubbles": [
+            {
+              "who": "dior",
+              "text": "Un peu plus de tissu ici. Et là. Et partout.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "in a workshop, Christian Dior (short and round, soft pink face, thinning light brown hair, dove-grey suit) stands almost buried in the fabric mountain, only his head and one arm visible, still pulling more ivory cloth from a roll with a dreamy smile. visual gag: drowning in fabric. medium shot",
+            "cast": [
+              "dior"
+            ],
+            "file": "images/dossier-17.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 18,
+          "kind": "react",
+          "tag": "La rivale",
+          "caption": "Chanel n’aime pas du tout. Sa phrase, restée célèbre : « Dior n’habille pas les femmes, il les tapisse ! »",
+          "bubbles": [],
+          "image": {
+            "prompt": "Christian Dior (short and round, soft pink face, thinning light brown hair, dove-grey suit) alone, frozen, mouth slightly open, slowly sinking down into an upholstered armchair whose flowery fabric is exactly the same as the fabric of his dresses, a tiny light-blue sweat drop on his forehead. close-up",
+            "cast": [
+              "dior"
+            ],
+            "file": "images/dossier-18.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 19,
+          "kind": "chap",
+          "tag": "Chapitre 5 · Un mot protégé",
+          "caption": "Depuis un décret du 23 janvier 1945, « haute couture » est une appellation protégée par la loi en France.",
+          "bubbles": [
+            {
+              "who": "Un marchand",
+              "text": "Bon. Alors j’écris « couture à mi-hauteur ».",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "a lively Paris street market. A skinny market trader with a flat cap and a striped apron on the left stands behind a stall of cheap dresses, rubbing out a sign with his sleeve, looking guilty, while a stern inspector in a grey raincoat with a notebook watches him from the right. medium wide shot",
+            "cast": [],
+            "file": "images/dossier-19.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 20,
+          "kind": "explain",
+          "tag": "Le mécanisme",
+          "title": "Pour avoir le droit de dire « haute couture »",
+          "steps": [
+            "Des ateliers d’au moins 20 salariés en Île-de-France",
+            "Au moins 25 passages par défilé, deux saisons par an, à Paris",
+            "Être au calendrier officiel depuis au moins quatre saisons",
+            "Un label accordé chaque année par le ministre de l’Industrie"
+          ],
+          "joke": "Seules 13 maisons l’ont, dont Chanel et Dior."
+        },
+        {
+          "n": 21,
+          "kind": "fact",
+          "tag": "Janvier et juillet",
+          "caption": "Deux fois par an, en janvier et en juillet, les maisons présentent leurs collections à Paris.",
+          "bubbles": [
+            {
+              "who": "Une première main",
+              "text": "Des semaines de couture pour trente secondes de podium. Ne trébuchez pas.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "seen from behind, backstage at a modern Paris fashion show: a grey-haired seamstress with a pincushion on her wrist and a black smock kneels to fix the hem of a model's long gown at the very last second, just before the model steps out into the bright light of the runway. from behind",
+            "cast": [],
+            "file": "images/dossier-21.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 22,
+          "kind": "explain",
+          "tag": "Et aujourd’hui ?",
+          "title": "Une exception française",
+          "text": "Treize maisons portent aujourd’hui le label, et de grandes marques étrangères viennent défiler à Paris. Les ateliers, d’une quarantaine de personnes au plus, gardent des gestes rares. La haute couture est inscrite à l’inventaire français du patrimoine culturel immatériel, comme un savoir-faire à transmettre."
+        },
+        {
+          "n": 23,
+          "kind": "react",
+          "tag": "Aujourd’hui",
+          "caption": "En résumé : Worth invente le couturier-artiste, Chanel libère le corps, Dior le refleurit, et la loi protège le mot.",
+          "bubbles": [
+            {
+              "who": "marie",
+              "text": "Je peux m’arrêter de tourner, maintenant ?",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "a sleek modern Paris runway with bright lights and a seated audience. In the middle of a line of modern models in minimalist outfits, Marie Vernet (slim, black low bun with ringlets, wide sky-blue crinoline gown) is still spinning on her little round platform from 1858, looking at the reader with a polite but exhausted face. visual gag: the 1858 model on today's runway. high angle",
+            "cast": [
+              "marie"
+            ],
+            "file": "images/dossier-23.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "Le père de la haute couture parisienne était anglais : Charles Frederick Worth, arrivé à Paris en 1846 sans parler français.",
+        "source": "Wikipédia — Charles Frederick Worth"
+      },
+      "story": "Pourquoi Paris est-elle la capitale de la mode ? Tout commence avec un Anglais. En 1846, Charles Frederick Worth, 20 ans, arrive à Paris sans parler français, avec 5 livres en poche. En 1858, il ouvre sa maison au 7, rue de la Paix et change les règles : c’est le couturier qui crée, comme un artiste, et la cliente choisit. Il coud une étiquette à son nom dans ses robes et les fait présenter sur une femme vivante, son épouse Marie Vernet, considérée comme le premier mannequin. Sa cliente la plus célèbre, l’impératrice Eugénie, en fait son couturier attitré.\nAu XXe siècle, Gabrielle Chanel libère le corps : jersey souple, coupes empruntées aux hommes. En octobre 1926, Vogue compare sa petite robe noire à la Ford T. Le noir, couleur du deuil et des domestiques, devient chic.\nLe 12 février 1947, Christian Dior présente sa première collection : taille serrée, jupes immenses, des mètres de tissu alors qu’on rationne encore.\nDepuis un décret du 23 janvier 1945, « haute couture » est une appellation protégée : il faut des ateliers d’au moins 20 salariés, des défilés d’au moins 25 passages à Paris chaque saison, et un label renouvelé chaque année. Treize maisons le portent aujourd’hui.",
+      "sources": [
+        {
+          "title": "Wikipédia — Charles Frederick Worth",
+          "url": "https://en.wikipedia.org/wiki/Charles_Frederick_Worth"
+        },
+        {
+          "title": "Fondation Napoléon — Le couturier Charles Frédéric Worth",
+          "url": "https://www.napoleon.org/magazine/plaisirs-napoleoniens/le-couturier-charles-frederic-worth"
+        },
+        {
+          "title": "Ministère de la Culture — La haute couture, fiche de l’inventaire du patrimoine culturel immatériel",
+          "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-haute-couture"
+        },
+        {
+          "title": "Fédération de la Haute Couture et de la Mode — Notre histoire",
+          "url": "https://fhcm.paris/en/node/1936"
+        },
+        {
+          "title": "Smithsonian Magazine — Why Coco Chanel created the little black dress",
+          "url": "https://www.smithsonianmag.com/smart-news/why-coco-chanel-created-lbd-180965024/"
+        },
+        {
+          "title": "History.com — Christian Dior launches “New Look” fashion designs",
+          "url": "https://www.history.com/this-day-in-history/christian-dior-launches-new-look-fashion-designs"
+        },
+        {
+          "title": "Dior — The New Look",
+          "url": "https://www.dior.com/en_ch/one/the-new-look"
+        }
+      ],
+      "from_stock": "20261127-1512-haute-couture-paris"
+    },
+    {
+      "id": "insolite",
+      "label": "L’Insolite historique",
+      "title": "Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît)",
+      "tagline": "Une véranda vue mer, une ligne rouge sur une carte et un crayon qu’on ne déplace pas",
+      "teaser": "Gérard voulait une véranda face à l’océan. La mairie lui a montré une carte. Il a fait un bateau en papier.",
+      "minutes": 2,
+      "theme": "Géographie",
+      "epoque": "futur",
+      "art": {
+        "subject": "how French seaside towns now must draw maps of where the coastline will be in 30 and 100 years, because the sea is eating the sandy coast, and what that means for houses",
+        "setting": "the small urban-planning office of a French seaside town hall today: a desk covered in folders, a big window onto dunes and the grey Atlantic ocean",
+        "era": "present-day France",
+        "props": {
+          "map": "a huge unrolled paper coastal map in pale blue and beige, with one thick red line and one thick orange line running along the coast, no writing",
+          "plans": "a roll of white architect plans of a glass veranda",
+          "stamp": "a big wooden rubber stamp with a red handle"
+        }
+      },
+      "cast": [
+        {
+          "id": "gerard",
+          "name": "Gérard",
+          "look": "Gérard, a short potbellied man in his seventies, a single tuft of fluffy white hair, sunburnt light-pink-beige skin, a coral-red Hawaiian shirt with white flowers as main colour, khaki shorts, sunglasses pushed up on his forehead, the plans always under his arm",
+          "file": "cast/insolite-gerard.png",
+          "status": "done",
+          "role": "a stubborn retiree who wants a sea-view veranda; in total denial that his dune can move, bargains with the map as if it were a market trader"
+        },
+        {
+          "id": "clemence",
+          "name": "Clémence",
+          "look": "Clémence, a tall and very thin town planner in her forties, a sleek straight black bob, light tan skin, a cobalt-blue blazer as main colour over a white t-shirt, thin silver glasses, a pencil behind her ear",
+          "file": "cast/insolite-clemence.png",
+          "status": "done",
+          "role": "the town hall's overzealous urban planner who adores her maps and her stamp; calm, precise, stamps things a little too enthusiastically"
+        }
+      ],
+      "cover": {
+        "prompt": "a seaside town hall office with a window onto dunes and the ocean: Gérard (short, potbellied, white tuft of hair, coral-red Hawaiian shirt) on the left hugs the plans to his chest, horrified; Clémence (tall, very thin, black bob, cobalt-blue blazer) on the right unrolls the map across the whole desk and taps the red line with her pencil. medium wide shot",
+        "cast": [
+          "gerard",
+          "clemence"
+        ],
+        "file": "images/insolite-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "À la mairie, aujourd’hui",
+          "caption": "Peut-on savoir dès aujourd’hui quelles maisons la mer prendra ? Gérard vient déposer les plans de sa véranda, face à l’océan.",
+          "bubbles": [
+            {
+              "who": "gerard",
+              "text": "Une véranda vue mer. Ma dune est là depuis toujours.",
+              "side": "l"
+            },
+            {
+              "who": "clemence",
+              "text": "Votre dune recule. Et j’ai la carte qui le prouve.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "a small town hall planning office, a big window behind showing dunes and the grey ocean. Gérard (short, potbellied, white tuft of hair, coral-red Hawaiian shirt, sunglasses on forehead) on the left proudly slaps the plans down on the desk; Clémence (tall, very thin, black bob, cobalt-blue blazer, silver glasses) sits on the right behind the desk and slowly slides a rolled map out of a drawer. wide shot",
+            "cast": [
+              "gerard",
+              "clemence"
+            ],
+            "file": "images/insolite-01.webp",
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "Depuis 2021",
+          "caption": "Depuis la loi Climat de 2021, les communes menacées cartographient la côte dans 30 ans et dans 100 ans.",
+          "bubbles": [
+            {
+              "who": "clemence",
+              "text": "La ligne rouge, c’est la mer dans 30 ans. Votre jardin est dedans.",
+              "side": "r"
+            },
+            {
+              "who": "gerard",
+              "text": "Vous pouvez la décaler un peu ? C’est du crayon.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "over Gérard's shoulder: the map spread across the desk, the thick red line running right through a tiny drawn house; Clémence (tall, very thin, black bob, cobalt-blue blazer) on the right leans over it and taps the red line with her pencil; in the foreground Gérard (white tuft of hair, coral-red Hawaiian shirt) secretly reaches for an eraser. over-the-shoulder",
+            "cast": [
+              "gerard",
+              "clemence"
+            ],
+            "file": "images/insolite-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Ce que changent les deux lignes",
+          "steps": [
+            "Entre la mer et la ligne des 30 ans : on ne construit plus rien de neuf",
+            "Entre 30 et 100 ans : on peut construire, mais il faudra démolir quand la mer approchera",
+            "Plus de 370 communes adaptent ainsi leur urbanisme, de la Manche à la Méditerranée"
+          ],
+          "joke": "Une véranda, oui. Démontable, de préférence."
+        },
+        {
+          "n": 4,
+          "kind": "",
+          "tag": "2050",
+          "caption": "Selon le Cerema, organisme public d’expertise, environ 5 200 logements pourraient être atteints par la mer d’ici 2050.",
+          "bubbles": [
+            {
+              "who": "clemence",
+              "text": "Autant de logements qu’une petite ville entière.",
+              "side": "r"
+            },
+            {
+              "who": "gerard",
+              "text": "En 2050, j’aurai 98 ans. On en reparlera.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Clémence (tall, very thin, black bob, cobalt-blue blazer) on the right stands and stacks a tower of folders taller than herself on the desk, one by one; Gérard (short, potbellied, white tuft of hair, coral-red Hawaiian shirt) on the left counts on his fingers with a smug, unbothered smile, eyes half-closed. medium shot",
+            "cast": [
+              "clemence",
+              "gerard"
+            ],
+            "file": "images/insolite-04.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 5,
+          "kind": "photo",
+          "tag": "Le vrai lieu",
+          "title": "La plage de Soulac-sur-Mer, en Gironde",
+          "text": "Sur cette côte sableuse du Médoc, l’une de celles qui reculent le plus vite en France, les tempêtes de l’hiver 2013-2014 ont emporté des pans entiers de dune.",
+          "photo": {
+            "commons": "File:La plage de Soulac-sur-Mer embrumée à l'horizon.jpg",
+            "credit": "Touam (Hervé Agnoux)",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:La_plage_de_Soulac-sur-Mer_embrum%C3%A9e_%C3%A0_l%27horizon.jpg",
+            "file": "images/photo-5-la-plage-de-soulac-sur-mer-embrum-e.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "",
+          "tag": "2100",
+          "caption": "Et si la mer monte d’un mètre d’ici 2100 sans digues entretenues, jusqu’à 450 000 logements seraient touchés.",
+          "bubbles": [
+            {
+              "who": "clemence",
+              "text": "Plus d’un logement français sur cent. C’est le pire des scénarios.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Gérard alone (short, potbellied, white tuft of hair, coral-red Hawaiian shirt, sunglasses on forehead) sits slumped on the office chair, silently folding his veranda plans into a little paper boat, staring blankly at it, shoulders drooping, a light-blue sweat drop. medium close-up",
+            "cast": [
+              "gerard"
+            ],
+            "file": "images/insolite-06.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 7,
+          "kind": "explain",
+          "tag": "Ce qui est sûr, ce qui ne l’est pas",
+          "title": "Une prévision, pas une prophétie",
+          "text": "Sûr : près d’un cinquième des côtes françaises recule déjà. Pas sûr : la vitesse exacte, qui dépend de la montée de la mer, donc du réchauffement, et des digues qu’on entretiendra. Les cartes sont revues régulièrement.",
+          "joke": "La ligne rouge n’est pas gravée. Juste très bien dessinée."
+        },
+        {
+          "n": 8,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "Oui : les communes menacées ont des cartes de la côte à 30 et 100 ans, et y règlent les constructions.",
+          "bubbles": [
+            {
+              "who": "gerard",
+              "text": "Une véranda vue mer. Sur roulettes.",
+              "side": "l"
+            },
+            {
+              "who": "clemence",
+              "text": "Ça, je peux tamponner.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "Clémence (tall, very thin, black bob, cobalt-blue blazer, silver glasses) raises the stamp high above her head with both hands, beaming, about to slam it down on a new sheet of plans showing a small glass veranda on four big wheels, yellow sparkles around her. low angle",
+            "cast": [
+              "clemence"
+            ],
+            "file": "images/insolite-08.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "À Soulac-sur-Mer, l’immeuble Le Signal, bâti en 1967 à environ 200 mètres de l’océan, a été évacué en 2014 puis démoli en 2023 : la mer était à sa porte.",
+        "source": "L’info durable (AFP) — Le Signal, dix ans de bataille autour de l’érosion côtière"
+      },
+      "story": "Une partie des côtes françaises recule : près d’un cinquième du littoral, surtout les côtes sableuses et les falaises tendres, perd du terrain sous l’effet des vagues, des tempêtes et de la montée du niveau de la mer. L’exemple le plus célèbre est l’immeuble Le Signal, à Soulac-sur-Mer, en Gironde : construit en 1967 à environ 200 mètres de l’océan, il a été évacué en 2014, quand la dune s’est effondrée presque à ses pieds, puis démoli en 2023.\nPour ne plus construire là où la mer arrivera, la loi Climat et résilience de 2021 a changé les règles. Les communes inscrites sur une liste officielle, établie par décret en 2022 puis élargie, doivent cartographier deux zones : celle que la mer devrait atteindre d’ici 30 ans, où l’on ne peut plus construire de bâtiment neuf, et celle de 30 à 100 ans, où l’on peut encore construire à condition de démolir quand la côte s’approchera. Plus de 370 communes sont concernées.\nEn avril 2024, le Cerema, l’organisme public d’expertise sur les territoires, a publié des projections nationales : environ un millier de bâtiments pourraient être touchés dès 2028, environ 5 200 logements d’ici 2050, et jusqu’à 450 000 logements en 2100 dans le scénario le plus pessimiste, avec une mer plus haute d’un mètre et des digues qui ne seraient plus entretenues.\nCes chiffres sont des scénarios, pas des certitudes : la vitesse du recul dépendra du réchauffement climatique et des choix d’aménagement, et les cartes seront revues.",
+      "sources": [
+        {
+          "title": "Ministère de la Transition écologique — Érosion côtière : scénarios nationaux et cartographie (avril 2024)",
+          "url": "https://www.ecologie.gouv.fr/erosion-cotiere-christophe-bechu-presente-scenarios-nationaux-et-cartographie-nationales-ainsi"
+        },
+        {
+          "title": "Banque des Territoires — Érosion côtière : les principaux scénarios du Cerema sur la table",
+          "url": "https://www.banquedesterritoires.fr/erosion-cotiere-les-principaux-scenarios-du-cerema-sur-la-table"
+        },
+        {
+          "title": "Batiweb — Érosion littorale : 450 000 logements menacés en France à l’horizon 2100",
+          "url": "https://www.batiweb.com/actualites/prevention/erosion-littorale-450-000-logements-menaces-en-france-a-l-horizon-2100-46536"
+        },
+        {
+          "title": "Weka — Un millier de bâtiments pourraient être touchés par l’érosion côtière en 2028",
+          "url": "https://www.weka.fr/actualite/?p=179162"
+        },
+        {
+          "title": "Weka — Recul du trait de côte : plus de 370 communes adapteront l’urbanisme",
+          "url": "https://www.weka.fr/actualite/?p=211386"
+        },
+        {
+          "title": "Banque des Territoires — Érosion côtière : une liste de 126 communes établie",
+          "url": "https://www.banquedesterritoires.fr/prise-en-compte-de-lerosion-cotiere-dans-les-documents-durbanisme-une-liste-de-126-communes-etablie"
+        },
+        {
+          "title": "L’info durable (AFP) — Le Signal, dix ans de bataille autour de l’érosion côtière",
+          "url": "https://www.linfodurable.fr/le-signal-dix-ans-de-bataille-autour-de-lerosion-cotiere-36724"
+        },
+        {
+          "title": "Service-public.fr — Érosion côtière",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18977"
+        },
+        {
+          "title": "Wikimedia Commons — La plage de Soulac-sur-Mer embrumée à l’horizon",
+          "url": "https://download.osmand.net/wiki/File:La_plage_de_Soulac-sur-Mer_embrum%C3%A9e_%C3%A0_l%27horizon.jpg"
+        }
+      ],
+      "from_stock": "20261127-2042-maison-date-peremption-mer"
+    },
+    {
+      "id": "notice",
+      "label": "La Notice",
+      "title": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole",
+      "tagline": "Des pâtes qui attendent, une casserole de mamie et un aimant en forme de fraise",
+      "teaser": "Bastien attend que ses pâtes cuisent depuis vingt minutes. Sa voisine a la solution : un aimant de frigo. Si si.",
+      "minutes": 2,
+      "theme": "Sciences physiques",
+      "epoque": "present",
+      "art": {
+        "subject": "how an induction hob works: a copper coil under the glass makes a fast-changing magnetic field that creates electric currents inside the iron bottom of the pan, so the pan heats itself, and aluminium pans stay cold",
+        "setting": "a small, freshly moved-into French flat today: a tiny kitchen corner with a black glass induction hob, a few unopened moving boxes on the floor",
+        "era": "present-day France",
+        "props": {
+          "hob": "a flat black glass induction hob with two plain painted circles and no knobs",
+          "oldpot": "a dented old silver aluminium saucepan with a wooden handle",
+          "newpot": "a heavy dark grey cast-iron cooking pot",
+          "magnet": "a small red fridge magnet shaped like a strawberry"
+        }
+      },
+      "cast": [
+        {
+          "id": "bastien",
+          "name": "Bastien",
+          "look": "Bastien, a short and very stocky man in his thirties, spiky dark brown hair, light olive skin, a thick bushy moustache, a bright orange rugby jersey as main colour, navy shorts, a checked dish towel over his shoulder",
+          "file": "cast/notice-bastien.png",
+          "status": "done",
+          "role": "the new tenant who just moved in; in total bad faith, convinced the hob is broken and never his beloved old pot; waves his arms when outraged"
+        },
+        {
+          "id": "ndiaye",
+          "name": "Mme Ndiaye",
+          "look": "Mme Ndiaye, a tall, very upright woman in her sixties, short grey natural hair, dark brown skin, round red-framed glasses, a long teal-green cardigan as main colour over a white blouse, the magnet always in her hand",
+          "file": "cast/notice-ndiaye.png",
+          "status": "done",
+          "role": "the retired physics teacher from the flat next door, came to borrow salt; cannot resist turning anything into a lesson, raises one finger before every explanation"
+        }
+      ],
+      "cover": {
+        "prompt": "a tiny kitchen corner among moving boxes: Bastien (short, very stocky, spiky dark brown hair, bushy moustache, bright orange rugby jersey) on the left glares at the oldpot sitting on the hob, arms spread in outrage; Mme Ndiaye (tall, upright, short grey hair, red round glasses, teal-green cardigan) on the right raises one finger and holds up the magnet like a detective's clue. medium wide shot",
+        "cast": [
+          "bastien",
+          "ndiaye"
+        ],
+        "file": "images/notice-cover.webp",
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
+      },
+      "cases": [
+        {
+          "n": 1,
+          "kind": "chap",
+          "tag": "Le jour du déménagement",
+          "caption": "Pourquoi une plaque à induction boude-t-elle certaines casseroles ? Bastien vient d’emménager, et ses pâtes attendent.",
+          "bubbles": [
+            {
+              "who": "bastien",
+              "text": "Vingt minutes, et l’eau est toujours froide. La plaque est en panne.",
+              "side": "l"
+            },
+            {
+              "who": "ndiaye",
+              "text": "Votre casserole est en aluminium. Pour la plaque, elle n’existe pas.",
+              "side": "r"
+            }
+          ],
+          "image": {
+            "prompt": "a small flat full of moving boxes, a tiny kitchen corner with the hob. Bastien (short, very stocky, spiky dark brown hair, bushy moustache, bright orange rugby jersey) on the left stares down at the oldpot full of still water on the hob, arms spread in outrage; in the open doorway on the right Mme Ndiaye (tall, upright, short grey hair, red round glasses, teal-green cardigan) holds an empty salt cellar and raises one eyebrow. wide shot",
+            "cast": [
+              "bastien",
+              "ndiaye"
+            ],
+            "file": "images/notice-01.webp",
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "",
+          "tag": "Le principe",
+          "caption": "Sous la vitre, une bobine de cuivre crée un champ magnétique qui s’inverse sans cesse, très vite.",
+          "bubbles": [
+            {
+              "who": "ndiaye",
+              "text": "Ce champ ne chauffe pas. Il fait tourner du courant dans le fond de la casserole.",
+              "side": "r"
+            },
+            {
+              "who": "bastien",
+              "text": "Vous mettez la main sur une plaque allumée, là ?",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "in the tiny kitchen: Mme Ndiaye (tall, upright, short grey hair, red round glasses, teal-green cardigan) on the right calmly lays her bare hand flat on the switched-on empty hob, one finger of the other hand raised like a teacher; Bastien (short, very stocky, spiky dark brown hair, bushy moustache, orange rugby jersey) on the left jumps back in horror, clutching his dish towel with both hands, a light-blue sweat drop. medium shot",
+            "cast": [
+              "ndiaye",
+              "bastien"
+            ],
+            "file": "images/notice-02.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 3,
+          "kind": "explain",
+          "tag": "Le mécanisme",
+          "title": "Comment la casserole devient le feu",
+          "steps": [
+            "La bobine reçoit un courant qui change de sens des milliers de fois par seconde",
+            "Elle crée un champ magnétique qui s’inverse au même rythme",
+            "Ce champ fait naître des courants en boucle dans le fond de la casserole",
+            "Le métal freine ces courants et s’échauffe : la chaleur naît dans la casserole"
+          ],
+          "joke": "La plaque ne cuit rien. Elle sous-traite."
+        },
+        {
+          "n": 4,
+          "kind": "",
+          "tag": "Le problème",
+          "caption": "Il faut un fond en fer, magnétique : l’aluminium et le cuivre laissent filer ces courants presque sans chauffer.",
+          "bubbles": [
+            {
+              "who": "ndiaye",
+              "text": "Le test : si l’aimant colle au fond, la casserole chauffera.",
+              "side": "r"
+            },
+            {
+              "who": "bastien",
+              "text": "Il tombe. Ma casserole de mamie est virée ?",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Bastien (short, very stocky, spiky dark brown hair, bushy moustache, orange rugby jersey) on the left holds the oldpot upside down while the magnet slides off its bottom and falls; next to him on the right Mme Ndiaye (tall, upright, short grey hair, red round glasses, teal-green cardigan) shows the newpot, another strawberry magnet firmly stuck under it. Bastien's face falls, mouth open. high angle",
+            "cast": [
+              "bastien",
+              "ndiaye"
+            ],
+            "file": "images/notice-04.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 5,
+          "kind": "photo",
+          "tag": "En vrai",
+          "title": "Léon Foucault, le Français des courants",
+          "text": "Le physicien Léon Foucault (1819-1868), célèbre pour son pendule, a montré en 1855 qu’un disque de cuivre tournant près d’un aimant s’échauffe. Ces courants portent son nom : les courants de Foucault.",
+          "photo": {
+            "commons": "File:Foucault portre crop.jpg",
+            "credit": "Bertall & Cie. Fizped",
+            "license": "Public domain",
+            "license_url": "",
+            "source": "https://commons.wikimedia.org/wiki/File:Foucault_portre_crop.jpg",
+            "file": "images/photo-5-foucault-portre-crop-jpg.webp",
+            "status": "done"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "",
+          "tag": "La surprise",
+          "caption": "La vitre, elle, n’est chauffée que par la casserole posée dessus : allumée à vide, la plaque reste froide.",
+          "bubbles": [
+            {
+              "who": "bastien",
+              "text": "Elle est allumée et elle est froide. Je crois que je l’aime.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Bastien alone (short, very stocky, spiky dark brown hair, bushy moustache, bright orange rugby jersey) kneels by the counter and rests his cheek tenderly on the switched-on empty hob, eyes closed, hugging it with both arms like a pillow, small red hearts above his head. medium close-up",
+            "cast": [
+              "bastien"
+            ],
+            "file": "images/notice-06.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        },
+        {
+          "n": 7,
+          "kind": "explain",
+          "tag": "Pour mieux comprendre",
+          "title": "Pourquoi l’eau bout plus vite qu’au gaz",
+          "text": "Au gaz, une bonne partie de la chaleur de la flamme passe à côté de la casserole et part dans l’air de la cuisine. Avec l’induction, la chaleur naît directement dans le fond de la casserole : presque toute l’énergie sert à cuire.",
+          "joke": "Votre cuisine a moins chaud. Vous aussi."
+        },
+        {
+          "n": 8,
+          "kind": "",
+          "tag": "En résumé",
+          "caption": "L’induction chauffe la casserole de l’intérieur, par magnétisme : sans fer dans le fond, rien ne se passe.",
+          "bubbles": [
+            {
+              "who": "bastien",
+              "text": "Mamie, ta casserole a trouvé un nouveau poste : pot de fleurs.",
+              "side": "l"
+            }
+          ],
+          "image": {
+            "prompt": "Bastien alone (short, very stocky, spiky dark brown hair, bushy moustache, bright orange rugby jersey) proudly holds up the oldpot, now planted with a small green basil plant, next to the newpot steaming on the hob behind him, a dish towel over his shoulder and yellow sparkles around his grin. close-up",
+            "cast": [
+              "bastien"
+            ],
+            "file": "images/notice-08.webp",
+            "status": "done",
+            "attempts": 1
+          }
+        }
+      ],
+      "final": {
+        "text": "Les courants qui chauffent votre casserole portent le nom de Léon Foucault, l’homme du pendule, qui les a étudiés en 1855.",
+        "source": "National MagLab — Foucault’s Disk"
+      },
+      "story": "Une plaque à induction ne produit pas de chaleur elle-même. Sous sa vitre en vitrocéramique se trouve une bobine de fil de cuivre parcourue par un courant alternatif, qui change de sens des dizaines de milliers de fois par seconde. Cette bobine crée un champ magnétique qui s’inverse au même rythme.\nQuand on pose dessus une casserole à fond en fer ou en acier magnétique, ce champ fait naître dans le métal des courants électriques qui tournent en boucle : les courants de Foucault. Le métal résiste au passage de ces courants et s’échauffe, un peu comme le fil d’un grille-pain. Dans un métal magnétique s’ajoute un second effet, l’aimantation qui s’inverse sans cesse et dégage elle aussi de la chaleur. La chaleur naît donc directement dans le fond de la casserole.\nC’est pour cela qu’une casserole en aluminium, en cuivre ou en verre ne chauffe pas sur une plaque ordinaire : ces matériaux ne sont pas magnétiques et conduisent trop bien le courant pour s’échauffer. Le test le plus simple : si un aimant colle au fond, la casserole convient. La vitre, elle, n’est chauffée que par le contact de la casserole brûlante ; allumée à vide, la plaque reste froide, et elle se coupe d’ailleurs automatiquement.\nComme la chaleur ne se perd presque pas dans l’air de la cuisine, l’induction chauffe plus vite et gaspille moins d’énergie que le gaz. Les courants portent le nom du physicien français Léon Foucault, l’homme du célèbre pendule, qui a montré en 1855 qu’un disque de cuivre tournant entre les pôles d’un aimant s’échauffe.",
+      "sources": [
+        {
+          "title": "Wikipedia — Induction cooking",
+          "url": "https://wikipedia.com/wiki/Induction_hob"
+        },
+        {
+          "title": "HowStuffWorks — How Induction Cooktops Work",
+          "url": "https://home.howstuffworks.com/induction-cooktops3.htm"
+        },
+        {
+          "title": "PBS Nova — How do induction stoves work?",
+          "url": "https://www.pbs.org/wgbh/nova/article/how-induction-stoves-work/"
+        },
+        {
+          "title": "Que Choisir — Plaques de cuisson à induction : conseils",
+          "url": "https://www.quechoisir.org/conseils-plaques-de-cuisson-a-induction-conseils-n2113/"
+        },
+        {
+          "title": "National MagLab — Foucault’s Disk",
+          "url": "https://nationalmaglab.org/magnet-academy/watch-play/interactive-tutorials/foucault-s-disk/"
+        },
+        {
+          "title": "Techno-Science — Léon Foucault",
+          "url": "https://www.techno-science.net/fr/definitions/leon-foucault"
+        },
+        {
+          "title": "Wikimedia Commons — Foucault portre crop",
+          "url": "https://en.wikipedia.com/wiki/File:Foucault_portre_crop.jpg"
+        }
+      ],
+      "from_stock": "20261127-2040-induction-casserole-mamie"
+    },
     {
       "id": "quiz",
       "kind": "plusmoins",
@@ -17,26 +1106,83 @@
           "pick": "max",
           "hint": "On compare la vitesse de pointe de chacun, en km/h.",
           "items": [
-            { "name": "Usain Bolt en plein sprint", "value": 44, "label": "44 km/h", "explain": "Mesuré au laser en 2011 : 43,99 km/h en pointe, à 67 m de l’arrivée." },
-            { "name": "Un vélo électrique (moteur)", "value": 25, "label": "25 km/h", "explain": "Au-delà de 25 km/h, le moteur se coupe : la norme l’impose. Bolt le doublerait." },
-            { "name": "Un guépard", "value": 110, "label": "plus de 110 km/h", "explain": "Le plus rapide des animaux terrestres, mais seulement quelques secondes." },
-            { "name": "Un faucon pèlerin en piqué", "value": 389, "label": "389 km/h", "explain": "Record mesuré en piqué. Il vit aussi en France, sur les falaises et les cathédrales." },
-            { "name": "Un TGV en service", "value": 320, "label": "320 km/h", "explain": "Sa vitesse maximale sur ligne à grande vitesse. Le faucon le double sans billet." },
-            { "name": "Un Rafale", "value": 2000, "label": "Mach 1,8, environ 2 000 km/h", "explain": "Près de deux fois la vitesse du son, en altitude." },
-            { "name": "La Station spatiale internationale", "value": 28800, "label": "28 800 km/h", "explain": "Un tour de la Terre en 92 minutes, à 400 km d’altitude." }
+            {
+              "name": "Usain Bolt en plein sprint",
+              "value": 44,
+              "label": "44 km/h",
+              "explain": "Mesuré au laser en 2011 : 43,99 km/h en pointe, à 67 m de l’arrivée."
+            },
+            {
+              "name": "Un vélo électrique (moteur)",
+              "value": 25,
+              "label": "25 km/h",
+              "explain": "Au-delà de 25 km/h, le moteur se coupe : la norme l’impose. Bolt le doublerait."
+            },
+            {
+              "name": "Un guépard",
+              "value": 110,
+              "label": "plus de 110 km/h",
+              "explain": "Le plus rapide des animaux terrestres, mais seulement quelques secondes."
+            },
+            {
+              "name": "Un faucon pèlerin en piqué",
+              "value": 389,
+              "label": "389 km/h",
+              "explain": "Record mesuré en piqué. Il vit aussi en France, sur les falaises et les cathédrales."
+            },
+            {
+              "name": "Un TGV en service",
+              "value": 320,
+              "label": "320 km/h",
+              "explain": "Sa vitesse maximale sur ligne à grande vitesse. Le faucon le double sans billet."
+            },
+            {
+              "name": "Un Rafale",
+              "value": 2000,
+              "label": "Mach 1,8, environ 2 000 km/h",
+              "explain": "Près de deux fois la vitesse du son, en altitude."
+            },
+            {
+              "name": "La Station spatiale internationale",
+              "value": 28800,
+              "label": "28 800 km/h",
+              "explain": "Un tour de la Terre en 92 minutes, à 400 km d’altitude."
+            }
           ],
           "explain": "Pièges : le faucon pèlerin en piqué dépasse le TGV, et Usain Bolt court plus vite que le moteur d’un vélo électrique. Le TGV a déjà roulé à 574,8 km/h, mais en essai, en 2007.",
-          "source": { "title": "Futura — Quels sont les animaux les plus rapides du monde ?", "url": "https://www.futura-sciences.com/planete/questions-reponses/zoologie-sont-animaux-plus-rapides-monde-6000/" }
+          "source": {
+            "title": "Futura — Quels sont les animaux les plus rapides du monde ?",
+            "url": "https://www.futura-sciences.com/planete/questions-reponses/zoologie-sont-animaux-plus-rapides-monde-6000/"
+          }
         }
       ],
       "sources": [
-        { "title": "Futura — Quels sont les animaux les plus rapides du monde ?", "url": "https://www.futura-sciences.com/planete/questions-reponses/zoologie-sont-animaux-plus-rapides-monde-6000/" },
-        { "title": "Britannica — How fast is the world’s fastest human?", "url": "https://www.britannica.com/story/how-fast-is-the-worlds-fastest-human" },
-        { "title": "Cleanrider — Pourquoi les vélos électriques sont bridés à 25 km/h ?", "url": "https://www.cleanrider.com/actus/pourquoi-les-velos-electriques-sont-brides-a-25-km-h/" },
-        { "title": "SNCF Connect — Les trains les plus rapides", "url": "https://www.sncf-connect.com/article/trains-les-plus-rapides" },
-        { "title": "Techno-Science — Dassault Rafale", "url": "https://www.techno-science.net/fr/definitions/dassault-rafale" },
-        { "title": "ESA — Where is the International Space Station?", "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station" }
+        {
+          "title": "Futura — Quels sont les animaux les plus rapides du monde ?",
+          "url": "https://www.futura-sciences.com/planete/questions-reponses/zoologie-sont-animaux-plus-rapides-monde-6000/"
+        },
+        {
+          "title": "Britannica — How fast is the world’s fastest human?",
+          "url": "https://www.britannica.com/story/how-fast-is-the-worlds-fastest-human"
+        },
+        {
+          "title": "Cleanrider — Pourquoi les vélos électriques sont bridés à 25 km/h ?",
+          "url": "https://www.cleanrider.com/actus/pourquoi-les-velos-electriques-sont-brides-a-25-km-h/"
+        },
+        {
+          "title": "SNCF Connect — Les trains les plus rapides",
+          "url": "https://www.sncf-connect.com/article/trains-les-plus-rapides"
+        },
+        {
+          "title": "Techno-Science — Dassault Rafale",
+          "url": "https://www.techno-science.net/fr/definitions/dassault-rafale"
+        },
+        {
+          "title": "ESA — Where is the International Space Station?",
+          "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Where_is_the_International_Space_Station"
+        }
       ]
     }
-  ]
+  ],
+  "published_at": "2026-12-05T08:52:55.951506+01:00"
 }

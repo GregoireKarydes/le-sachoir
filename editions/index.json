@@ -1,6 +1,60 @@
 {
- "updated_at": "2026-12-05T03:29:56.465256+01:00",
+ "updated_at": "2026-12-05T08:52:55.951506+01:00",
  "editions": [
+  {
+   "date": "2026-12-05",
+   "demo": false,
+   "formats": [
+    {
+     "id": "dossier",
+     "label": "Le Grand Dossier",
+     "title": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)",
+     "kind": "",
+     "url": "histoires/2026-12-05-haute-couture-comment-un-anglais-a-fait-de-paris-la-capitale/",
+     "theme": "Mode et luxe",
+     "minutes": 5,
+     "tagline": "De la rue de la Paix en 1858 au label protégé par la loi : Worth, Chanel et Dior, ou comment Paris a appris au monde à s’habiller",
+     "cases": 23,
+     "cover": "images/dossier-cover.webp"
+    },
+    {
+     "id": "insolite",
+     "label": "L’Insolite historique",
+     "title": "Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît)",
+     "kind": "",
+     "url": "histoires/2026-12-05-votre-maison-au-bord-de-la-mer-a-peut-etre-une-date-de-peremption/",
+     "theme": "Géographie",
+     "minutes": 2,
+     "tagline": "Une véranda vue mer, une ligne rouge sur une carte et un crayon qu’on ne déplace pas",
+     "cases": 8,
+     "cover": "images/insolite-cover.webp"
+    },
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "title": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole",
+     "kind": "",
+     "url": "histoires/2026-12-05-la-plaque-a-induction-ne-chauffe-rien-elle-fait-travailler-votre/",
+     "theme": "Sciences physiques",
+     "minutes": 2,
+     "tagline": "Des pâtes qui attendent, une casserole de mamie et un aimant en forme de fraise",
+     "cases": 8,
+     "cover": "images/notice-cover.webp"
+    },
+    {
+     "id": "quiz",
+     "label": "Plus ou moins",
+     "title": "Sept bolides, un seul compteur, zéro radar",
+     "kind": "plusmoins",
+     "url": "",
+     "theme": "",
+     "minutes": 1,
+     "tagline": "",
+     "cases": 0,
+     "cover": null
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "demo": false,

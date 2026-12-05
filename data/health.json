@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T03:29:56.465256+01:00",
+ "updated_at": "2026-12-05T08:52:55.951506+01:00",
  "today": "2026-12-05",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -12,20 +12,31 @@
    "date": "2026-12-05",
    "status": "draft",
    "formats": {
+    "dossier": "prêt",
+    "insolite": "prêt",
+    "notice": "prêt",
     "quiz": "prêt"
    }
   }
  ],
- "stock_moves": [],
+ "stock_moves": [
+  "2026-12-05/insolite : « Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît) » prise dans la file (20261127-2042-maison-date-peremption-mer)",
+  "2026-12-05/notice : « La plaque à induction ne chauffe rien : elle fait travailler votre casserole » prise dans la file (20261127-2040-induction-casserole-mamie)",
+  "2026-12-05/dossier : « Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français) » prise dans la file (20261127-1512-haute-couture-paris)"
+ ],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
   "2026-11-06|insolite",
   "2026-11-07|cultureg"
  ],
- "today_published": false,
- "today_stories": [],
- "last_published": "2026-12-04",
+ "today_published": true,
+ "today_stories": [
+  "dossier",
+  "insolite",
+  "notice"
+ ],
+ "last_published": "2026-12-05",
  "stock": {
   "cultureg": {
    "ready": 0,
@@ -37,21 +48,21 @@
    "next_redo": 0
   },
   "insolite": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 0,
    "blocked": 1,
    "images_left": 0,
    "focus": null,
-   "next": "20261127-2042-maison-date-peremption-mer",
+   "next": null,
    "next_redo": 0
   },
   "notice": {
-   "ready": 2,
+   "ready": 1,
    "waiting": 0,
    "blocked": 0,
    "images_left": 0,
    "focus": null,
-   "next": "20261127-2040-induction-casserole-mamie",
+   "next": "20261127-2043-eolienne-vole-sur-place",
    "next_redo": 0
   },
   "origine": {
@@ -64,12 +75,12 @@
    "next_redo": 0
   },
   "dossier": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 0,
    "blocked": 1,
    "images_left": 0,
    "focus": null,
-   "next": "20261127-1512-haute-couture-paris",
+   "next": null,
    "next_redo": 0
   }
  },
@@ -95,7 +106,7 @@
  },
  "rss": {
   "collected_at": "2026-12-05T00:55:47.253879+01:00",
-  "age_hours": 2.6,
+  "age_hours": 8.0,
   "feeds": {
    "Google Actualités": 32,
    "franceinfo": 28,
