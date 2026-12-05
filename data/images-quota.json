@@ -1,11 +1,10 @@
 {
- "day": "2026-12-04",
- "count": 36,
- "neurons": 6360,
+ "day": "2026-12-05",
+ "count": 26,
+ "neurons": 4480,
  "exhausted": false,
  "by_kind": {
-  "cast": 7,
-  "case": 28,
-  "cover": 1
+  "case": 20,
+  "cast": 6
  }
 }

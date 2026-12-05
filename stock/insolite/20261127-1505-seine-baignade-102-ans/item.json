@@ -144,9 +144,9 @@
               "karim"
             ],
             "file": "images/insolite-04.webp",
-            "status": "pending",
-            "attempts": 2,
-            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (57b78863-1d56-46e1-b70b-25a53666b129)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
+            "status": "failed",
+            "attempts": 3,
+            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (ae7fd6b8-dd86-4aa9-98f5-5f3a1c58be19)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
           }
         },
         {
@@ -248,5 +248,6 @@
         }
       ]
     }
-  ]
+  ],
+  "blocked": "image en échec après plusieurs essais : simplifier son prompt et remettre attempts à 0"
 }

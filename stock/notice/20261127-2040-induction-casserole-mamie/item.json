@@ -27,7 +27,7 @@
           "name": "Bastien",
           "look": "Bastien, a short and very stocky man in his thirties, spiky dark brown hair, light olive skin, a thick bushy moustache, a bright orange rugby jersey as main colour, navy shorts, a checked dish towel over his shoulder",
           "file": "cast/notice-bastien.png",
-          "status": "pending",
+          "status": "done",
           "role": "the new tenant who just moved in; in total bad faith, convinced the hob is broken and never his beloved old pot; waves his arms when outraged"
         },
         {
@@ -35,7 +35,7 @@
           "name": "Mme Ndiaye",
           "look": "Mme Ndiaye, a tall, very upright woman in her sixties, short grey natural hair, dark brown skin, round red-framed glasses, a long teal-green cardigan as main colour over a white blouse, the magnet always in her hand",
           "file": "cast/notice-ndiaye.png",
-          "status": "pending",
+          "status": "done",
           "role": "the retired physics teacher from the flat next door, came to borrow salt; cannot resist turning anything into a lesson, raises one finger before every explanation"
         }
       ],
@@ -46,8 +46,9 @@
           "ndiaye"
         ],
         "file": "images/notice-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -74,8 +75,9 @@
               "ndiaye"
             ],
             "file": "images/notice-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -102,8 +104,8 @@
               "bastien"
             ],
             "file": "images/notice-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -143,8 +145,8 @@
               "ndiaye"
             ],
             "file": "images/notice-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -181,8 +183,8 @@
               "bastien"
             ],
             "file": "images/notice-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -211,8 +213,8 @@
               "bastien"
             ],
             "file": "images/notice-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

@@ -26,7 +26,7 @@
           "name": "Gérard",
           "look": "Gérard, a short potbellied man in his seventies, a single tuft of fluffy white hair, sunburnt light-pink-beige skin, a coral-red Hawaiian shirt with white flowers as main colour, khaki shorts, sunglasses pushed up on his forehead, the plans always under his arm",
           "file": "cast/insolite-gerard.png",
-          "status": "pending",
+          "status": "done",
           "role": "a stubborn retiree who wants a sea-view veranda; in total denial that his dune can move, bargains with the map as if it were a market trader"
         },
         {
@@ -34,7 +34,7 @@
           "name": "Clémence",
           "look": "Clémence, a tall and very thin town planner in her forties, a sleek straight black bob, light tan skin, a cobalt-blue blazer as main colour over a white t-shirt, thin silver glasses, a pencil behind her ear",
           "file": "cast/insolite-clemence.png",
-          "status": "pending",
+          "status": "done",
           "role": "the town hall's overzealous urban planner who adores her maps and her stamp; calm, precise, stamps things a little too enthusiastically"
         }
       ],
@@ -45,8 +45,9 @@
           "clemence"
         ],
         "file": "images/insolite-cover.webp",
-        "status": "pending",
-        "attempts": 0
+        "status": "done",
+        "attempts": 1,
+        "via": "premium"
       },
       "cases": [
         {
@@ -73,8 +74,9 @@
               "clemence"
             ],
             "file": "images/insolite-01.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1,
+            "via": "premium"
           }
         },
         {
@@ -101,8 +103,8 @@
               "clemence"
             ],
             "file": "images/insolite-02.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -141,8 +143,8 @@
               "gerard"
             ],
             "file": "images/insolite-04.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -179,8 +181,8 @@
               "gerard"
             ],
             "file": "images/insolite-06.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -214,8 +216,8 @@
               "clemence"
             ],
             "file": "images/insolite-08.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],

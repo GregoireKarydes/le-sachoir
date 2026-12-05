@@ -134,9 +134,8 @@
               "worth"
             ],
             "file": "images/dossier-03.webp",
-            "status": "pending",
-            "attempts": 1,
-            "error": "HTTP 400 : {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (2720e17d-74e2-4baa-93eb-ec243df28c7d)\",\"code\":3030}],\"success\":false,\"result\":{},\"messages\":[]}"
+            "status": "done",
+            "attempts": 2
           }
         },
         {
@@ -448,8 +447,8 @@
               "dior"
             ],
             "file": "images/dossier-18.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -468,8 +467,8 @@
             "prompt": "a lively Paris street market. A skinny market trader with a flat cap and a striped apron on the left stands behind a stall of cheap dresses, rubbing out a sign with his sleeve, looking guilty, while a stern inspector in a grey raincoat with a notebook watches him from the right. medium wide shot",
             "cast": [],
             "file": "images/dossier-19.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -501,8 +500,8 @@
             "prompt": "seen from behind, backstage at a modern Paris fashion show: a grey-haired seamstress with a pincushion on her wrist and a black smock kneels to fix the hem of a model's long gown at the very last second, just before the model steps out into the bright light of the runway. from behind",
             "cast": [],
             "file": "images/dossier-21.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         },
         {
@@ -530,8 +529,8 @@
               "marie"
             ],
             "file": "images/dossier-23.webp",
-            "status": "pending",
-            "attempts": 0
+            "status": "done",
+            "attempts": 1
           }
         }
       ],
