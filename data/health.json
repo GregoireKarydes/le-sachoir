@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:52:55.951506+01:00",
+ "updated_at": "2026-12-05T12:44:33.530575+01:00",
  "today": "2026-12-05",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -10,7 +10,7 @@
  "days": [
   {
    "date": "2026-12-05",
-   "status": "draft",
+   "status": "published",
    "formats": {
     "dossier": "prêt",
     "insolite": "prêt",
@@ -19,11 +19,7 @@
    }
   }
  ],
- "stock_moves": [
-  "2026-12-05/insolite : « Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît) » prise dans la file (20261127-2042-maison-date-peremption-mer)",
-  "2026-12-05/notice : « La plaque à induction ne chauffe rien : elle fait travailler votre casserole » prise dans la file (20261127-2040-induction-casserole-mamie)",
-  "2026-12-05/dossier : « Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français) » prise dans la file (20261127-1512-haute-couture-paris)"
- ],
+ "stock_moves": [],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -106,7 +102,7 @@
  },
  "rss": {
   "collected_at": "2026-12-05T00:55:47.253879+01:00",
-  "age_hours": 8.0,
+  "age_hours": 11.8,
   "feeds": {
    "Google Actualités": 32,
    "franceinfo": 28,
