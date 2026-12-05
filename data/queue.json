@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T20:02+01:00",
+ "updated_at": "2026-12-05T03:29+01:00",
  "stock": {
   "cultureg": [
    {
@@ -25,7 +25,7 @@
     "path": "stock/insolite/20261127-1505-seine-baignade-102-ans",
     "name": "20261127-1505-seine-baignade-102-ans",
     "added": "20261127-1505",
-    "status": "waiting",
+    "status": "blocked",
     "next": false,
     "title": "Se baigner dans la Seine : 102 ans d’interdiction, un plongeon",
     "theme": "Écologie et climat",
@@ -35,22 +35,22 @@
     "photos": 1,
     "images_done": 5,
     "images_total": 6,
-    "failed": 0,
+    "failed": 1,
     "redo": 0
    },
    {
     "path": "stock/insolite/20261127-2042-maison-date-peremption-mer",
     "name": "20261127-2042-maison-date-peremption-mer",
     "added": "20261127-2042",
-    "status": "waiting",
-    "next": false,
+    "status": "ready",
+    "next": true,
     "title": "Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît)",
     "theme": "Géographie",
     "tagline": "Une véranda vue mer, une ligne rouge sur une carte et un crayon qu’on ne déplace pas",
     "minutes": 1,
     "cases": 8,
     "photos": 1,
-    "images_done": 0,
+    "images_done": 6,
     "images_total": 6,
     "failed": 0,
     "redo": 0
@@ -61,15 +61,15 @@
     "path": "stock/notice/20261127-2040-induction-casserole-mamie",
     "name": "20261127-2040-induction-casserole-mamie",
     "added": "20261127-2040",
-    "status": "waiting",
-    "next": false,
+    "status": "ready",
+    "next": true,
     "title": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole",
     "theme": "Sciences physiques",
     "tagline": "Des pâtes qui attendent, une casserole de mamie et un aimant en forme de fraise",
     "minutes": 2,
     "cases": 8,
     "photos": 1,
-    "images_done": 0,
+    "images_done": 6,
     "images_total": 6,
     "failed": 0,
     "redo": 0
@@ -78,7 +78,7 @@
     "path": "stock/notice/20261127-2043-eolienne-vole-sur-place",
     "name": "20261127-2043-eolienne-vole-sur-place",
     "added": "20261127-2043",
-    "status": "waiting",
+    "status": "ready",
     "next": false,
     "title": "L’éolienne ne se fait pas pousser par le vent : elle vole sur place, en rond",
     "theme": "Écologie et climat",
@@ -86,7 +86,7 @@
     "minutes": 2,
     "cases": 8,
     "photos": 1,
-    "images_done": 0,
+    "images_done": 6,
     "images_total": 6,
     "failed": 0,
     "redo": 0
@@ -115,15 +115,15 @@
     "path": "stock/dossier/20261127-1512-haute-couture-paris",
     "name": "20261127-1512-haute-couture-paris",
     "added": "20261127-1512",
-    "status": "waiting",
-    "next": false,
+    "status": "ready",
+    "next": true,
     "title": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)",
     "theme": "Mode et luxe",
     "tagline": "De la rue de la Paix en 1858 au label protégé par la loi : Worth, Chanel et Dior, ou comment Paris a appris au monde à s’habiller",
     "minutes": 4,
     "cases": 23,
     "photos": 2,
-    "images_done": 14,
+    "images_done": 19,
     "images_total": 19,
     "failed": 0,
     "redo": 0
@@ -131,51 +131,6 @@
   ]
  },
  "editions": [
-  {
-   "date": "2026-12-04",
-   "path": "editions/2026-12-04",
-   "status": "published",
-   "newsletter": false,
-   "formats": [
-    {
-     "id": "cultureg",
-     "label": "La Pilule de Culture G",
-     "kind": "",
-     "title": "Le Parlement européen fait ses valises tous les mois (et c’est écrit dans les traités)",
-     "theme": "Géopolitique",
-     "tagline": "Une assistante qui étiquette tout, un déménageur qui commence à connaître l’autoroute",
-     "minutes": 2,
-     "cases": 8,
-     "photos": 1,
-     "images_done": 7,
-     "images_total": 7,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "notice",
-     "label": "La Notice",
-     "kind": "",
-     "title": "Votre écran tactile ne sent pas votre doigt : il sent votre électricité",
-     "theme": "Informatique et numérique",
-     "tagline": "Des moufles, un petit-fils qui appelle et une grille invisible sous la vitre",
-     "minutes": 2,
-     "cases": 8,
-     "photos": 1,
-     "images_done": 6,
-     "images_total": 6,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "quiz",
-     "label": "Le Dico menteur",
-     "kind": "dico",
-     "title": "Deux mots d’hier, deux mots de maintenant, douze bobards",
-     "questions": 4
-    }
-   ]
-  },
   {
    "date": "2026-12-05",
    "path": "editions/2026-12-05",
