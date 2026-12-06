@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T08:40:16.358530+01:00",
+ "updated_at": "2026-12-06T12:42:04.348003+01:00",
  "today": "2026-12-06",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -10,15 +10,13 @@
  "days": [
   {
    "date": "2026-12-06",
-   "status": "draft",
+   "status": "published",
    "formats": {
     "notice": "prêt"
    }
   }
  ],
- "stock_moves": [
-  "2026-12-06/notice : « L’éolienne ne se fait pas pousser par le vent : elle vole sur place, en rond » prise dans la file (20261127-2043-eolienne-vole-sur-place)"
- ],
+ "stock_moves": [],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
@@ -95,7 +93,7 @@
  },
  "rss": {
   "collected_at": "2026-12-06T00:15:37.813353+01:00",
-  "age_hours": 8.4,
+  "age_hours": 12.4,
   "feeds": {
    "Google Actualités": 32,
    "franceinfo": 30,
