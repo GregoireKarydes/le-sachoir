@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T01:00:34.143818+01:00",
+ "updated_at": "2026-12-06T08:40:16.358530+01:00",
  "today": "2026-12-06",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -7,17 +7,29 @@
   "file dossier : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
  ],
- "days": [],
- "stock_moves": [],
+ "days": [
+  {
+   "date": "2026-12-06",
+   "status": "draft",
+   "formats": {
+    "notice": "prêt"
+   }
+  }
+ ],
+ "stock_moves": [
+  "2026-12-06/notice : « L’éolienne ne se fait pas pousser par le vent : elle vole sur place, en rond » prise dans la file (20261127-2043-eolienne-vole-sur-place)"
+ ],
  "paywall": true,
  "hidden": [
   "2026-11-06|cultureg",
   "2026-11-06|insolite",
   "2026-11-07|cultureg"
  ],
- "today_published": false,
- "today_stories": [],
- "last_published": "2026-12-05",
+ "today_published": true,
+ "today_stories": [
+  "notice"
+ ],
+ "last_published": "2026-12-06",
  "stock": {
   "cultureg": {
    "ready": 0,
@@ -38,12 +50,12 @@
    "next_redo": 0
   },
   "notice": {
-   "ready": 1,
+   "ready": 0,
    "waiting": 0,
    "blocked": 0,
    "images_left": 0,
    "focus": null,
-   "next": "20261127-2043-eolienne-vole-sur-place",
+   "next": null,
    "next_redo": 0
   },
   "origine": {
@@ -69,14 +81,10 @@
  "days_ahead_written": 0,
  "quiz_days_ahead": 0,
  "quota": {
-  "day": "2026-12-05",
-  "count": 26,
-  "neurons": 4480,
-  "exhausted": false,
-  "by_kind": {
-   "case": 20,
-   "cast": 6
-  }
+  "day": "2026-12-06",
+  "count": 0,
+  "neurons": 0,
+  "exhausted": false
  },
  "fal": {
   "month": "2026-12",
@@ -87,7 +95,7 @@
  },
  "rss": {
   "collected_at": "2026-12-06T00:15:37.813353+01:00",
-  "age_hours": 0.7,
+  "age_hours": 8.4,
   "feeds": {
    "Google Actualités": 32,
    "franceinfo": 30,

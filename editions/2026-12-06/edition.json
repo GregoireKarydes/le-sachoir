@@ -1,5 +1,6 @@
 {
-  "added": "20261127-2043",
+  "date": "2026-12-06",
+  "status": "published",
   "formats": [
     {
       "id": "notice",
@@ -254,7 +255,9 @@
           "title": "Wikimedia Commons — SaintNazaireWindFarm",
           "url": "https://wikipedia.com/wiki/File:SaintNazaireWindFarm.jpg"
         }
-      ]
+      ],
+      "from_stock": "20261127-2043-eolienne-vole-sur-place"
     }
-  ]
+  ],
+  "published_at": "2026-12-06T08:40:16.358530+01:00"
 }

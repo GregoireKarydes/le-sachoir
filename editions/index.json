@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-06T01:00:34.143818+01:00",
+ "updated_at": "2026-12-06T08:40:16.358530+01:00",
  "editions": [
+  {
+   "date": "2026-12-06",
+   "demo": false,
+   "formats": [
+    {
+     "id": "notice",
+     "label": "La Notice",
+     "title": "L’éolienne ne se fait pas pousser par le vent : elle vole sur place, en rond",
+     "kind": "",
+     "url": "histoires/2026-12-06-l-eolienne-ne-se-fait-pas-pousser-par-le-vent-elle-vole-sur-place/",
+     "theme": "Écologie et climat",
+     "minutes": 2,
+     "tagline": "Un jour de tempête, une éolienne immobile et une casquette qui, elle, n’a pas de frein",
+     "cases": 8,
+     "cover": "images/notice-cover.webp"
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "demo": false,
