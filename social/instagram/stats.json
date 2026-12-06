@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T11:45:11+00:00",
+ "updated_at": "2026-12-06T11:42:47+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -278,13 +278,13 @@
     "engagementRate": 3.11,
     "views": 225,
     "shares": 0,
-    "reach": 224,
+    "reach": 225,
     "totalTimeWatched": 43.83,
-    "averageTimeWatched": 10.56
+    "averageTimeWatched": 10.52
    },
    "interactions": 7,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0312,
+   "engagement_rate": 0.0311,
    "outlier": 0.95
   },
   {
@@ -342,13 +342,13 @@
     "engagementRate": 1.74,
     "views": 230,
     "shares": 0,
-    "reach": 228,
-    "totalTimeWatched": 25.58,
-    "averageTimeWatched": 6.24
+    "reach": 230,
+    "totalTimeWatched": 25.62,
+    "averageTimeWatched": 6.2
    },
    "interactions": 4,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0175,
+   "engagement_rate": 0.0174,
    "outlier": 0.97
   },
   {
@@ -723,17 +723,17 @@
    "metrics": {
     "reactions": 31,
     "comments": 0,
-    "engagementRate": 9.66,
-    "views": 321,
+    "engagementRate": 9.57,
+    "views": 324,
     "shares": 0,
     "reach": 303,
-    "totalTimeWatched": 60.32,
-    "averageTimeWatched": 10.64
+    "totalTimeWatched": 60.77,
+    "averageTimeWatched": 10.63
    },
    "interactions": 31,
    "shares_per_reach": 0.0,
    "engagement_rate": 0.1023,
-   "outlier": 1.36
+   "outlier": 1.37
   },
   {
    "post": "2026-11-21-sitcom-origine",
@@ -979,16 +979,16 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 7.77,
-    "views": 283,
+    "engagementRate": 7.75,
+    "views": 284,
     "shares": 1,
-    "reach": 262,
-    "totalTimeWatched": 58.02,
-    "averageTimeWatched": 11.45
+    "reach": 264,
+    "totalTimeWatched": 58.07,
+    "averageTimeWatched": 11.39
    },
    "interactions": 22,
    "shares_per_reach": 0.0038,
-   "engagement_rate": 0.084,
+   "engagement_rate": 0.0833,
    "outlier": 1.2
   },
   {
@@ -1046,13 +1046,13 @@
     "engagementRate": 8.97,
     "views": 234,
     "shares": 0,
-    "reach": 224,
-    "totalTimeWatched": 48.32,
-    "averageTimeWatched": 11.64
+    "reach": 225,
+    "totalTimeWatched": 48.38,
+    "averageTimeWatched": 11.61
    },
    "interactions": 21,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0938,
+   "engagement_rate": 0.0933,
    "outlier": 0.99
   },
   {
@@ -1173,13 +1173,13 @@
     "engagementRate": 8.88,
     "views": 214,
     "shares": 0,
-    "reach": 210,
+    "reach": 211,
     "totalTimeWatched": 44.63,
-    "averageTimeWatched": 11.59
+    "averageTimeWatched": 11.54
    },
    "interactions": 19,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0905,
+   "engagement_rate": 0.09,
    "outlier": 0.9
   }
  ]
