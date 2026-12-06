@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T18:11+01:00",
+ "updated_at": "2026-12-06T01:00+01:00",
  "note": "Avertissements de pipeline/validate.py, réécrits à chaque publication. Chaque ligne commence par le format concerné.",
  "items": [
   {
@@ -38,21 +38,6 @@
    "warnings": [
     "insolite : case 6 : récitatif de 23 mots (max 20)",
     "insolite : case 7 : récitatif de 24 mots (max 20)"
-   ]
-  },
-  {
-   "path": "editions/2026-12-05",
-   "titles": {
-    "dossier": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)",
-    "insolite": "Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît)",
-    "notice": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole",
-    "quiz": "Sept bolides, un seul compteur, zéro radar"
-   },
-   "errors": [],
-   "warnings": [
-    "dossier : case 10 : récitatif de 21 mots (max 20)",
-    "dossier : case 13 : récitatif de 22 mots (max 20)",
-    "notice : case 2 : bulle de 16 mots (max 15)"
    ]
   }
  ]

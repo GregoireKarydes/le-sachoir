@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T18:11+01:00",
+ "updated_at": "2026-12-06T01:00+01:00",
  "stock": {
   "cultureg": [
    {
@@ -79,66 +79,5 @@
    }
   ]
  },
- "editions": [
-  {
-   "date": "2026-12-05",
-   "path": "editions/2026-12-05",
-   "status": "published",
-   "newsletter": false,
-   "formats": [
-    {
-     "id": "dossier",
-     "label": "Le Grand Dossier",
-     "kind": "",
-     "title": "Haute couture : comment un Anglais a fait de Paris la capitale de la mode (sans parler français)",
-     "theme": "Mode et luxe",
-     "tagline": "De la rue de la Paix en 1858 au label protégé par la loi : Worth, Chanel et Dior, ou comment Paris a appris au monde à s’habiller",
-     "minutes": 5,
-     "cases": 23,
-     "photos": 2,
-     "images_done": 19,
-     "images_total": 19,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "insolite",
-     "label": "L’Insolite historique",
-     "kind": "",
-     "title": "Votre maison au bord de la mer a peut-être une date de péremption (et la mairie la connaît)",
-     "theme": "Géographie",
-     "tagline": "Une véranda vue mer, une ligne rouge sur une carte et un crayon qu’on ne déplace pas",
-     "minutes": 2,
-     "cases": 8,
-     "photos": 1,
-     "images_done": 6,
-     "images_total": 6,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "notice",
-     "label": "La Notice",
-     "kind": "",
-     "title": "La plaque à induction ne chauffe rien : elle fait travailler votre casserole",
-     "theme": "Sciences physiques",
-     "tagline": "Des pâtes qui attendent, une casserole de mamie et un aimant en forme de fraise",
-     "minutes": 2,
-     "cases": 8,
-     "photos": 1,
-     "images_done": 6,
-     "images_total": 6,
-     "failed": 0,
-     "redo": 0
-    },
-    {
-     "id": "quiz",
-     "label": "Plus ou moins",
-     "kind": "plusmoins",
-     "title": "Sept bolides, un seul compteur, zéro radar",
-     "questions": 1
-    }
-   ]
-  }
- ]
+ "editions": []
 }
