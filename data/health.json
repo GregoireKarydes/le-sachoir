@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-07T22:51:08.306447+01:00",
- "today": "2026-12-07",
+ "updated_at": "2026-12-08T08:41:15.048127+01:00",
+ "today": "2026-12-08",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "file insolite : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "file dossier : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
-  "flux d'actualité vides à la dernière collecte : Le Monde Pixels, Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
+  "flux d'actualité vides à la dernière collecte : Les Échos, Les Échos Tech (adresse à vérifier dans pipeline/feeds.json)"
  ],
  "days": [],
  "stock_moves": [],
@@ -69,7 +69,7 @@
  "days_ahead_written": 0,
  "quiz_days_ahead": 0,
  "quota": {
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "count": 0,
   "neurons": 0,
   "exhausted": false
@@ -82,32 +82,31 @@
   "blocked": null
  },
  "rss": {
-  "collected_at": "2026-12-07T00:23:22.366115+01:00",
-  "age_hours": 22.5,
+  "collected_at": "2026-12-08T06:40:56.630909+01:00",
+  "age_hours": 2.0,
   "feeds": {
-   "Google Actualités": 30,
-   "franceinfo": 28,
+   "Google Actualités": 32,
+   "franceinfo": 30,
    "Le Monde": 16,
-   "Le Figaro": 20,
+   "Le Figaro": 19,
    "Libération": 50,
-   "20 Minutes": 29,
+   "20 Minutes": 27,
    "Ouest-France": 10,
    "Le Parisien": 100,
    "BFMTV": 30,
    "Les Échos": 0,
    "Les Échos Tech": 0,
    "Le Monde International": 20,
-   "BBC World": 26,
+   "BBC World": 24,
    "Le Monde Sciences": 3,
-   "Sciences et Avenir": 2,
-   "Le Monde Planète": 7,
-   "Le Monde Pixels": 0,
-   "Le Monde Santé": 3,
-   "Le Monde Culture": 12,
+   "Sciences et Avenir": 6,
+   "Le Monde Planète": 11,
+   "Le Monde Pixels": 11,
+   "Le Monde Santé": 6,
+   "Le Monde Culture": 15,
    "HugoDécrypte - Actus du jour": 1
   },
   "empty_feeds": [
-   "Le Monde Pixels",
    "Les Échos",
    "Les Échos Tech"
   ]
