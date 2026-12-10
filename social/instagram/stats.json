@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T06:45:22+00:00",
+ "updated_at": "2026-12-10T14:33:07+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -723,17 +723,17 @@
    "metrics": {
     "reactions": 31,
     "comments": 0,
-    "engagementRate": 9.31,
-    "views": 333,
+    "engagementRate": 9.2,
+    "views": 337,
     "shares": 0,
-    "reach": 303,
-    "totalTimeWatched": 61.02,
-    "averageTimeWatched": 10.55
+    "reach": 314,
+    "totalTimeWatched": 61.82,
+    "averageTimeWatched": 10.39
    },
    "interactions": 31,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.1023,
-   "outlier": 1.41
+   "engagement_rate": 0.0987,
+   "outlier": 1.42
   },
   {
    "post": "2026-11-21-sitcom-origine",
@@ -979,16 +979,16 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 7.72,
-    "views": 285,
+    "engagementRate": 7.67,
+    "views": 287,
     "shares": 1,
-    "reach": 266,
-    "totalTimeWatched": 58.1,
-    "averageTimeWatched": 11.32
+    "reach": 267,
+    "totalTimeWatched": 58.18,
+    "averageTimeWatched": 11.3
    },
    "interactions": 22,
-   "shares_per_reach": 0.0038,
-   "engagement_rate": 0.0827,
+   "shares_per_reach": 0.0037,
+   "engagement_rate": 0.0824,
    "outlier": 1.21
   },
   {
