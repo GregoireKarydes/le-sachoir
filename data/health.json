@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T21:12:00.602406+01:00",
- "today": "2026-12-10",
+ "updated_at": "2026-12-11T02:32:27.137883+01:00",
+ "today": "2026-12-11",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "file insolite : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -69,7 +69,7 @@
  "days_ahead_written": 0,
  "quiz_days_ahead": 0,
  "quota": {
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "count": 0,
   "neurons": 0,
   "exhausted": false
@@ -83,7 +83,7 @@
  },
  "rss": {
   "collected_at": "2026-12-10T07:53:13.425184+01:00",
-  "age_hours": 13.3,
+  "age_hours": 18.7,
   "feeds": {
    "Google Actualités": 29,
    "franceinfo": 31,
@@ -113,20 +113,8 @@
  },
  "actu_balance": {
   "days": 14,
-  "editions": 3,
+  "editions": 2,
   "people": [
-   {
-    "name": "David Lisnard",
-    "party": "Nouvelle Énergie",
-    "n": 1,
-    "last": "2026-11-27"
-   },
-   {
-    "name": "Donald Trump",
-    "party": "étranger",
-    "n": 1,
-    "last": "2026-11-27"
-   },
    {
     "name": "Friedrich Merz",
     "party": "étranger",
@@ -142,15 +130,11 @@
   ],
   "parties": [
    {
-    "party": "étranger",
-    "n": 2
-   },
-   {
-    "party": "Nouvelle Énergie",
+    "party": "Renaissance",
     "n": 1
    },
    {
-    "party": "Renaissance",
+    "party": "étranger",
     "n": 1
    }
   ]
