@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T22:26:10.600598+01:00",
- "today": "2026-12-11",
+ "updated_at": "2026-12-12T02:30:00.743666+01:00",
+ "today": "2026-12-12",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "file insolite : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -69,7 +69,7 @@
  "days_ahead_written": 0,
  "quiz_days_ahead": 0,
  "quota": {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "count": 0,
   "neurons": 0,
   "exhausted": false
@@ -83,7 +83,7 @@
  },
  "rss": {
   "collected_at": "2026-12-11T09:32:28.659954+01:00",
-  "age_hours": 12.9,
+  "age_hours": 17.0,
   "feeds": {
    "Google Actualités": 33,
    "franceinfo": 30,
@@ -113,14 +113,8 @@
  },
  "actu_balance": {
   "days": 14,
-  "editions": 2,
+  "editions": 1,
   "people": [
-   {
-    "name": "Friedrich Merz",
-    "party": "étranger",
-    "n": 1,
-    "last": "2026-11-28"
-   },
    {
     "name": "Roland Lescure",
     "party": "Renaissance",
@@ -131,10 +125,6 @@
   "parties": [
    {
     "party": "Renaissance",
-    "n": 1
-   },
-   {
-    "party": "étranger",
     "n": 1
    }
   ]
