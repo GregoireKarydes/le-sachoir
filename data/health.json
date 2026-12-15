@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T06:02:45.910636+01:00",
+ "updated_at": "2026-12-15T20:35:53.104486+01:00",
  "today": "2026-12-15",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -82,29 +82,29 @@
   "blocked": null
  },
  "rss": {
-  "collected_at": "2026-12-14T08:03:02.133724+01:00",
-  "age_hours": 22.0,
+  "collected_at": "2026-12-15T14:18:34.907431+01:00",
+  "age_hours": 6.3,
   "feeds": {
-   "Google Actualités": 28,
-   "franceinfo": 28,
+   "Google Actualités": 34,
+   "franceinfo": 26,
    "Le Monde": 16,
-   "Le Figaro": 20,
+   "Le Figaro": 16,
    "Libération": 50,
-   "20 Minutes": 26,
+   "20 Minutes": 27,
    "Ouest-France": 10,
    "Le Parisien": 100,
    "BFMTV": 30,
    "Les Échos": 0,
    "Les Échos Tech": 0,
    "Le Monde International": 20,
-   "BBC World": 17,
-   "Le Monde Sciences": 2,
-   "Sciences et Avenir": 2,
-   "Le Monde Planète": 5,
-   "Le Monde Pixels": 5,
-   "Le Monde Santé": 2,
-   "Le Monde Culture": 13,
-   "HugoDécrypte - Actus du jour": 0
+   "BBC World": 24,
+   "Le Monde Sciences": 8,
+   "Sciences et Avenir": 10,
+   "Le Monde Planète": 9,
+   "Le Monde Pixels": 16,
+   "Le Monde Santé": 4,
+   "Le Monde Culture": 10,
+   "HugoDécrypte - Actus du jour": 1
   },
   "empty_feeds": [
    "Les Échos",
