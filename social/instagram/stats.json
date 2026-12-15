@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T14:15:23+00:00",
+ "updated_at": "2026-12-15T19:36:41+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -215,8 +215,8 @@
     "views": 241,
     "shares": 0,
     "reach": 230,
-    "totalTimeWatched": 42.72,
-    "averageTimeWatched": 9.56
+    "totalTimeWatched": 42.75,
+    "averageTimeWatched": 9.54
    },
    "interactions": 6,
    "shares_per_reach": 0.0,
@@ -659,8 +659,8 @@
    "metrics": {
     "reactions": 27,
     "comments": 0,
-    "engagementRate": 6.41,
-    "views": 437,
+    "engagementRate": 6.39,
+    "views": 438,
     "shares": 1,
     "reach": 436,
     "totalTimeWatched": 85.35,
@@ -726,13 +726,13 @@
     "engagementRate": 8.83,
     "views": 351,
     "shares": 0,
-    "reach": 327,
-    "totalTimeWatched": 62.9,
-    "averageTimeWatched": 10.17
+    "reach": 330,
+    "totalTimeWatched": 63.12,
+    "averageTimeWatched": 10.13
    },
    "interactions": 31,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0948,
+   "engagement_rate": 0.0939,
    "outlier": 1.48
   },
   {
@@ -787,8 +787,8 @@
    "metrics": {
     "reactions": 23,
     "comments": 0,
-    "engagementRate": 9.47,
-    "views": 243,
+    "engagementRate": 9.43,
+    "views": 244,
     "shares": 0,
     "reach": 226,
     "totalTimeWatched": 69.18,
@@ -797,7 +797,7 @@
    "interactions": 23,
    "shares_per_reach": 0.0,
    "engagement_rate": 0.1018,
-   "outlier": 1.02
+   "outlier": 1.03
   },
   {
    "post": "2026-11-22-sitcom-cultureg",
@@ -979,8 +979,8 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 7.61,
-    "views": 289,
+    "engagementRate": 7.59,
+    "views": 290,
     "shares": 1,
     "reach": 269,
     "totalTimeWatched": 58.32,
