@@ -1,6 +1,6 @@
 # Statistiques Instagram et TikTok du Sachoir
 
-Mis à jour automatiquement le 2026-12-16 17:03 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
+Mis à jour automatiquement le 2026-12-17 14:12 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
 
 ## Instagram : 30 derniers posts
 
@@ -93,16 +93,16 @@ Mis à jour automatiquement le 2026-12-16 17:03 (heure de Paris) par `pipeline/s
 | 2026-11-19-sitcom-insolite | insolite | scifi-toon | insolite | 21:00 | 67.2 | 230 | 230 | 4 | 0 | 0 | – | – | 0.0 % | – | 0.97 | LA LIBERTÉ ÉGYPTIENNE ?! |
 | 2026-11-19-sitcom-origine | origine | scifi-toon | origine | 07:45 | 63.9 | 259 | 255 | 15 | 0 | 0 | – | – | 0.0 % | – | 1.09 | VIRÉ ET ENVOYÉ À LIMOGES ?! |
 | 2026-11-20-sitcom-cultureg | cultureg | scifi-toon | cultureg | 12:30 | 70.2 | 274 | 270 | 20 | 0 | 0 | – | – | 0.0 % | – | 1.15 | POURQUOI 15, 30, 40 ? |
-| 2026-11-20-sitcom-insolite | insolite | scifi-toon | insolite | 21:00 | 67.9 | 240 | 239 | 11 | 0 | 0 | – | – | 0.0 % | – | 1.01 | LE 14 JUILLET FÊTE LA BASTILLE ? |
+| 2026-11-20-sitcom-insolite | insolite | scifi-toon | insolite | 21:00 | 67.9 | 240 | 240 | 11 | 0 | 0 | – | – | 0.0 % | – | 1.01 | LE 14 JUILLET FÊTE LA BASTILLE ? |
 | 2026-11-20-sitcom-origine | origine | scifi-toon | origine | 07:45 | 68.7 | 202 | 199 | 4 | 0 | 0 | – | – | 0.0 % | – | 0.85 | SILHOUETTE : UN MINISTRE RADIN ? |
 | 2026-11-21-sitcom-cultureg | cultureg | flat-space-explainer | cultureg | 12:30 | 42.2 | 438 | 437 | 27 | 0 | 1 | – | – | 0.2 % | – | 1.84 | POURQUOI CETTE TAILLE POUR TON DÉPARTEMENT ? |
-| 2026-11-21-sitcom-insolite | insolite | hd-2d | insolite | 21:00 | 44.3 | 352 | 330 | 31 | 0 | 0 | – | – | 0.0 % | – | 1.48 | 300 PAGES SANS UN SEUL « E » ? |
+| 2026-11-21-sitcom-insolite | insolite | hd-2d | insolite | 21:00 | 44.3 | 356 | 330 | 31 | 0 | 0 | – | – | 0.0 % | – | 1.5 | 300 PAGES SANS UN SEUL « E » ? |
 | 2026-11-21-sitcom-origine | origine | ipad-sketch | origine | 07:45 | 38 | 244 | 226 | 23 | 0 | 0 | – | – | 0.0 % | – | 1.03 | POURQUOI « GRÈVE » VIENT D'UNE PLAGE ? |
 | 2026-11-22-sitcom-cultureg | cultureg | ipad-sketch | cultureg | 12:30 | 38.6 | 233 | 218 | 7 | 0 | 0 | – | – | 0.0 % | – | 0.98 | POURQUOI LE STÉTHOSCOPE ? |
 | 2026-11-22-sitcom-insolite | insolite | ink-wash | insolite | 21:00 | 40.1 | 223 | 221 | 13 | 0 | 0 | – | – | 0.0 % | – | 0.94 | LES TALONS HAUTS, D'ABORD POUR EUX ? |
 | 2026-11-22-sitcom-origine | origine | comic-history | origine | 07:45 | 37.7 | 290 | 271 | 21 | 0 | 1 | – | – | 0.4 % | – | 1.22 | POURQUOI ON DIT « CHAUVIN » ? |
 | 2026-11-23-sitcom-cultureg | cultureg | comic-history | cultureg | 12:30 | 37 | 236 | 226 | 21 | 0 | 0 | – | – | 0.0 % | – | 0.99 | POURQUOI LA GAUCHE ET LA DROITE ? |
-| 2026-11-23-sitcom-insolite | insolite | hd-2d | insolite | 21:00 | 39.6 | 220 | 210 | 9 | 0 | 1 | – | – | 0.5 % | – | 0.92 | UN ÉLÉPHANT EN PLÂTRE À LA BASTILLE ? |
+| 2026-11-23-sitcom-insolite | insolite | hd-2d | insolite | 21:00 | 39.6 | 221 | 210 | 9 | 0 | 1 | – | – | 0.5 % | – | 0.93 | UN ÉLÉPHANT EN PLÂTRE À LA BASTILLE ? |
 | 2026-11-23-sitcom-origine | origine | ipad-sketch | – | 07:45 | 36.4 | 216 | 213 | 19 | 0 | 0 | – | – | 0.0 % | – | 0.91 | POURQUOI ON DIT « QUARANTAINE » ? |
 
 ### Tiktok par créneau
@@ -111,7 +111,7 @@ Mis à jour automatiquement le 2026-12-16 17:03 (heure de Paris) par `pipeline/s
 |---|---|---|---|---|---|
 | culture | 1 | 1.61 | 0.0 % | – | 6 |
 | cultureg | 5 | 1.182 | 0.1 % | – | 16.6 |
-| insolite | 5 | 1.064 | 0.1 % | – | 13.8 |
+| insolite | 5 | 1.07 | 0.1 % | – | 13.8 |
 | origine | 5 | 1.02 | 0.1 % | – | 16.6 |
 | sitcom | 1 | 1.01 | 0.0 % | – | 6 |
 | actu | 1 | 0.98 | 0.0 % | – | 6 |
@@ -121,7 +121,7 @@ Mis à jour automatiquement le 2026-12-16 17:03 (heure de Paris) par `pipeline/s
 | style | posts | × médiane moyen | partages/portée | enreg./portée | interactions moy. |
 |---|---|---|---|---|---|
 | flat-space-explainer | 1 | 1.84 | 0.2 % | – | 28 |
-| hd-2d | 2 | 1.2 | 0.2 % | – | 20.5 |
+| hd-2d | 2 | 1.215 | 0.2 % | – | 20.5 |
 | comic-history | 2 | 1.105 | 0.2 % | – | 21.5 |
 | scifi-toon | 7 | 1.0043 | 0.0 % | – | 9.5714 |
 | ipad-sketch | 3 | 0.9733 | 0.0 % | – | 16.3333 |
@@ -132,7 +132,7 @@ Mis à jour automatiquement le 2026-12-16 17:03 (heure de Paris) par `pipeline/s
 | format | posts | × médiane moyen | partages/portée | enreg./portée | interactions moy. |
 |---|---|---|---|---|---|
 | carousel | 2 | 1.295 | 0.0 % | – | 6 |
-| film | 9 | 1.1456 | 0.1 % | – | 19.3333 |
+| film | 9 | 1.1489 | 0.1 % | – | 19.3333 |
 | sitcom | 7 | 1.0043 | 0.0 % | – | 9.5714 |
 
 ### Tiktok par rubrique
@@ -141,7 +141,7 @@ Mis à jour automatiquement le 2026-12-16 17:03 (heure de Paris) par `pipeline/s
 |---|---|---|---|---|---|
 | cultureg | 5 | 1.182 | 0.1 % | – | 16.6 |
 | origine | 5 | 1.16 | 0.1 % | – | 14 |
-| insolite | 6 | 1.055 | 0.1 % | – | 12.5 |
+| insolite | 6 | 1.06 | 0.1 % | – | 12.5 |
 | actu | 1 | 0.98 | 0.0 % | – | 6 |
 
 ### Tiktok par formule d'accroche
@@ -149,12 +149,12 @@ Mis à jour automatiquement le 2026-12-16 17:03 (heure de Paris) par `pipeline/s
 | formule d'accroche | posts | × médiane moyen | partages/portée | enreg./portée | interactions moy. |
 |---|---|---|---|---|---|
 | 16 | 3 | 1.3333 | 0.1 % | – | 18 |
-| 23 | 2 | 1.215 | 0.0 % | – | 19 |
+| 23 | 2 | 1.225 | 0.0 % | – | 19 |
 | 101 | 2 | 1.105 | 0.2 % | – | 21.5 |
 | 21 | 1 | 1.09 | 0.0 % | – | 15 |
 | 22 | 2 | 0.99 | 0.0 % | – | 7.5 |
 | 107 | 1 | 0.98 | 0.0 % | – | 7 |
 | 3 | 2 | 0.94 | 0.0 % | – | 13.5 |
 | 109 | 1 | 0.94 | 0.0 % | – | 13 |
-| 102 | 1 | 0.92 | 0.5 % | – | 10 |
+| 102 | 1 | 0.93 | 0.5 % | – | 10 |
 | 104 | 1 | 0.91 | 0.0 % | – | 19 |
