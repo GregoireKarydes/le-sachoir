@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:24:31+00:00",
+ "updated_at": "2026-12-19T09:02:28+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -727,8 +727,8 @@
     "views": 357,
     "shares": 0,
     "reach": 330,
-    "totalTimeWatched": 63.18,
-    "averageTimeWatched": 10.08
+    "totalTimeWatched": 63.28,
+    "averageTimeWatched": 9.99
    },
    "interactions": 31,
    "shares_per_reach": 0.0,
@@ -915,8 +915,8 @@
    "metrics": {
     "reactions": 13,
     "comments": 0,
-    "engagementRate": 5.83,
-    "views": 223,
+    "engagementRate": 5.8,
+    "views": 224,
     "shares": 0,
     "reach": 221,
     "totalTimeWatched": 36.28,
