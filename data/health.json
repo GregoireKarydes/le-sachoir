@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:00:11.772355+01:00",
+ "updated_at": "2026-12-20T06:07:38.954814+01:00",
  "today": "2026-12-20",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -69,7 +69,7 @@
  "days_ahead_written": 0,
  "quiz_days_ahead": 0,
  "quota": {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "count": 0,
   "neurons": 0,
   "exhausted": false
@@ -83,7 +83,7 @@
  },
  "rss": {
   "collected_at": "2026-12-19T21:16:06.486503+01:00",
-  "age_hours": 2.7,
+  "age_hours": 8.9,
   "feeds": {
    "Google Actualités": 33,
    "franceinfo": 28,
