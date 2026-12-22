@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T18:54:17.789592+01:00",
- "today": "2026-12-21",
+ "updated_at": "2026-12-22T01:30:31.190286+01:00",
+ "today": "2026-12-22",
  "problems": [
   "file cultureg : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
   "file insolite : 1 BD bloquée(s) (image en échec), à corriger par la tâche Stock",
@@ -69,7 +69,7 @@
  "days_ahead_written": 0,
  "quiz_days_ahead": 0,
  "quota": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "count": 0,
   "neurons": 0,
   "exhausted": false
@@ -82,28 +82,28 @@
   "blocked": null
  },
  "rss": {
-  "collected_at": "2026-12-20T21:34:41.404494+01:00",
-  "age_hours": 21.3,
+  "collected_at": "2026-12-22T00:35:09.604108+01:00",
+  "age_hours": 0.9,
   "feeds": {
-   "Google Actualités": 31,
-   "franceinfo": 28,
+   "Google Actualités": 33,
+   "franceinfo": 31,
    "Le Monde": 16,
-   "Le Figaro": 19,
+   "Le Figaro": 20,
    "Libération": 50,
-   "20 Minutes": 25,
+   "20 Minutes": 28,
    "Ouest-France": 10,
    "Le Parisien": 100,
    "BFMTV": 30,
    "Les Échos": 0,
    "Les Échos Tech": 0,
    "Le Monde International": 20,
-   "BBC World": 17,
-   "Le Monde Sciences": 3,
-   "Sciences et Avenir": 2,
-   "Le Monde Planète": 7,
-   "Le Monde Pixels": 4,
-   "Le Monde Santé": 1,
-   "Le Monde Culture": 10,
+   "BBC World": 33,
+   "Le Monde Sciences": 5,
+   "Sciences et Avenir": 4,
+   "Le Monde Planète": 12,
+   "Le Monde Pixels": 8,
+   "Le Monde Santé": 2,
+   "Le Monde Culture": 12,
    "HugoDécrypte - Actus du jour": 1
   },
   "empty_feeds": [
