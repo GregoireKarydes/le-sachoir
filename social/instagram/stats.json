@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T05:46:19+00:00",
+ "updated_at": "2026-12-22T06:48:31+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -727,8 +727,8 @@
     "views": 358,
     "shares": 0,
     "reach": 330,
-    "totalTimeWatched": 63.28,
-    "averageTimeWatched": 9.99
+    "totalTimeWatched": 63.33,
+    "averageTimeWatched": 9.97
    },
    "interactions": 31,
    "shares_per_reach": 0.0,
@@ -787,8 +787,8 @@
    "metrics": {
     "reactions": 23,
     "comments": 0,
-    "engagementRate": 9.43,
-    "views": 244,
+    "engagementRate": 9.35,
+    "views": 246,
     "shares": 0,
     "reach": 226,
     "totalTimeWatched": 69.23,
@@ -854,13 +854,13 @@
     "engagementRate": 2.99,
     "views": 234,
     "shares": 0,
-    "reach": 218,
+    "reach": 219,
     "totalTimeWatched": 30.92,
-    "averageTimeWatched": 7.67
+    "averageTimeWatched": 7.63
    },
    "interactions": 7,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0321,
+   "engagement_rate": 0.032,
    "outlier": 0.98
   },
   {
@@ -979,8 +979,8 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 7.53,
-    "views": 292,
+    "engagementRate": 7.51,
+    "views": 293,
     "shares": 1,
     "reach": 273,
     "totalTimeWatched": 58.45,
