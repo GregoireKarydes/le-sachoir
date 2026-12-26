@@ -2,7 +2,7 @@
  "instagram": {
   "buffer_id": "6affe1464c1afd05def7330a",
   "sent_at": "2026-11-20T20:03:36.384Z",
-  "metrics_updated_at": "2026-12-25T13:33:23.712Z",
+  "metrics_updated_at": "2026-12-26T13:33:39.113Z",
   "metrics": {
    "reactions": 2,
    "comments": 0,
@@ -14,12 +14,12 @@
    "averageTimeWatched": 9.56,
    "reach": 140
   },
-  "checked_at": "2026-12-26T02:20:05+00:00"
+  "checked_at": "2026-12-26T23:40:00+00:00"
  },
  "tiktok": {
   "buffer_id": "6affe1454c1afd05def732e1",
   "sent_at": "2026-11-20T20:05:07.150Z",
-  "metrics_updated_at": "2026-12-22T01:48:06.909Z",
+  "metrics_updated_at": "2026-12-26T06:08:02.684Z",
   "metrics": {
    "reactions": 11,
    "comments": 0,
@@ -30,6 +30,6 @@
    "totalTimeWatched": 37.12,
    "averageTimeWatched": 8.57
   },
-  "checked_at": "2026-12-26T02:20:05+00:00"
+  "checked_at": "2026-12-26T23:40:00+00:00"
  }
 }

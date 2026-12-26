@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T02:20:05+00:00",
+ "updated_at": "2026-12-26T23:40:00+00:00",
  "rows": [
   {
    "post": "2026-11-17",
@@ -790,13 +790,13 @@
     "engagementRate": 9.35,
     "views": 246,
     "shares": 0,
-    "reach": 226,
-    "totalTimeWatched": 69.23,
-    "averageTimeWatched": 16.1
+    "reach": 228,
+    "totalTimeWatched": 69.42,
+    "averageTimeWatched": 16.02
    },
    "interactions": 23,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.1018,
+   "engagement_rate": 0.1009,
    "outlier": 1.03
   },
   {
@@ -915,8 +915,8 @@
    "metrics": {
     "reactions": 13,
     "comments": 0,
-    "engagementRate": 5.8,
-    "views": 224,
+    "engagementRate": 5.78,
+    "views": 225,
     "shares": 0,
     "reach": 222,
     "totalTimeWatched": 36.32,
@@ -979,16 +979,16 @@
    "metrics": {
     "reactions": 21,
     "comments": 0,
-    "engagementRate": 7.51,
-    "views": 293,
+    "engagementRate": 7.46,
+    "views": 295,
     "shares": 1,
-    "reach": 273,
-    "totalTimeWatched": 58.45,
-    "averageTimeWatched": 11.1
+    "reach": 274,
+    "totalTimeWatched": 58.53,
+    "averageTimeWatched": 11.04
    },
    "interactions": 22,
-   "shares_per_reach": 0.0037,
-   "engagement_rate": 0.0806,
+   "shares_per_reach": 0.0036,
+   "engagement_rate": 0.0803,
    "outlier": 1.23
   },
   {
@@ -1046,13 +1046,13 @@
     "engagementRate": 8.82,
     "views": 238,
     "shares": 0,
-    "reach": 226,
-    "totalTimeWatched": 48.45,
-    "averageTimeWatched": 11.58
+    "reach": 229,
+    "totalTimeWatched": 48.48,
+    "averageTimeWatched": 11.45
    },
    "interactions": 21,
    "shares_per_reach": 0.0,
-   "engagement_rate": 0.0929,
+   "engagement_rate": 0.0917,
    "outlier": 1.0
   },
   {
@@ -1106,17 +1106,17 @@
    "metrics": {
     "reactions": 9,
     "comments": 0,
-    "engagementRate": 4.52,
-    "views": 221,
+    "engagementRate": 4.5,
+    "views": 222,
     "shares": 1,
-    "reach": 211,
+    "reach": 212,
     "totalTimeWatched": 34.98,
-    "averageTimeWatched": 8.82
+    "averageTimeWatched": 8.78
    },
    "interactions": 10,
    "shares_per_reach": 0.0047,
-   "engagement_rate": 0.0474,
-   "outlier": 0.92
+   "engagement_rate": 0.0472,
+   "outlier": 0.93
   },
   {
    "post": "2026-11-23-sitcom-origine",
