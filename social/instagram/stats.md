@@ -1,6 +1,6 @@
 # Statistiques Instagram et TikTok du Sachoir
 
-Mis à jour automatiquement le 2026-12-28 19:59 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
+Mis à jour automatiquement le 2026-12-29 17:32 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
 
 ## Instagram : 30 derniers posts
 
@@ -22,7 +22,7 @@ Mis à jour automatiquement le 2026-12-28 19:59 (heure de Paris) par `pipeline/s
 | 2026-11-22-sitcom-cultureg | cultureg | ipad-sketch | cultureg | 12:30 | 38.6 | 1021 | 915 | 13 | 0 | 0 | 0 | – | 0.0 % | 0.0 % | 5.55 | POURQUOI LE STÉTHOSCOPE ? |
 | 2026-11-22-sitcom-insolite | insolite | ink-wash | insolite | 21:00 | 40.1 | 1436 | 1282 | 10 | 0 | 0 | 0 | – | 0.0 % | 0.0 % | 7.8 | LES TALONS HAUTS, D'ABORD POUR EUX ? |
 | 2026-11-22-sitcom-origine | origine | comic-history | origine | 07:45 | 37.7 | 1656 | 1489 | 21 | 0 | 2 | 3 | – | 0.1 % | 0.2 % | 9 | POURQUOI ON DIT « CHAUVIN » ? |
-| 2026-11-23-sitcom-cultureg | cultureg | comic-history | cultureg | 12:30 | 37 | 635 | 555 | 7 | 0 | 1 | 6 | – | 0.2 % | 1.1 % | 3.45 | POURQUOI LA GAUCHE ET LA DROITE ? |
+| 2026-11-23-sitcom-cultureg | cultureg | comic-history | cultureg | 12:30 | 37 | 635 | 556 | 7 | 0 | 1 | 6 | – | 0.2 % | 1.1 % | 3.45 | POURQUOI LA GAUCHE ET LA DROITE ? |
 | 2026-11-23-sitcom-insolite | insolite | hd-2d | insolite | 21:00 | 39.6 | 118 | 106 | 0 | 0 | 0 | 0 | – | 0.0 % | 0.0 % | 0.64 | UN ÉLÉPHANT EN PLÂTRE À LA BASTILLE ? |
 | 2026-11-23-sitcom-origine | origine | ipad-sketch | – | 07:45 | 36.4 | 543 | 489 | 7 | 0 | 0 | 1 | – | 0.0 % | 0.2 % | 2.95 | POURQUOI ON DIT « QUARANTAINE » ? |
 
