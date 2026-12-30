@@ -1,6 +1,6 @@
 # Statistiques Instagram et TikTok du Sachoir
 
-Mis à jour automatiquement le 2026-12-29 17:32 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
+Mis à jour automatiquement le 2026-12-30 13:55 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
 
 ## Instagram : 30 derniers posts
 
