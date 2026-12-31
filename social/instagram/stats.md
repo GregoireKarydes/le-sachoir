@@ -1,6 +1,6 @@
 # Statistiques Instagram et TikTok du Sachoir
 
-Mis à jour automatiquement le 2026-12-30 13:55 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
+Mis à jour automatiquement le 2026-12-31 11:32 (heure de Paris) par `pipeline/social_insights.py` (métriques Buffer, rafraîchies une fois par jour ; un post n'est mesuré qu'après 20 h). Fichier brut : `social/instagram/stats.json`. « – » = chiffre non fourni par le réseau.
 
 ## Instagram : 30 derniers posts
 
@@ -91,7 +91,7 @@ Mis à jour automatiquement le 2026-12-30 13:55 (heure de Paris) par `pipeline/s
 | 2026-11-18-sitcom | sitcom | scifi-toon | insolite | 20:30 | 55.4 | 241 | 230 | 6 | 0 | 0 | – | – | 0.0 % | – | 1.01 | UN EMPEREUR A TAXÉ LE PIPI ?! |
 | 2026-11-19-sitcom-cultureg | cultureg | scifi-toon | cultureg | 12:30 | 65.7 | 225 | 225 | 7 | 0 | 0 | – | – | 0.0 % | – | 0.94 | POURQUOI 9 MIN 21 ?! |
 | 2026-11-19-sitcom-insolite | insolite | scifi-toon | insolite | 21:00 | 67.2 | 230 | 230 | 4 | 0 | 0 | – | – | 0.0 % | – | 0.96 | LA LIBERTÉ ÉGYPTIENNE ?! |
-| 2026-11-19-sitcom-origine | origine | scifi-toon | origine | 07:45 | 63.9 | 259 | 255 | 15 | 0 | 0 | – | – | 0.0 % | – | 1.08 | VIRÉ ET ENVOYÉ À LIMOGES ?! |
+| 2026-11-19-sitcom-origine | origine | scifi-toon | origine | 07:45 | 63.9 | 260 | 256 | 15 | 0 | 0 | – | – | 0.0 % | – | 1.09 | VIRÉ ET ENVOYÉ À LIMOGES ?! |
 | 2026-11-20-sitcom-cultureg | cultureg | scifi-toon | cultureg | 12:30 | 70.2 | 274 | 270 | 20 | 0 | 0 | – | – | 0.0 % | – | 1.15 | POURQUOI 15, 30, 40 ? |
 | 2026-11-20-sitcom-insolite | insolite | scifi-toon | insolite | 21:00 | 67.9 | 240 | 240 | 11 | 0 | 0 | – | – | 0.0 % | – | 1 | LE 14 JUILLET FÊTE LA BASTILLE ? |
 | 2026-11-20-sitcom-origine | origine | scifi-toon | origine | 07:45 | 68.7 | 202 | 199 | 4 | 0 | 0 | – | – | 0.0 % | – | 0.85 | SILHOUETTE : UN MINISTRE RADIN ? |
@@ -99,8 +99,8 @@ Mis à jour automatiquement le 2026-12-30 13:55 (heure de Paris) par `pipeline/s
 | 2026-11-21-sitcom-insolite | insolite | hd-2d | insolite | 21:00 | 44.3 | 358 | 330 | 31 | 0 | 0 | – | – | 0.0 % | – | 1.5 | 300 PAGES SANS UN SEUL « E » ? |
 | 2026-11-21-sitcom-origine | origine | ipad-sketch | origine | 07:45 | 38 | 246 | 228 | 23 | 0 | 0 | – | – | 0.0 % | – | 1.03 | POURQUOI « GRÈVE » VIENT D'UNE PLAGE ? |
 | 2026-11-22-sitcom-cultureg | cultureg | ipad-sketch | cultureg | 12:30 | 38.6 | 234 | 219 | 7 | 0 | 0 | – | – | 0.0 % | – | 0.98 | POURQUOI LE STÉTHOSCOPE ? |
-| 2026-11-22-sitcom-insolite | insolite | ink-wash | insolite | 21:00 | 40.1 | 225 | 222 | 13 | 0 | 0 | – | – | 0.0 % | – | 0.94 | LES TALONS HAUTS, D'ABORD POUR EUX ? |
-| 2026-11-22-sitcom-origine | origine | comic-history | origine | 07:45 | 37.7 | 295 | 274 | 21 | 0 | 1 | – | – | 0.4 % | – | 1.23 | POURQUOI ON DIT « CHAUVIN » ? |
+| 2026-11-22-sitcom-insolite | insolite | ink-wash | insolite | 21:00 | 40.1 | 226 | 223 | 13 | 0 | 0 | – | – | 0.0 % | – | 0.95 | LES TALONS HAUTS, D'ABORD POUR EUX ? |
+| 2026-11-22-sitcom-origine | origine | comic-history | origine | 07:45 | 37.7 | 298 | 277 | 21 | 0 | 1 | – | – | 0.4 % | – | 1.25 | POURQUOI ON DIT « CHAUVIN » ? |
 | 2026-11-23-sitcom-cultureg | cultureg | comic-history | cultureg | 12:30 | 37 | 238 | 229 | 21 | 0 | 0 | – | – | 0.0 % | – | 1 | POURQUOI LA GAUCHE ET LA DROITE ? |
 | 2026-11-23-sitcom-insolite | insolite | hd-2d | insolite | 21:00 | 39.6 | 222 | 212 | 9 | 0 | 1 | – | – | 0.5 % | – | 0.93 | UN ÉLÉPHANT EN PLÂTRE À LA BASTILLE ? |
 | 2026-11-23-sitcom-origine | origine | ipad-sketch | – | 07:45 | 36.4 | 216 | 213 | 19 | 0 | 0 | – | – | 0.0 % | – | 0.9 | POURQUOI ON DIT « QUARANTAINE » ? |
@@ -111,8 +111,8 @@ Mis à jour automatiquement le 2026-12-30 13:55 (heure de Paris) par `pipeline/s
 |---|---|---|---|---|---|
 | culture | 1 | 1.6 | 0.0 % | – | 6 |
 | cultureg | 5 | 1.18 | 0.1 % | – | 16.6 |
-| insolite | 5 | 1.066 | 0.1 % | – | 13.8 |
-| origine | 5 | 1.018 | 0.1 % | – | 16.6 |
+| insolite | 5 | 1.068 | 0.1 % | – | 13.8 |
+| origine | 5 | 1.024 | 0.1 % | – | 16.6 |
 | sitcom | 1 | 1.01 | 0.0 % | – | 6 |
 | actu | 1 | 0.97 | 0.0 % | – | 6 |
 
@@ -122,26 +122,26 @@ Mis à jour automatiquement le 2026-12-30 13:55 (heure de Paris) par `pipeline/s
 |---|---|---|---|---|---|
 | flat-space-explainer | 1 | 1.83 | 0.2 % | – | 28 |
 | hd-2d | 2 | 1.215 | 0.2 % | – | 20.5 |
-| comic-history | 2 | 1.115 | 0.2 % | – | 21.5 |
-| scifi-toon | 7 | 0.9986 | 0.0 % | – | 9.5714 |
+| comic-history | 2 | 1.125 | 0.2 % | – | 21.5 |
+| scifi-toon | 7 | 1 | 0.0 % | – | 9.5714 |
 | ipad-sketch | 3 | 0.97 | 0.0 % | – | 16.3333 |
-| ink-wash | 1 | 0.94 | 0.0 % | – | 13 |
+| ink-wash | 1 | 0.95 | 0.0 % | – | 13 |
 
 ### Tiktok par format
 
 | format | posts | × médiane moyen | partages/portée | enreg./portée | interactions moy. |
 |---|---|---|---|---|---|
 | carousel | 2 | 1.285 | 0.0 % | – | 6 |
-| film | 9 | 1.1489 | 0.1 % | – | 19.3333 |
-| sitcom | 7 | 0.9986 | 0.0 % | – | 9.5714 |
+| film | 9 | 1.1522 | 0.1 % | – | 19.3333 |
+| sitcom | 7 | 1 | 0.0 % | – | 9.5714 |
 
 ### Tiktok par rubrique
 
 | rubrique | posts | × médiane moyen | partages/portée | enreg./portée | interactions moy. |
 |---|---|---|---|---|---|
 | cultureg | 5 | 1.18 | 0.1 % | – | 16.6 |
-| origine | 5 | 1.158 | 0.1 % | – | 14 |
-| insolite | 6 | 1.0567 | 0.1 % | – | 12.5 |
+| origine | 5 | 1.164 | 0.1 % | – | 14 |
+| insolite | 6 | 1.0583 | 0.1 % | – | 12.5 |
 | actu | 1 | 0.97 | 0.0 % | – | 6 |
 
 ### Tiktok par formule d'accroche
@@ -150,11 +150,11 @@ Mis à jour automatiquement le 2026-12-30 13:55 (heure de Paris) par `pipeline/s
 |---|---|---|---|---|---|
 | 16 | 3 | 1.33 | 0.1 % | – | 18 |
 | 23 | 2 | 1.22 | 0.0 % | – | 19 |
-| 101 | 2 | 1.115 | 0.2 % | – | 21.5 |
-| 21 | 1 | 1.08 | 0.0 % | – | 15 |
+| 101 | 2 | 1.125 | 0.2 % | – | 21.5 |
+| 21 | 1 | 1.09 | 0.0 % | – | 15 |
 | 22 | 2 | 0.98 | 0.0 % | – | 7.5 |
 | 107 | 1 | 0.98 | 0.0 % | – | 7 |
+| 109 | 1 | 0.95 | 0.0 % | – | 13 |
 | 3 | 2 | 0.94 | 0.0 % | – | 13.5 |
-| 109 | 1 | 0.94 | 0.0 % | – | 13 |
 | 102 | 1 | 0.93 | 0.5 % | – | 10 |
 | 104 | 1 | 0.9 | 0.0 % | – | 19 |
